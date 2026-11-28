@@ -1,0 +1,5 @@
+location,shown,source,key,column,format,script
+fig:overview_mini,0.5,design,hybrid weight alpha,,design,
+fig:overview_mini,1,design,method stage number,,design,
+fig:overview_mini,2,design,method stage number,,design,
+fig:overview_mini,3,design,method stage number,,design,

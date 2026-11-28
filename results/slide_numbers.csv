@@ -1,0 +1,115 @@
+key,value,how
+unit_words_mean_turn,26.757395443726622,mean words per LoCoMo turn (all 10 users)
+units_per_user_turn,588.2,mean number of turns per LoCoMo user
+unit_words_mean_fact,14.807162534435262,mean words per LoCoMo fact (all 10 users)
+units_per_user_fact,254.1,mean number of facts per LoCoMo user
+unit_words_mean_summary,105.16176470588235,mean words per LoCoMo summary (all 10 users)
+units_per_user_summary,27.2,mean number of summarys per LoCoMo user
+locomo_users,10.0,LoCoMo conversations (one user memory each)
+conv41_turns,663.0,turns in conv-41
+conv41_sessions,32.0,sessions in conv-41
+conv41_facts,324.0,facts in conv-41
+conv41_summaries,32.0,session summaries in conv-41
+conv41_turns_John,335.0,turns by John in conv-41
+conv41_turns_Maria,328.0,turns by Maria in conv-41
+q40_gap_days,121.0,days between the two evidence turns
+q40_gap_months,4.0,"the same gap in whole months (days / 30.44, rounded)"
+q40_rankers,11.0,rankers in rankings_top20.jsonl
+q40_rankers_sara_top20,0.0,rankers with D22:7 (Sara) in their top 20
+q40_rankers_kyle_top20,10.0,rankers with D8:4 (Kyle) in their top 20
+q40_shared_stems_D8:4,2.0,question stems also in D8:4
+q40_shared_stems_D22:7,1.0,question stems also in D22:7
+q40_question_stems,3.0,content stems in the question (memrank tokenizer)
+q40_mixed_units,5.0,units in the mixed context of conv-41-q40
+q40_mixed_has_D8_4,1.0,mixed context holds a unit built from D8:4
+q40_mixed_has_D22_7,0.0,mixed context holds a unit built from D22:7
+q0_49_mixed_units,8.0,units in the mixed context of conv-49-q0
+q0_49_turn_units,5.0,turns in the turns-only context of conv-49-q0
+q0_49_first_evidence_turn_pos,5.0,position of the first evidence turn in the turns-only context
+q0_49_mixed_evidence_units,1.0,mixed units built from an evidence turn
+q0_49_turns_evidence_units,1.0,evidence turns in the turns-only context
+comp_questions,1982.0,LoCoMo questions with evidence
+comp_bm25_only,547.0,questions where BM25 has evidence in its top 10 and MiniLM does not
+comp_minilm_only,193.0,questions where MiniLM has evidence in its top 10 and BM25 does not
+comp_bm25_only_hybrid,515.0,"... of those (BM25 only), the hybrid also has it"
+comp_minilm_only_hybrid,100.0,"... of those (MiniLM only), the hybrid also has it"
+comp_minilm_only_dropped,93.0,"... of those (MiniLM only), the hybrid does not have it"
+comp_neither,423.0,neither has evidence in its top 10
+comp_neither_hybrid,27.0,"... of those, the hybrid has it"
+q40_ndcg10_from_ranks,0.3065735963827292,NDCG@10 from the two hybrid ranks (binary gains)
+q40_r5,0.5,Recall@5 from the two hybrid ranks
+q40_allr5,0.0,all-evidence Recall@5 from the two hybrid ranks
+q40_mrr,0.3333333333333333,reciprocal rank of the first evidence turn (hybrid)
+q40_mrr_denominator,3.0,rank of the first evidence turn (hybrid)
+q40_f1_hybrid_turns,0.6666666666666666,token F1 of the Flan-T5 answer from the top-5 hybrid turns
+q40_f1_gold,0.6666666666666666,token F1 of the Flan-T5 answer from the gold turns
+q40_em_hybrid_turns,0.0,exact match of the Flan-T5 answer from the top-5 hybrid turns
+gold_multihop_f1_flan-t5-large,0.4483671844659059,"flan-t5-large, gold evidence, multi-hop, 500-question set: mean F1"
+gold_multihop_judge_flan-t5-large,0.25,"flan-t5-large, gold evidence, multi-hop: judge accuracy"
+gold_multihop_n_flan-t5-large,92.0,multi-hop questions in the 500-question set
+readers_questions,500.0,questions in the reader comparison
+gold_multihop_f1_Llama-3.2-1B-Instruct,0.4081948864843602,"Llama-3.2-1B-Instruct, gold evidence, multi-hop, 500-question set: mean F1"
+gold_multihop_judge_Llama-3.2-1B-Instruct,0.29347826086956524,"Llama-3.2-1B-Instruct, gold evidence, multi-hop: judge accuracy"
+gold_multihop_n_Llama-3.2-1B-Instruct,92.0,multi-hop questions in the 500-question set
+gold_multihop_f1_Llama-3.2-3B-Instruct,0.559849088321493,"Llama-3.2-3B-Instruct, gold evidence, multi-hop, 500-question set: mean F1"
+gold_multihop_judge_Llama-3.2-3B-Instruct,0.5217391304347826,"Llama-3.2-3B-Instruct, gold evidence, multi-hop: judge accuracy"
+gold_multihop_n_Llama-3.2-3B-Instruct,92.0,multi-hop questions in the 500-question set
+gold_multihop_f1_Meta-Llama-3-8B-Instruct,0.5552398337745575,"Meta-Llama-3-8B-Instruct, gold evidence, multi-hop, 500-question set: mean F1"
+gold_multihop_judge_Meta-Llama-3-8B-Instruct,0.532608695652174,"Meta-Llama-3-8B-Instruct, gold evidence, multi-hop: judge accuracy"
+gold_multihop_n_Meta-Llama-3-8B-Instruct,92.0,multi-hop questions in the 500-question set
+gold_multihop_f1_Qwen2.5-7B-Instruct,0.5606970006712784,"Qwen2.5-7B-Instruct, gold evidence, multi-hop, 500-question set: mean F1"
+gold_multihop_judge_Qwen2.5-7B-Instruct,0.5217391304347826,"Qwen2.5-7B-Instruct, gold evidence, multi-hop: judge accuracy"
+gold_multihop_n_Qwen2.5-7B-Instruct,92.0,multi-hop questions in the 500-question set
+readers_n,5.0,readers in results/readers/tests.csv
+readers_holm_family,60.0,tests in the Holm family of results/readers/tests.csv
+readers_mixed_vs_hybrid_judge_sig,5.0,readers where Mixed memory vs Hybrid turns on judge is positive with Holm p < .05
+readers_mixed_vs_hybrid_F1_sig,3.0,readers where Mixed memory vs Hybrid turns on F1 is positive with Holm p < .05
+readers_mixed_vs_hybrid_EM_sig,0.0,readers where Mixed memory vs Hybrid turns on EM is positive with Holm p < .05
+readers_hybrid_vs_bm25_judge_sig,0.0,readers where Hybrid turns vs BM25 turns on judge is positive with Holm p < .05
+readers_hybrid_vs_bm25_F1_sig,0.0,readers where Hybrid turns vs BM25 turns on F1 is positive with Holm p < .05
+readers_hybrid_vs_bm25_EM_sig,0.0,readers where Hybrid turns vs BM25 turns on EM is positive with Holm p < .05
+readers_judge_none_min,0.092,"lowest judge accuracy over readers, No memory"
+readers_judge_none_max,0.144,"highest judge accuracy over readers, No memory"
+readers_judge_mixed_min,0.386,"lowest judge accuracy over readers, Mixed memory"
+readers_judge_mixed_max,0.498,"highest judge accuracy over readers, Mixed memory"
+audit_judge_agree,90.0,held-out audit: judge agrees with the label
+audit_judge_precision,0.7941176470588235,held-out audit: judge precision (accepted and labeled correct)
+audit_judge_recall,0.9,held-out audit: judge recall of labeled-correct answers
+audit_em_agree,83.0,held-out audit: em agrees with the label
+audit_em_precision,1.0,held-out audit: em precision (accepted and labeled correct)
+audit_em_recall,0.43333333333333335,held-out audit: em recall of labeled-correct answers
+audit_f1_agree,84.0,held-out audit: f1 agrees with the label
+audit_f1_precision,0.7058823529411765,held-out audit: f1 precision (accepted and labeled correct)
+audit_f1_recall,0.8,held-out audit: f1 recall of labeled-correct answers
+audit_n,100.0,answers in the held-out audit
+audit_correct,30.0,audited answers labeled correct
+audit_self_n,36.0,audited answers written by Llama-3.2-3B (the judge model)
+audit_self_agree,32.0,"... of those, the judge agrees with the label"
+mh_n,277.0,multi-hop questions with 2+ evidence turns
+mh_median_best,4.0,median rank of the best-ranked evidence turn (hybrid)
+mh_median_worst,89.0,median rank of the worst-ranked evidence turn (hybrid)
+mh_share_best_top5,0.5631768953068592,share with at least one evidence turn in the top 5
+mh_share_worst_top5,0.11552346570397112,share with every evidence turn in the top 5
+mh_share_worst_top20,0.24187725631768953,share with every evidence turn in the top 20
+mh_median_turns,629.0,median number of turns of those users
+slate_n,427.0,"questions with 2+ evidence turns in the slate experiment (BM25 + RM3, categories 1-5)"
+slate_n_multihop,277.0,"... of those, multi-hop (category 1)"
+lme_d_first_rank_bm25,231.0,"8e91e7d9: rank of the first evidence turn, BM25 (1 / MRR)"
+lme_d_first_rank_minilm,7.0,"8e91e7d9: rank of the first evidence turn, Dense (minilm) (1 / MRR)"
+lme_d_first_rank_hybrid,26.0,"8e91e7d9: rank of the first evidence turn, Hybrid linear a=0.5 (BM25 + minilm) (1 / MRR)"
+pl_case_rank_bm25,8.0,"Xia Tong|relationship|27: rank of the evidence item, BM25 (1 / MRR)"
+pl_case_rank_minilm,1.0,"Xia Tong|relationship|27: rank of the evidence item, Dense (minilm) (1 / MRR)"
+pl_case_rank_hybrid,1.0,"Xia Tong|relationship|27: rank of the evidence item, Hybrid linear a=0.5 (BM25 + minilm) (1 / MRR)"
+qa_f1_hybrid_minus_bm25,0.02028386033231269,"F1 of hybrid top 5 minus Top-5 BM25 (1,536 questions)"
+qa_f1_hybrid_vs_bm25_p,0.0015998400159984002,"paired permutation p, hybrid vs Top-5 BM25 (10,000 sign flips, seed 0)"
+qa_f1_hybrid_minus_rm3,0.01147236003155787,"F1 of hybrid top 5 minus Top-5 BM25 + RM3 (1,536 questions)"
+qa_f1_hybrid_vs_rm3_p,0.061193880611938804,"paired permutation p, hybrid vs Top-5 BM25 + RM3 (10,000 sign flips, seed 0)"
+qa_f1_hybrid_minus_minilm,0.09688728260534407,"F1 of hybrid top 5 minus Top-5 Dense (minilm) (1,536 questions)"
+qa_f1_hybrid_vs_minilm_p,9.999000099990002e-05,"paired permutation p, hybrid vs Top-5 Dense (minilm) (10,000 sign flips, seed 0)"
+units_temporal_f1_summary,0.31513081296652373,"Flan-T5 F1 on temporal questions (category 2), Same budget: summary hybrid"
+units_temporal_f1_turnfact,0.24704369704369705,"Flan-T5 F1 on temporal questions (category 2), Same budget: turn+fact hybrid"
+units_temporal_f1_mixed,0.24876473474604316,"Flan-T5 F1 on temporal questions (category 2), Same budget: mixed hybrid"
+units_temporal_n,321.0,"temporal questions (category 2) in the 1,536-question set"
+answerable_questions,1536.0,LoCoMo questions read by Flan-T5 (adversarial excluded)
+longmemeval_reader_questions,470.0,longmemeval questions read by Flan-T5
+perltqa_reader_questions,500.0,perltqa questions read by Flan-T5

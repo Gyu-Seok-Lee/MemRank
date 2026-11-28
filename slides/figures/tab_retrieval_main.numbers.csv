@@ -1,0 +1,38 @@
+location,shown,source,key,column,format,script
+fig:tab_retrieval_main,.634,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.495,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.794,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.641,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.971,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.664,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.500,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.796,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.635,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.970,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.633,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.503,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.829,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.668,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.946,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.805,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.578,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.419,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.832,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.668,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.766,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.585,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.455,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.306,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.734,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.539,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.699,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.518,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.677,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.519,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.842,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.670,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.967,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.05,design,significance level,,design,

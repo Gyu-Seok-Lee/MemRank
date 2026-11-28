@@ -1,0 +1,13 @@
+location,shown,source,key,column,format,script
+fig:recall_k,1,design,axis tick / design constant,,design,
+fig:recall_k,5,design,axis tick / design constant,,design,
+fig:recall_k,10,design,axis tick / design constant,,design,
+fig:recall_k,15,design,axis tick / design constant,,design,
+fig:recall_k,20,design,axis tick / design constant,,design,
+fig:recall_k,.2,design,axis tick / design constant,,design,
+fig:recall_k,.4,design,axis tick / design constant,,design,
+fig:recall_k,.6,design,axis tick / design constant,,design,
+fig:recall_k,.8,design,axis tick / design constant,,design,
+fig:recall_k,10,design,k,,design,
+fig:recall_k,.677,results/recall_at_k_curve.csv,"{""method"": ""Hybrid linear a=0.5 (BM25 + minilm)"", ""k"": 10}",recall,p3,scripts/slide_data.py
+fig:recall_k,.634,results/recall_at_k_curve.csv,"{""method"": ""BM25"", ""k"": 10}",recall,p3,scripts/slide_data.py

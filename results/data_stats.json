@@ -1,0 +1,8 @@
+{
+  "conversations": 10,
+  "turns": 5882,
+  "turns_with_image": 1226,
+  "qa": 1986,
+  "qa_with_valid_evidence": 1982,
+  "sessions": 272
+}

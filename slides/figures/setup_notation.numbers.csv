@@ -1,0 +1,18 @@
+location,shown,source,key,column,format,script
+fig:setup_notation,8,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 0, ""session""]",,text,scripts/slide_numbers.py
+fig:setup_notation,22,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 1, ""session""]",,text,scripts/slide_numbers.py
+fig:setup_notation,32,results/slide_numbers.csv,"{""key"": ""conv41_sessions""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,0.5,design,hybrid weight alpha,,design,
+fig:setup_notation,663,results/slide_numbers.csv,"{""key"": ""conv41_turns""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,324,results/slide_numbers.csv,"{""key"": ""conv41_facts""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,32,results/slide_numbers.csv,"{""key"": ""conv41_summaries""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,1,design,convex combination,,design,
+fig:setup_notation,3,results/slide_numbers.csv,"{""key"": ""q40_mrr_denominator""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,162,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""Hybrid"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:setup_notation,0,design,evaluated signal weights,,design,
+fig:setup_notation,1,design,indicator value,,design,
+fig:setup_notation,0,design,indicator value,,design,
+fig:setup_notation,5,design,top-5 context,,design,
+fig:setup_notation,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",words,f0,scripts/run_qa_memory.py
+fig:setup_notation,250,design,fixed word budget on LongMemEval and PerLTQA,,design,
+fig:setup_notation,124,results/slide_examples.json,"[""conv-41-q40"", ""budget""]",,text,scripts/slide_numbers.py

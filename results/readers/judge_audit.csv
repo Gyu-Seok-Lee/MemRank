@@ -1,0 +1,101 @@
+reader,qid,condition,question,gold,pred,label
+flan-t5-large,conv-41-q72,Same budget: mixed hybrid,What kind of activities did John and his mates from the online group do as part of their service efforts?,"gave out food and supplies at a homeless shelter, organized a toy drive for kids in need",giving out food at a homeless shelter and organizing a toy drive for kids in need.,1
+Llama-3.2-3B-Instruct,conv-41-q26,Same budget: mixed hybrid,What has Maria done to feel closer to her faith?,"Join a local church, buy a cross necklace",Joined a nearby church.,0
+Llama-3.2-3B-Instruct,conv-43-q89,Oracle evidence,What is John's number one goal in his basketball career?,Winning a championship,Winning a championship.,1
+Llama-3.2-3B-Instruct,conv-43-q82,Top-5 BM25,How does John feel while surfing?,super exciting and free-feeling,Unreal,0
+Llama-3.2-1B-Instruct,conv-43-q115,Same budget: mixed hybrid,How does John describe the game season for his team?,intense with tough losses and great wins,"It was tough, but rewarding.",0
+Llama-3.2-3B-Instruct,conv-42-q100,Oracle evidence,For how long has Nate had his turtles?,3 years,Three years.,1
+Llama-3.2-1B-Instruct,conv-26-q31,Same budget: mixed hybrid,When did Melanie go camping in June?,The week before 27 June 2023,27 June,0
+Llama-3.2-3B-Instruct,conv-43-q171,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What map does Tim show to his friend John?,a map of Middle-earth from LOTR,A map of Middle-earth from LOTR.,1
+Llama-3.2-1B-Instruct,conv-44-q45,Same budget: mixed hybrid,"How many pets will Andrew have, as of December 2023?",three,None.,0
+flan-t5-large,conv-49-q132,Same budget: mixed hybrid,What did Sam offer Evan regarding yoga?,Support and tips,support and assistance with yoga tips.,1
+Llama-3.2-1B-Instruct,conv-44-q112,No memory,What cuisine did Andrew recently try at a new spot in town?,sushi,Italian.,0
+flan-t5-large,conv-49-q150,No memory,What suggestions did Evan give for low-impact exercises?,"swimming, yoga, walking",He suggested walking.,0
+Llama-3.2-1B-Instruct,conv-42-q151,Top-5 Hybrid linear a=0.5 (BM25 + minilm),How did Nate celebrate winning the international tournament?,Taking time off to chill with pets,Nate shared a photo of a woman with purple hair and a black dress.,0
+Llama-3.2-1B-Instruct,conv-44-q112,Top-5 BM25,What cuisine did Andrew recently try at a new spot in town?,sushi,Sushi.,1
+Llama-3.2-1B-Instruct,conv-26-q124,Top-5 BM25,What pets does Melanie have?,Two cats and a dog,Melanie has a guinea pig named Oscar.,0
+Llama-3.2-1B-Instruct,conv-50-q33,Same budget: mixed hybrid,What was Dave doing in San Francisco?,attending a car modification workshop,Dave came back from San Francisco with insights and knowledge on car modification.,0
+Llama-3.2-1B-Instruct,conv-47-q86,Oracle evidence,What type of pizza is James' favorite?,Pepperoni,Pepperoni pizza.,1
+Llama-3.2-3B-Instruct,conv-49-q104,Oracle evidence,"What food did Sam share a photo of on 19 August, 2023?","bowl of spinach, avocado, and strawberries","Spinach, avocado, and strawberries.",1
+flan-t5-large,conv-30-q18,Top-5 Hybrid linear a=0.5 (BM25 + minilm),Do Jon and Gina start businesses out of what they love?,Yes,Yes.,1
+Llama-3.2-1B-Instruct,conv-44-q121,Oracle evidence,"What is Andrew planning to do with Scout, Toby, and Buddy?",Take them to a nearby park,They are going to the park.,1
+flan-t5-large,conv-47-q45,Oracle evidence,What kind of beer does McGee's bar serve?,"Stout, lager",Light beer.,0
+Llama-3.2-1B-Instruct,conv-49-q60,No memory,Which new activity does Sam take up in October 2023?,kayaking,Sam starts a new hobby.,0
+Llama-3.2-1B-Instruct,conv-49-q128,Top-5 Hybrid linear a=0.5 (BM25 + minilm),How does Evan describe the island he grew up on?,A happy place,Happy place.,1
+flan-t5-large,conv-41-q122,Same budget: mixed hybrid,"What motivated Maria and John to discuss potential solutions for their community on 7 July, 2023?",Flood in John's old area,Maria offered to help.,0
+Llama-3.2-1B-Instruct,conv-41-q122,Same budget: mixed hybrid,"What motivated Maria and John to discuss potential solutions for their community on 7 July, 2023?",Flood in John's old area,Maria's offer to help with community issues motivated them.,0
+flan-t5-large,conv-30-q11,Same budget: mixed hybrid,When did Gina get her tattoo?,A few years ago,a few years ago.,1
+Llama-3.2-1B-Instruct,conv-49-q96,Same budget: mixed hybrid,What does the bonsai tree symbolize for Evan?,strength and resilience,Peacefulness.,0
+Llama-3.2-1B-Instruct,conv-26-q125,Top-5 Hybrid linear a=0.5 (BM25 + minilm),Where did Oliver hide his bone once?,In Melanie's slipper,Caroline's photo of Oliver eating parsley.,0
+Llama-3.2-1B-Instruct,conv-50-q13,Top-5 BM25,Would Calvin enjoy performing at the Hollywood Bowl?,Yes; because he enjoys the rush of performing onstage to large crowds,Calvin would enjoy performing at the Hollywood Bowl.,1
+flan-t5-large,conv-48-q70,Top-5 BM25,Is the friend who wrote Deborah the motivational quote no longer alive?,likely yes,Yes.,1
+flan-t5-large,conv-42-q189,No memory,What inspired Nate to start making gaming videos?,Love of gaming and connecting with others who enjoy it too,He was inspired by the 'Steam' video game.,0
+Llama-3.2-3B-Instruct,conv-50-q139,Same budget: mixed hybrid,What realization did the nightclub experience bring to Calvin?,"how much music means to him, it's like his passion and purpose",It inspires him to keep pushing his music.,0
+Llama-3.2-1B-Instruct,conv-49-q129,Top-5 BM25,What was the main reason for Evan's frustration with his new Prius breaking down?,He relied on it for his active lifestyle and road trips,New car breaking down.,0
+flan-t5-large,conv-48-q71,Same budget: mixed hybrid,When did Deborah go to a community meetup?,last week of August 2023,last Friday.,0
+Llama-3.2-1B-Instruct,conv-43-q39,No memory,What year did Tim go to the Smoky Mountains?,2022,2018,0
+flan-t5-large,conv-43-q55,No memory,When did John start playing professionally?,"May, 2023",He started playing professionally in the late 1980s.,0
+Llama-3.2-3B-Instruct,conv-49-q140,Top-5 BM25,How did Evan feel when he painted the piece with the bird flying over it?,a sense of joy and freedom,"A mix of emotions - sad, mad, and hopeful.",0
+flan-t5-large,conv-26-q35,Same budget: mixed hybrid,When did Melanie go camping in July?,two weekends before 17 July 2023,two weekends ago.,0
+Llama-3.2-1B-Instruct,conv-26-q149,Same budget: mixed hybrid,What do Melanie's family give her?,Strength and motivation,Family love and motivation.,0
+Llama-3.2-1B-Instruct,conv-43-q105,Same budget: mixed hybrid,What is Tim excited to see at Universal Studios?,The Harry Potter stuff,Harry Potter stuff.,1
+flan-t5-large,conv-48-q188,Same budget: mixed hybrid,What outdoor activity did Jolene suggest doing together with Deborah?,Surfing,exploring nature.,0
+Llama-3.2-1B-Instruct,conv-49-q128,Oracle evidence,How does Evan describe the island he grew up on?,A happy place,Happy place,1
+Llama-3.2-3B-Instruct,conv-43-q63,No memory,When did John organize a basketball camp for kids?,summer 2023,I don't have that information.,0
+Llama-3.2-3B-Instruct,conv-44-q54,Same budget: mixed hybrid,What activity do Audrey's dogs like to do in the dog park?,"Play fetch with ball and frisbee, run around and meet other dogs",Socializing and getting lots of exercise.,0
+Llama-3.2-1B-Instruct,conv-26-q82,No memory,What did the charity race raise awareness for?,mental health,I don't have any information about a charity race.,0
+Llama-3.2-3B-Instruct,conv-49-q36,Top-5 BM25,What kind of foods or recipes has Sam recommended to Evan?,"grilled vegetables, grilled chicken and veggie stir-fry, poutine",Grilled salmon and healthy recipes.,0
+flan-t5-large,conv-44-q39,Oracle evidence,What did Audrey get wtih having so many dogs?,Companionship,A tattoo.,0
+flan-t5-large,conv-44-q28,Oracle evidence,What is something that Audrey often dresses up her dogs with?,Hats,Party hats.,1
+Llama-3.2-3B-Instruct,conv-26-q82,No memory,What did the charity race raise awareness for?,mental health,Multiple Sclerosis.,0
+flan-t5-large,conv-50-q45,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What shared activities do Dave and Calvin have?,Working on cars,Music.,0
+Llama-3.2-3B-Instruct,conv-41-q83,Oracle evidence,What areas is John particularly interested in for policymaking?,education and infrastructure,Improving education and infrastructure.,1
+Llama-3.2-3B-Instruct,conv-42-q47,Same budget: mixed hybrid,What places has Nate met new people?,A tournament and agaming convention.,"Game convention, regional video game tournament, and doggy playdates.",1
+Llama-3.2-1B-Instruct,conv-49-q155,No memory,How does Evan describe being out on the water while kayaking and watching the sunset?,peaceful,He says it's peaceful and beautiful.,1
+flan-t5-large,conv-26-q90,Top-5 BM25,How long have Mel and her husband been married?,Mel and her husband have been married for 5 years.,a year.,0
+Llama-3.2-1B-Instruct,conv-26-q104,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What book did Caroline recommend to Melanie?,"""Becoming Nicole""","Caroline recommended ""The Alchemist""",0
+Llama-3.2-1B-Instruct,conv-41-q42,Top-5 BM25,What area was hit by a flood?,West County,Pacific Northwest.,0
+Llama-3.2-3B-Instruct,conv-43-q63,Same budget: mixed hybrid,When did John organize a basketball camp for kids?,summer 2023,Last summer.,0
+Llama-3.2-3B-Instruct,conv-50-q110,Top-5 BM25,What plans do Calvin and Dave have for when Calvin visits Boston?,Check out Dave's garage and maybe get some ideas for future projects,"Calvin and Dave don't mention specific plans, but Calvin mentions visiting parks and having a place to stay.",0
+Llama-3.2-3B-Instruct,conv-50-q134,No memory,What is the toughest part of car restoration according to Dave?,Paying extra attention to detail,Finding original parts.,0
+Llama-3.2-3B-Instruct,conv-44-q59,Top-5 Hybrid linear a=0.5 (BM25 + minilm),"How long has it been since Andrew adopted his first pet, as of November 2023?",4 months,About 2 years.,0
+Llama-3.2-3B-Instruct,conv-44-q79,Top-5 BM25,"What is Audrey's favorite recipe that she shares with Andrew on 3 July, 2023?",Chicken Pot Pie,Chicken Pot Pie,1
+flan-t5-large,conv-42-q32,Same budget: mixed hybrid,Where did Joanna travel to in July 2022?,Woodhaven,Woodhaven.,1
+Llama-3.2-1B-Instruct,conv-50-q107,Same budget: mixed hybrid,What emotion does Dave mention feeling when he sees the relief of someone whose car he fixed?,Proud,Relief.,0
+Llama-3.2-3B-Instruct,conv-42-q44,No memory,When did Nate win a lot of money in a video game tournament?,September 2022,I couldn't find any information about Nate winning a lot of money in a video game tournament.,0
+Llama-3.2-3B-Instruct,conv-49-q102,No memory,"What dish did Sam make on 18 August, 2023 that turned out flavorful?",grilled dish with salmon and vegetables,Chicken Fajitas.,0
+flan-t5-large,conv-43-q33,Oracle evidence,When does John plan on traveling with his team on a team trip?,"October, 2023",Next month.,0
+Llama-3.2-1B-Instruct,conv-48-q11,Same budget: mixed hybrid,Is Deborah married?,yes,No,0
+Llama-3.2-3B-Instruct,conv-44-q76,Oracle evidence,How long does Audrey typically walk her dogs for?,about an hour,About an hour.,1
+flan-t5-large,conv-49-q46,Top-5 BM25,How do Evan and Sam use creative outlets to cope with life's challenges?,"Evan and Sam use creative activities, like painting and writing, as therapeutic tools to express themselves and cope with stress.",They paint together.,0
+Llama-3.2-1B-Instruct,conv-41-q41,Oracle evidence,Does John live close to a beach or the mountains?,beach,Beach,1
+Llama-3.2-3B-Instruct,conv-42-q73,Top-5 BM25,What state did Joanna visit in summer 2021?,Indiana,Fort Wayne,0
+Llama-3.2-1B-Instruct,conv-48-q0,Same budget: mixed hybrid,What kind of project was Jolene working on in the beginning of January 2023?,electricity engineering project,Electrical engineering project.,1
+Llama-3.2-1B-Instruct,conv-44-q12,Same budget: mixed hybrid,What outdoor activities has Andrew done other than hiking in nature?,"rock climbing, fishing, camping",Kayaking,0
+Llama-3.2-1B-Instruct,conv-44-q37,No memory,When did Audrey get into an accident in the park?,"between October 19 and 24, 2023",She got into an accident in the park.,0
+Llama-3.2-1B-Instruct,conv-49-q140,Top-5 Hybrid linear a=0.5 (BM25 + minilm),How did Evan feel when he painted the piece with the bird flying over it?,a sense of joy and freedom,Joyful.,0
+Llama-3.2-3B-Instruct,conv-42-q173,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What encouragement does Nate give to Joanna after her setback?,"rejections don't define her, keep grinding and she'll find the perfect opportunity",Your encouragement really means a lot.,0
+Llama-3.2-1B-Instruct,conv-43-q135,Same budget: mixed hybrid,How does Tim stay motivated during difficult study sessions?,Visualizing goals and success,John visualizes his goals and success for focus and motivation.,0
+flan-t5-large,conv-26-q84,Same budget: mixed hybrid,How does Melanie prioritize self-care?,"by carving out some me-time each day for activities like running, reading, or playing the violin","When she looks after herself, she's able to better look after her family.",0
+Llama-3.2-1B-Instruct,conv-48-q162,Top-5 BM25,What type of projects is Jolene interested in getting involved in the future?,Sustainable initiatives and developing innovative solutions for environmental issues,Sustainable initiatives and social causes.,0
+flan-t5-large,conv-48-q53,Top-5 BM25,When did Jolene adopt her snake Susie?,in 2021,two years ago.,0
+Llama-3.2-3B-Instruct,conv-50-q97,Same budget: mixed hybrid,What does Dave say is important for making his custom cars unique?,attention to small details,A modern twist and unique style.,0
+Llama-3.2-3B-Instruct,conv-48-q154,No memory,What feeling does Deborah get when she thinks about the time spent with her mom at their special spot?,peace and gratitude,Warm nostalgia.,0
+Llama-3.2-3B-Instruct,conv-42-q54,Top-5 Hybrid linear a=0.5 (BM25 + minilm),When was Joanna's second movie script shown on the big screens?,"The Sunday before 25October, 2022.",Last Sunday.,0
+Llama-3.2-3B-Instruct,conv-42-q164,Top-5 BM25,"What game has Nate been playing nonstop with a futuristic setting and gameplay on October 9, 2022?",Cyberpunk 2077,Cyberpunk 2077,1
+Llama-3.2-1B-Instruct,conv-49-q35,Top-5 BM25,When was Evan's son injured at soccer?,"Saturday before August 15, 2023.",Tuesday,0
+flan-t5-large,conv-47-q115,Top-5 BM25,What is John organizing with his siblings?,a gaming night,A tournament for charity.,0
+flan-t5-large,conv-30-q11,Top-5 BM25,When did Gina get her tattoo?,A few years ago,a few years ago.,1
+flan-t5-large,conv-50-q64,Same budget: mixed hybrid,What activities has Dave participated in with his friends?,"weekly visits to local parks, countryside roadtrip, celebration of the opening of his car maintenance shop, card-playing nights",Hanging out at parks and arranging regular walks.,0
+flan-t5-large,conv-41-q19,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What damages have happened to John's car?,"Broken windshield, Car broke down",broken windshield.,0
+Llama-3.2-3B-Instruct,conv-41-q57,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What causes has John done events for?,"Toy drive, Community food drive, veterans, domestic violence",Victims of domestic abuse.,0
+Llama-3.2-1B-Instruct,conv-50-q114,No memory,Which song from the childhood of Calvin brings back memories of a road trip with his dad?,"""California Love""","""Road Trip""",0
+Llama-3.2-1B-Instruct,conv-48-q134,No memory,For how long has Jolene had Seraphim as a pet?,one year,I don't have any information about Jolene or Seraphim.,0
+Llama-3.2-3B-Instruct,conv-50-q110,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What plans do Calvin and Dave have for when Calvin visits Boston?,Check out Dave's garage and maybe get some ideas for future projects,They plan to grab a bite together.,0
+flan-t5-large,conv-30-q8,Same budget: mixed hybrid,When was Jon in Paris?,28 January 2023,Yesterday.,0
+Llama-3.2-1B-Instruct,conv-48-q71,Same budget: mixed hybrid,When did Deborah go to a community meetup?,last week of August 2023,"2:14 pm on 3 September, 2023",0
+Llama-3.2-1B-Instruct,conv-30-q74,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What does Jon plan to do at the grand opening of his dance studio?,savor all the good vibes,Jon plans to open the dance studio.,0
+Llama-3.2-1B-Instruct,conv-42-q189,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What inspired Nate to start making gaming videos?,Love of gaming and connecting with others who enjoy it too,Creating gaming content for YouTube.,0
+Llama-3.2-3B-Instruct,conv-42-q151,Top-5 Hybrid linear a=0.5 (BM25 + minilm),How did Nate celebrate winning the international tournament?,Taking time off to chill with pets,"Nate didn't mention celebrating the tournament, but he did mention that he was helping friends reset their high scores, implying he was still in the gaming mindset.",0
+Llama-3.2-1B-Instruct,conv-42-q57,Top-5 Hybrid linear a=0.5 (BM25 + minilm),When did Joanna plan to go over to Nate's and share recipes?,"5 November, 2022.","3:56 pm on 4 November, 2022",0
+Llama-3.2-1B-Instruct,conv-26-q97,Top-5 BM25,What workshop did Caroline attend recently?,LGBTQ+ counseling workshop,Caroline attended a pottery workshop.,0

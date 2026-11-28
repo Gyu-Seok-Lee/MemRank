@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llccccccc}
+\toprule
+ & & \multicolumn{3}{c}{LoCoMo} & \multicolumn{2}{c}{LongMemEval-S} & \multicolumn{2}{c}{PerLTQA} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Type & Ranker & R@10 & NDCG@10 & MRR & R@10 & NDCG@10 & R@10 & NDCG@10 \\
+\midrule
+Lexical & BM25 & .634 & .495 & .477 & .794 & .641 & \textbf{.971} & \textbf{.817} \\
+ & BM25 + RM3 & \underline{.664}$^\dagger$ & .500$^\dagger$ & .474 & .796 & .635 & \underline{.970} & \textbf{.817} \\
+ & QL (Dirichlet) & .633 & \underline{.503}$^\dagger$ & \underline{.490}$^\dagger$ & .829$^\dagger$ & \underline{.668}$^\dagger$ & .946 & .805 \\
+\midrule
+Vector space & TF-IDF & .578 & .419 & .394 & \underline{.832}$^\dagger$ & \underline{.668}$^\dagger$ & .766 & .585 \\
+ & LSA & .358 & .234 & .222 & .587 & .410 & .817 & .604 \\
+ & GloVe avg. & .495 & .360 & .348 & .684 & .537 & .641 & .465 \\
+\midrule
+Dense & MiniLM & .455 & .306 & .289 & .734 & .539 & .699 & .518 \\
+\midrule
+Hybrid & RRF (BM25, LSA) & .463 & .322 & .308 & .716 & .533 & .943 & .743 \\
+ & Linear (BM25, LSA) & .598 & .457 & .442 & .775 & .613 & .966 & \underline{.816} \\
+ & RRF (BM25, MiniLM) & .590 & .417 & .398 & .829$^\dagger$ & .631 & .926 & .713 \\
+ & Linear (BM25, MiniLM) & \textbf{.677}$^\dagger$ & \textbf{.519}$^\dagger$ & \textbf{.497}$^\dagger$ & \textbf{.842}$^\dagger$ & \textbf{.670}$^\dagger$ & .967 & \textbf{.817} \\
+\bottomrule
+\end{tabular}
+\caption{Evidence retrieval. LoCoMo: 1{,}982 questions, turns with image captions; LongMemEval-S: 470 questions, turn level; PerLTQA: 8{,}588 questions, memory items. Best in bold, second underlined. $^\dagger$: better than BM25, paired permutation test (10{,}000 sign flips), Holm-corrected over the 10 rankers in each column, $p<0.05$.}
+\label{tab:retrieval}
+\end{table}

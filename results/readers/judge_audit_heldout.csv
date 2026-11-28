@@ -1,0 +1,101 @@
+reader,qid,condition,question,gold,pred,label
+Llama-3.2-1B-Instruct,conv-41-q86,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What did John do that put a strain on his wallet?,His car broke down,Car breakdown.,1
+Llama-3.2-3B-Instruct,conv-42-q35,Top-5 BM25,When did Nate take time off to chill with his pets?,"The weekend of 22August, 2022.",This weekend.,0
+flan-t5-large,conv-30-q39,No memory,What is Gina's favorite style of dance?,Contemporary,ballet.,0
+Llama-3.2-1B-Instruct,conv-42-q32,Oracle evidence,Where did Joanna travel to in July 2022?,Woodhaven,"Woodhaven, a small town in the Midwest.",1
+flan-t5-large,conv-44-q39,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What did Audrey get wtih having so many dogs?,Companionship,A tattoo.,0
+Llama-3.2-3B-Instruct,conv-49-q8,Oracle evidence,What hobby did Evan start practicing a few years ago that he enjoys?,Watercolor painting,Painting.,0
+Llama-3.2-3B-Instruct,conv-43-q36,Oracle evidence,Who is Tim and John's favorite basketball player?,LeBron James,LeBron James.,1
+flan-t5-large,conv-48-q190,Top-5 BM25,What did Deborah find freeing at the music festival?,Dancing and bopping around,to dance and bop around.,1
+Llama-3.2-1B-Instruct,conv-48-q165,No memory,"What type of classes did Jolene and her partner check out during their trip to Rio de Janeiro on 30 August, 2023?",Yoga classes,I don't have any information about a conversation between Jolene and her partner.,0
+Llama-3.2-3B-Instruct,conv-26-q60,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What instruments does Melanie play?,clarinet and violin,"Clarinet, guitar.",0
+Llama-3.2-3B-Instruct,conv-48-q51,No memory,When did Jolene buy a new aquarium for Seraphim?,"24 June, 2023",I don't have that information.,0
+flan-t5-large,conv-42-q90,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What is Nate's favorite movie trilogy?,Lord of the Rings,"The World Building, Battles, and Storytelling.",0
+Llama-3.2-3B-Instruct,conv-30-q10,Oracle evidence,When did Gina team up with a local artist for some cool designs?,"February, 2023",February 2023,1
+Llama-3.2-3B-Instruct,conv-44-q39,No memory,What did Audrey get wtih having so many dogs?,Companionship,A big house.,0
+flan-t5-large,conv-49-q104,Top-5 Hybrid linear a=0.5 (BM25 + minilm),"What food did Sam share a photo of on 19 August, 2023?","bowl of spinach, avocado, and strawberries",Chicken and veggie stir-fry.,0
+flan-t5-large,conv-42-q44,Oracle evidence,When did Nate win a lot of money in a video game tournament?,September 2022,last week.,0
+flan-t5-large,conv-42-q47,Top-5 BM25,What places has Nate met new people?,A tournament and agaming convention.,a game convention.,0
+Llama-3.2-3B-Instruct,conv-26-q78,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What items has Melanie bought?,"Figurines, shoes",Figurines,0
+Llama-3.2-1B-Instruct,conv-44-q121,Top-5 Hybrid linear a=0.5 (BM25 + minilm),"What is Andrew planning to do with Scout, Toby, and Buddy?",Take them to a nearby park,"Scout, Toby, and Buddy.",0
+flan-t5-large,conv-26-q31,Same budget: mixed hybrid,When did Melanie go camping in June?,The week before 27 June 2023,Last week.,0
+flan-t5-large,conv-41-q121,Top-5 Hybrid linear a=0.5 (BM25 + minilm),How did the flood impact the homes in John's old area?,Lots of homes were ruined.,The infrastructure wasn't great so lots of homes were ruined.,1
+Llama-3.2-3B-Instruct,conv-41-q11,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What people has Maria met and helped while volunteering?,"David, Jean, Cindy, Laura","Jean, a woman at the homeless shelter, and a family on the streets.",0
+Llama-3.2-1B-Instruct,conv-48-q118,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What is one of Jolene's favorite dishes?,lasagna,Lasagna.,1
+Llama-3.2-3B-Instruct,conv-41-q18,Same budget: mixed hybrid,Who did John go to yoga with?,Rob,A colleague.,0
+flan-t5-large,conv-43-q120,Oracle evidence,How does John feel about being seen as a mentor by some of the younger players?,It feels great,He feels fulfilled.,0
+Llama-3.2-3B-Instruct,conv-50-q89,Oracle evidence,What kind of music has Calvin been creating lately?,experimenting with different genres,Electronic,0
+Llama-3.2-1B-Instruct,conv-44-q4,Top-5 BM25,When did Audrey make muffins for herself?,The week of April 3rd to 9th,"16 April, 2023",0
+Llama-3.2-3B-Instruct,conv-50-q20,No memory,Who inspired Dave's passion for car engineering?,His Dad,His father.,1
+flan-t5-large,conv-50-q91,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What car brand does Calvin own that he is proud of?,Ferrari,Ferrari.,1
+flan-t5-large,conv-43-q137,No memory,"What was the setback Tim faced in his writing project on 21 November, 2023?",Story based on experiences in the UK didn't go as planned,He lost his job.,0
+flan-t5-large,conv-41-q89,Same budget: mixed hybrid,Why did John start blogging about politics and policies?,raise awareness and start conversations to create positive change,He wants to make a real impact.,0
+Llama-3.2-3B-Instruct,conv-43-q127,Top-5 BM25,What hobby is a therapy for John when away from the court?,Cooking,Cooking,1
+flan-t5-large,conv-48-q72,Top-5 Hybrid linear a=0.5 (BM25 + minilm),When did Jolene's parents give her first console?,when she was 10,When she was 10.,1
+Llama-3.2-1B-Instruct,conv-47-q24,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What kind of games has James tried to develop?,"football simulator, virtual world inspired by Witcher 3",Board games,0
+Llama-3.2-1B-Instruct,conv-44-q54,Oracle evidence,What activity do Audrey's dogs like to do in the dog park?,"Play fetch with ball and frisbee, run around and meet other dogs",Playing fetch.,0
+Llama-3.2-3B-Instruct,conv-41-q31,Top-5 BM25,When did John get his dog Max?,In 2013,Last summer.,0
+flan-t5-large,conv-48-q188,Oracle evidence,What outdoor activity did Jolene suggest doing together with Deborah?,Surfing,hiking.,0
+Llama-3.2-1B-Instruct,conv-50-q119,Same budget: mixed hybrid,What does working on cars represent for Dave?,Therapy and a way to get away from everyday stress,"Catharsis, stress relief, and personal fulfillment.",1
+Llama-3.2-3B-Instruct,conv-26-q54,Top-5 Hybrid linear a=0.5 (BM25 + minilm),When did Caroline draw a self-portrait?,The week before 23 August 2023,Last week.,0
+Llama-3.2-1B-Instruct,conv-43-q129,Same budget: mixed hybrid,How will John share the honey garlic chicken recipe with the other person?,write it down and mail it,John will share the recipe with Tim.,0
+Llama-3.2-3B-Instruct,conv-26-q20,Same budget: mixed hybrid,When did Melanie go to the museum?,5 July 2023,Yesterday,0
+Llama-3.2-1B-Instruct,conv-48-q155,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What habits does Jolene practice to feel balanced?,"yoga, meditation, walks, and mindfulness",Yoga and meditation.,0
+flan-t5-large,conv-43-q90,Same budget: mixed hybrid,What organization is John teaming up with for his charity work?,A local organization helping disadvantaged kids with sports and school,a local organization that helps disadvantaged kids with sports and school.,1
+Llama-3.2-3B-Instruct,conv-44-q100,Top-5 BM25,What was the reason Audrey couldn't walk her dogs for a period of time?,Knee injury,Knee injury.,1
+flan-t5-large,conv-41-q84,Same budget: mixed hybrid,"What did Maria participate in last weekend before April 10, 2023?",a 5K charity run,a 5K charity run for a homeless shelter.,1
+Llama-3.2-1B-Instruct,conv-50-q97,Same budget: mixed hybrid,What does Dave say is important for making his custom cars unique?,attention to small details,Modern twist and unique style.,0
+Llama-3.2-3B-Instruct,conv-41-q119,Top-5 BM25,How often does John get to see sunsets like the one he shared with Maria?,At least once a week,Plenty of times.,0
+Llama-3.2-1B-Instruct,conv-26-q21,Same budget: mixed hybrid,When did Caroline have a picnic?,The week before 6 July 2023,"6:55 pm on 20 October, 2023",0
+flan-t5-large,conv-44-q9,Oracle evidence,What kind of classes or groups has Audrey joined to take better care of her dogs?,"positive reinforcement training workshop to bond with pets, dog training course, agility training course, grooming course, dog-owners group",agility classes.,0
+Llama-3.2-1B-Instruct,conv-26-q52,Oracle evidence,What are Melanie's pets' names?,"Oliver, Luna, Bailey",Melanie's pets are Oliver and Bailey.,0
+Llama-3.2-1B-Instruct,conv-48-q51,Oracle evidence,When did Jolene buy a new aquarium for Seraphim?,"24 June, 2023","9:20 am on 26 June, 2023",0
+Llama-3.2-1B-Instruct,conv-48-q156,Same budget: mixed hybrid,Which yoga pose is Jolene a fan of for rest and calmness?,savasana (the corpse pose),Savasana.,1
+Llama-3.2-1B-Instruct,conv-26-q3,Top-5 BM25,What did Caroline research?,Adoption agencies,Adoption agencies.,1
+flan-t5-large,conv-42-q112,No memory,What is Joanna's project called in the writers group?,"""Finding Home""",The Writer's Workshop.,0
+Llama-3.2-3B-Instruct,conv-43-q77,No memory,What was the highest number of points John scored in a game recently?,40 points,I don't have that information.,0
+Llama-3.2-3B-Instruct,conv-43-q63,Top-5 Hybrid linear a=0.5 (BM25 + minilm),When did John organize a basketball camp for kids?,summer 2023,Last summer.,0
+Llama-3.2-3B-Instruct,conv-26-q101,No memory,Did Melanie make the black and white bowl in the photo?,Yes,"No, it was Emma.",0
+Llama-3.2-1B-Instruct,conv-43-q8,No memory,Which outdoor gear company likely signed up John for an endorsement deal?,Under Armour,REI,0
+Llama-3.2-3B-Instruct,conv-42-q113,Same budget: mixed hybrid,What is Nate's favorite genre of movies?,Fantasy and sci-fi,Fantasy and sci-fi.,1
+Llama-3.2-1B-Instruct,conv-44-q105,Top-5 BM25,What type of games do Audrey's dogs like to play at the park?,Fetch and Frisbee,They like to play fetch.,0
+flan-t5-large,conv-42-q35,Top-5 Hybrid linear a=0.5 (BM25 + minilm),When did Nate take time off to chill with his pets?,"The weekend of 22August, 2022.",this weekend.,0
+flan-t5-large,conv-48-q51,No memory,When did Jolene buy a new aquarium for Seraphim?,"24 June, 2023",in the summer.,0
+Llama-3.2-3B-Instruct,conv-44-q52,Top-5 BM25,What is something that Andrew could do to make birdwatching hobby to fit in his city schedule?,Install a bird feeder outside where he can see the birds without going outdoors.,Find local birdwatching spots.,0
+Llama-3.2-1B-Instruct,conv-42-q155,Top-5 BM25,What is Nate's favorite dish from the cooking show he hosted?,Coconut milk ice cream,Vegan ice cream recipes.,0
+Llama-3.2-1B-Instruct,conv-47-q10,Oracle evidence,When did James adopt Ned?,first week of April 2022,12 April 2022,0
+Llama-3.2-3B-Instruct,conv-44-q68,Top-5 Hybrid linear a=0.5 (BM25 + minilm),Why did Audrey sign up for a workshop about bonding with pets?,Strengthen the bond with her pets,To strengthen her bond with her pets.,1
+Llama-3.2-3B-Instruct,conv-50-q4,Top-5 Hybrid linear a=0.5 (BM25 + minilm),Which country do Calvin and Dave want to meet in?,United States,Boston,0
+Llama-3.2-3B-Instruct,conv-43-q63,Oracle evidence,When did John organize a basketball camp for kids?,summer 2023,Last summer.,0
+Llama-3.2-3B-Instruct,conv-41-q144,No memory,What activity did John and Max enjoy together last summer?,Camping,Hiking.,0
+Llama-3.2-3B-Instruct,conv-41-q43,Oracle evidence,When was John's old area hit with a flood?,The week before 7 July 2023,Last week.,0
+flan-t5-large,conv-47-q6,No memory,Does James live in Connecticut?,Likely yes,Yes.,1
+Llama-3.2-3B-Instruct,conv-48-q100,Same budget: mixed hybrid,"What project did Jolene finish last week before 23 January, 2023?",an electrical engineering project,"There is no memory about the project Jolene finished before 23 January, 2023.",0
+flan-t5-large,conv-48-q136,Oracle evidence,Which new yoga pose did Deborah share a photo of?,tree pose,tree pose.,1
+Llama-3.2-1B-Instruct,conv-48-q80,Same budget: mixed hybrid,Has Jolene tried surfing?,no,No,1
+flan-t5-large,conv-26-q36,No memory,When did Caroline join a mentorship program?,The weekend before 17 July 2023,when she was in high school.,0
+Llama-3.2-1B-Instruct,conv-43-q93,No memory,Why did John's teammates sign the basketball they gave him?,to show their friendship and appreciation,They gave it to him as a gift.,0
+Llama-3.2-1B-Instruct,conv-49-q69,Oracle evidence,Which two significant life events occur in Evan's life in December 2023 with his partner?,his partner gets pregnant and they get married,"Partner, marriage, and pregnancy.",1
+Llama-3.2-1B-Instruct,conv-30-q52,Oracle evidence,What did Jon say about creating a special experience for customers?,It's the key to making them feel welcome and coming back,Creating a special experience for customers is the key to making them feel welcome and coming back.,1
+Llama-3.2-1B-Instruct,conv-41-q135,Top-5 BM25,Why does Maria think it's important for younger generations to visit military memorials?,To remember and appreciate those who served,Maria thinks it's important for younger generations to visit military memorials to remember and appreciate those who served.,1
+flan-t5-large,conv-44-q4,Same budget: mixed hybrid,When did Audrey make muffins for herself?,The week of April 3rd to 9th,last week.,0
+Llama-3.2-3B-Instruct,conv-48-q64,No memory,Does Deborah like cats?,Yes,"No, she dislikes them.",0
+Llama-3.2-3B-Instruct,conv-50-q64,Same budget: mixed hybrid,What activities has Dave participated in with his friends?,"weekly visits to local parks, countryside roadtrip, celebration of the opening of his car maintenance shop, card-playing nights","card nights, walks, road trips, car shows.",0
+Llama-3.2-3B-Instruct,conv-49-q49,No memory,Who was injured in Evan's family?,Evan's son and Evan himself,Evan's sister,0
+Llama-3.2-1B-Instruct,conv-26-q20,Top-5 BM25,When did Melanie go to the museum?,5 July 2023,6 July,0
+Llama-3.2-1B-Instruct,conv-42-q113,No memory,What is Nate's favorite genre of movies?,Fantasy and sci-fi,Classic Westerns.,0
+flan-t5-large,conv-48-q19,Oracle evidence,How many times has Jolene been to France?,two times,a year ago.,0
+Llama-3.2-1B-Instruct,conv-43-q115,No memory,How does John describe the game season for his team?,intense with tough losses and great wins,"""Championship season, we're on fire.""",0
+Llama-3.2-3B-Instruct,conv-42-q32,Same budget: mixed hybrid,Where did Joanna travel to in July 2022?,Woodhaven,"Woodhaven, a small town in the Midwest.",1
+flan-t5-large,conv-43-q79,Top-5 Hybrid linear a=0.5 (BM25 + minilm),What kind of deals did John sign with Nike and Gatorade?,"basketball shoe and gear deal with Nike, potential sponsorship deal with Gatorade",Basketball shoe and gear deal.,0
+flan-t5-large,conv-47-q137,Oracle evidence,What kind of games is James excited to play with his new video card?,RPGs,RPGs.,1
+flan-t5-large,conv-41-q69,Oracle evidence,What did Maria donate to a homeless shelter in December 2023?,old car,her old car.,1
+Llama-3.2-1B-Instruct,conv-44-q12,No memory,What outdoor activities has Andrew done other than hiking in nature?,"rock climbing, fishing, camping",He has gone fishing.,0
+flan-t5-large,conv-43-q41,No memory,What kind of fiction stories does Tim write?,Fantasy stories with plot twists,Horror.,0
+Llama-3.2-1B-Instruct,conv-26-q122,No memory,Why did Melanie choose to use colors and patterns in her pottery project?,She wanted to catch the eye and make people smile.,She wanted to express her emotions.,0
+Llama-3.2-3B-Instruct,conv-26-q133,Oracle evidence,What precautionary sign did Melanie see at the café?,A sign stating that someone is not being able to leave,Someone is not being able to leave.,1
+flan-t5-large,conv-49-q76,No memory,When did Evan finish the painting that's hanging in the exhibit?,"few days before 17 December, 2023.",1899.,0
+Llama-3.2-3B-Instruct,conv-44-q102,No memory,Why does Audrey make jewelry out of recycled objects?,To show love for creativity and sustainability,She wants to reduce waste.,0
+flan-t5-large,conv-41-q110,No memory,"What exciting news did Maria share on 16 June, 2023?",joined a gym,She was pregnant.,0
+Llama-3.2-3B-Instruct,conv-26-q123,Top-5 BM25,What pet does Caroline have?,guinea pig,Dog,0
+Llama-3.2-1B-Instruct,conv-49-q14,Top-5 BM25,What is Evan's favorite food?,Ginger snaps,Ginger snaps.,1

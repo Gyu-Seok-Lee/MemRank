@@ -1,0 +1,9 @@
+dataset,kind,users,units_per_user
+longmemeval,session,470,47.7
+longmemeval,turn,470,492.78
+longmemeval,all,470,540.48
+perltqa,dialogue,32,20.97
+perltqa,event,32,22.53
+perltqa,profile,32,13.41
+perltqa,relationship,32,9.44
+perltqa,all,32,66.34

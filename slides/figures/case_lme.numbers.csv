@@ -1,0 +1,24 @@
+location,shown,source,key,column,format,script
+fig:case_lme,4,results/slide_examples.json,"[""lme-8e91e7d9"", ""gold""]",,text,scripts/slide_numbers.py
+fig:case_lme,3,results/slide_examples.json,"[""lme-8e91e7d9"", ""evidence"", 0, ""text""]",,text,scripts/slide_numbers.py
+fig:case_lme,1,design,axis tick / design constant,,design,
+fig:case_lme,5,design,axis tick / design constant,,design,
+fig:case_lme,10,design,axis tick / design constant,,design,
+fig:case_lme,50,design,axis tick / design constant,,design,
+fig:case_lme,100,design,axis tick / design constant,,design,
+fig:case_lme,300,design,axis tick / design constant,,design,
+fig:case_lme,7,results/slide_numbers.csv,"{""key"": ""lme_d_first_rank_minilm""}",value,int,scripts/slide_numbers.py
+fig:case_lme,26,results/slide_numbers.csv,"{""key"": ""lme_d_first_rank_hybrid""}",value,int,scripts/slide_numbers.py
+fig:case_lme,231,results/slide_numbers.csv,"{""key"": ""lme_d_first_rank_bm25""}",value,int,scripts/slide_numbers.py
+fig:case_lme,250,design,"word budget, LongMemEval and PerLTQA",,design,
+fig:case_lme,1,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,2,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,5,results/slide_examples.json,"[""lme-8e91e7d9"", ""hybrid_top5"", 2, ""text""]",,text,scripts/slide_numbers.py
+fig:case_lme,11,results/slide_examples.json,"[""lme-8e91e7d9"", ""hybrid_top5"", 2, ""text""]",,text,scripts/slide_numbers.py
+fig:case_lme,3,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,4,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,5,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,2,results/slide_examples.json,"[""lme-8e91e7d9"", ""pred"", ""Hybrid""]",,text,scripts/slide_numbers.py
+fig:case_lme,2,results/slide_examples.json,"[""lme-8e91e7d9"", ""pred"", ""BM25""]",,text,scripts/slide_numbers.py
+fig:case_lme,193,results/slide_numbers.csv,"{""key"": ""comp_minilm_only""}",value,int,scripts/slide_numbers.py
+fig:case_lme,93,results/slide_numbers.csv,"{""key"": ""comp_minilm_only_dropped""}",value,int,scripts/slide_numbers.py

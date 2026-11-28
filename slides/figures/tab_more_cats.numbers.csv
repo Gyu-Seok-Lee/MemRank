@@ -1,0 +1,26 @@
+location,shown,source,key,column,format,script
+fig:tab_more_cats,.112,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",knowledge-update,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.107,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",multi-session,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.093,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",single-session-assistant,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.044,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",single-session-preference,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.133,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",single-session-user,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.284,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",temporal-reasoning,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.427,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",knowledge-update,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.109,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",multi-session,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.598,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",single-session-assistant,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.087,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",single-session-preference,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.769,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",single-session-user,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.279,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",temporal-reasoning,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.460,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",knowledge-update,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.137,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",multi-session,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.624,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",single-session-assistant,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.086,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",single-session-preference,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.827,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",single-session-user,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.282,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",temporal-reasoning,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.609,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",knowledge-update,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.170,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",multi-session,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.699,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",single-session-assistant,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.119,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",single-session-preference,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.873,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",single-session-user,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.412,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",temporal-reasoning,p3,scripts/run_qa_more.py
+fig:tab_more_cats,250,design,word budget,,design,

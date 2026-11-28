@@ -1,0 +1,10 @@
+location,shown,source,key,column,format,script
+fig:challenges,8,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 0, ""session""]",,text,scripts/slide_numbers.py
+fig:challenges,22,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 1, ""session""]",,text,scripts/slide_numbers.py
+fig:challenges,121,results/slide_numbers.csv,"{""key"": ""q40_gap_days""}",value,int,scripts/slide_numbers.py
+fig:challenges,162,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""Hybrid"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:challenges,158,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""MiniLM"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:challenges,5,design,top-5 context,,design,
+fig:challenges,663,results/slide_numbers.csv,"{""key"": ""conv41_turns""}",value,int,scripts/slide_numbers.py
+fig:challenges,5,results/slide_numbers.csv,"{""key"": ""q40_mixed_units""}",value,int,scripts/slide_numbers.py
+fig:challenges,124,results/slide_examples.json,"[""conv-41-q40"", ""budget""]",,text,scripts/slide_numbers.py

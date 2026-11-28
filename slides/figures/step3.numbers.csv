@@ -1,0 +1,26 @@
+location,shown,source,key,column,format,script
+fig:step3,1,design,axis tick / design constant,,design,
+fig:step3,2,design,axis tick / design constant,,design,
+fig:step3,5,design,axis tick / design constant,,design,
+fig:step3,10,design,axis tick / design constant,,design,
+fig:step3,20,design,axis tick / design constant,,design,
+fig:step3,50,design,axis tick / design constant,,design,
+fig:step3,100,design,axis tick / design constant,,design,
+fig:step3,200,design,axis tick / design constant,,design,
+fig:step3,0,design,axis tick / design constant,,design,
+fig:step3,0.3,design,axis tick / design constant,,design,
+fig:step3,3,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.0"", ""uid"": ""D8:4""}",rank,int,scripts/full_rankings.py
+fig:step3,2,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.3"", ""uid"": ""D8:4""}",rank,int,scripts/full_rankings.py
+fig:step3,162,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.0"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:step3,126,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.3"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:step3,2,results/speaker_signal_ranks.csv,"{""qid"": ""conv-30-q91"", ""beta"": ""0.0"", ""uid"": ""D4:2""}",rank,int,scripts/full_rankings.py
+fig:step3,11,results/speaker_signal_ranks.csv,"{""qid"": ""conv-30-q91"", ""beta"": ""0.3"", ""uid"": ""D4:2""}",rank,int,scripts/full_rankings.py
+fig:step3,5,results/slide_examples.json,"[""conv-30-q91"", ""category""]",,text,scripts/slide_numbers.py
+fig:step3,0.3,design,"CV choice, results/memory_signal_cv_choices.csv",,design,
+fig:step3,10,design,"CV choice, results/memory_signal_cv_choices.csv",,design,
+fig:step3,0.05,design,"CV choices, results/memory_signal_cv_choices.csv",,design,
+fig:step3,0.1,design,"CV choices, results/memory_signal_cv_choices.csv",,design,
+fig:step3,+.028,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",mean diff,d3,scripts/run_memory.py
+fig:step3,< .001,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py
+fig:step3,+.0001,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",mean diff,d4,scripts/run_memory.py
+fig:step3,.96,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py

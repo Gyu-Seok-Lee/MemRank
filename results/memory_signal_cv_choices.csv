@@ -1,0 +1,401 @@
+questions,granularity,variant,held_out,lam,beta
+all,turn,Hybrid,conv-26,0.0,0.0
+all,turn,Hybrid,conv-30,0.0,0.0
+all,turn,Hybrid,conv-41,0.0,0.0
+all,turn,Hybrid,conv-42,0.0,0.0
+all,turn,Hybrid,conv-43,0.0,0.0
+all,turn,Hybrid,conv-44,0.0,0.0
+all,turn,Hybrid,conv-47,0.0,0.0
+all,turn,Hybrid,conv-48,0.0,0.0
+all,turn,Hybrid,conv-49,0.0,0.0
+all,turn,Hybrid,conv-50,0.0,0.0
+all,turn,+ recency,conv-26,0.0,0.0
+all,turn,+ recency,conv-30,0.0,0.0
+all,turn,+ recency,conv-41,0.0,0.0
+all,turn,+ recency,conv-42,0.0,0.0
+all,turn,+ recency,conv-43,0.0,0.0
+all,turn,+ recency,conv-44,0.0,0.0
+all,turn,+ recency,conv-47,0.0,0.0
+all,turn,+ recency,conv-48,0.0,0.0
+all,turn,+ recency,conv-49,0.0,0.0
+all,turn,+ recency,conv-50,0.0,0.0
+all,turn,+ profile,conv-26,0.0,0.1
+all,turn,+ profile,conv-30,0.0,0.1
+all,turn,+ profile,conv-41,0.0,0.05
+all,turn,+ profile,conv-42,0.0,0.1
+all,turn,+ profile,conv-43,0.0,0.1
+all,turn,+ profile,conv-44,0.0,0.05
+all,turn,+ profile,conv-47,0.0,0.05
+all,turn,+ profile,conv-48,0.0,0.1
+all,turn,+ profile,conv-49,0.0,0.1
+all,turn,+ profile,conv-50,0.0,0.05
+all,turn,+ recency + profile,conv-26,0.0,0.1
+all,turn,+ recency + profile,conv-30,0.0,0.1
+all,turn,+ recency + profile,conv-41,0.0,0.05
+all,turn,+ recency + profile,conv-42,0.0,0.1
+all,turn,+ recency + profile,conv-43,0.0,0.1
+all,turn,+ recency + profile,conv-44,0.0,0.05
+all,turn,+ recency + profile,conv-47,0.0,0.05
+all,turn,+ recency + profile,conv-48,0.0,0.1
+all,turn,+ recency + profile,conv-49,0.0,0.1
+all,turn,+ recency + profile,conv-50,0.0,0.05
+all,fact,Hybrid,conv-26,0.0,0.0
+all,fact,Hybrid,conv-30,0.0,0.0
+all,fact,Hybrid,conv-41,0.0,0.0
+all,fact,Hybrid,conv-42,0.0,0.0
+all,fact,Hybrid,conv-43,0.0,0.0
+all,fact,Hybrid,conv-44,0.0,0.0
+all,fact,Hybrid,conv-47,0.0,0.0
+all,fact,Hybrid,conv-48,0.0,0.0
+all,fact,Hybrid,conv-49,0.0,0.0
+all,fact,Hybrid,conv-50,0.0,0.0
+all,fact,+ recency,conv-26,0.0,0.0
+all,fact,+ recency,conv-30,0.0,0.0
+all,fact,+ recency,conv-41,0.0,0.0
+all,fact,+ recency,conv-42,0.0,0.0
+all,fact,+ recency,conv-43,0.0,0.0
+all,fact,+ recency,conv-44,0.0,0.0
+all,fact,+ recency,conv-47,0.0,0.0
+all,fact,+ recency,conv-48,0.0,0.0
+all,fact,+ recency,conv-49,0.0,0.0
+all,fact,+ recency,conv-50,0.0,0.0
+all,fact,+ profile,conv-26,0.0,0.0
+all,fact,+ profile,conv-30,0.0,0.0
+all,fact,+ profile,conv-41,0.0,0.0
+all,fact,+ profile,conv-42,0.0,0.0
+all,fact,+ profile,conv-43,0.0,0.0
+all,fact,+ profile,conv-44,0.0,0.0
+all,fact,+ profile,conv-47,0.0,0.0
+all,fact,+ profile,conv-48,0.0,0.0
+all,fact,+ profile,conv-49,0.0,0.0
+all,fact,+ profile,conv-50,0.0,0.0
+all,fact,+ recency + profile,conv-26,0.0,0.0
+all,fact,+ recency + profile,conv-30,0.0,0.0
+all,fact,+ recency + profile,conv-41,0.0,0.0
+all,fact,+ recency + profile,conv-42,0.0,0.0
+all,fact,+ recency + profile,conv-43,0.0,0.0
+all,fact,+ recency + profile,conv-44,0.0,0.0
+all,fact,+ recency + profile,conv-47,0.0,0.0
+all,fact,+ recency + profile,conv-48,0.0,0.0
+all,fact,+ recency + profile,conv-49,0.0,0.0
+all,fact,+ recency + profile,conv-50,0.0,0.0
+all,summary,Hybrid,conv-26,0.0,0.0
+all,summary,Hybrid,conv-30,0.0,0.0
+all,summary,Hybrid,conv-41,0.0,0.0
+all,summary,Hybrid,conv-42,0.0,0.0
+all,summary,Hybrid,conv-43,0.0,0.0
+all,summary,Hybrid,conv-44,0.0,0.0
+all,summary,Hybrid,conv-47,0.0,0.0
+all,summary,Hybrid,conv-48,0.0,0.0
+all,summary,Hybrid,conv-49,0.0,0.0
+all,summary,Hybrid,conv-50,0.0,0.0
+all,summary,+ recency,conv-26,0.0,0.0
+all,summary,+ recency,conv-30,0.0,0.0
+all,summary,+ recency,conv-41,0.0,0.0
+all,summary,+ recency,conv-42,0.0,0.0
+all,summary,+ recency,conv-43,0.1,0.0
+all,summary,+ recency,conv-44,0.0,0.0
+all,summary,+ recency,conv-47,0.05,0.0
+all,summary,+ recency,conv-48,0.0,0.0
+all,summary,+ recency,conv-49,0.1,0.0
+all,summary,+ recency,conv-50,0.0,0.0
+all,summary,+ profile,conv-26,0.0,0.0
+all,summary,+ profile,conv-30,0.0,0.0
+all,summary,+ profile,conv-41,0.0,0.0
+all,summary,+ profile,conv-42,0.0,0.0
+all,summary,+ profile,conv-43,0.0,0.0
+all,summary,+ profile,conv-44,0.0,0.0
+all,summary,+ profile,conv-47,0.0,0.0
+all,summary,+ profile,conv-48,0.0,0.0
+all,summary,+ profile,conv-49,0.0,0.0
+all,summary,+ profile,conv-50,0.0,0.0
+all,summary,+ recency + profile,conv-26,0.0,0.0
+all,summary,+ recency + profile,conv-30,0.0,0.0
+all,summary,+ recency + profile,conv-41,0.0,0.0
+all,summary,+ recency + profile,conv-42,0.0,0.0
+all,summary,+ recency + profile,conv-43,0.1,0.0
+all,summary,+ recency + profile,conv-44,0.0,0.0
+all,summary,+ recency + profile,conv-47,0.05,0.0
+all,summary,+ recency + profile,conv-48,0.0,0.0
+all,summary,+ recency + profile,conv-49,0.1,0.0
+all,summary,+ recency + profile,conv-50,0.0,0.0
+all,mixed,Hybrid,conv-26,0.0,0.0
+all,mixed,Hybrid,conv-30,0.0,0.0
+all,mixed,Hybrid,conv-41,0.0,0.0
+all,mixed,Hybrid,conv-42,0.0,0.0
+all,mixed,Hybrid,conv-43,0.0,0.0
+all,mixed,Hybrid,conv-44,0.0,0.0
+all,mixed,Hybrid,conv-47,0.0,0.0
+all,mixed,Hybrid,conv-48,0.0,0.0
+all,mixed,Hybrid,conv-49,0.0,0.0
+all,mixed,Hybrid,conv-50,0.0,0.0
+all,mixed,+ recency,conv-26,0.0,0.0
+all,mixed,+ recency,conv-30,0.0,0.0
+all,mixed,+ recency,conv-41,0.0,0.0
+all,mixed,+ recency,conv-42,0.0,0.0
+all,mixed,+ recency,conv-43,0.0,0.0
+all,mixed,+ recency,conv-44,0.0,0.0
+all,mixed,+ recency,conv-47,0.0,0.0
+all,mixed,+ recency,conv-48,0.0,0.0
+all,mixed,+ recency,conv-49,0.0,0.0
+all,mixed,+ recency,conv-50,0.0,0.0
+all,mixed,+ profile,conv-26,0.0,0.1
+all,mixed,+ profile,conv-30,0.0,0.1
+all,mixed,+ profile,conv-41,0.0,0.1
+all,mixed,+ profile,conv-42,0.0,0.1
+all,mixed,+ profile,conv-43,0.0,0.1
+all,mixed,+ profile,conv-44,0.0,0.1
+all,mixed,+ profile,conv-47,0.0,0.1
+all,mixed,+ profile,conv-48,0.0,0.1
+all,mixed,+ profile,conv-49,0.0,0.1
+all,mixed,+ profile,conv-50,0.0,0.1
+all,mixed,+ recency + profile,conv-26,0.0,0.1
+all,mixed,+ recency + profile,conv-30,0.0,0.1
+all,mixed,+ recency + profile,conv-41,0.0,0.1
+all,mixed,+ recency + profile,conv-42,0.0,0.1
+all,mixed,+ recency + profile,conv-43,0.0,0.1
+all,mixed,+ recency + profile,conv-44,0.0,0.1
+all,mixed,+ recency + profile,conv-47,0.0,0.1
+all,mixed,+ recency + profile,conv-48,0.0,0.1
+all,mixed,+ recency + profile,conv-49,0.0,0.1
+all,mixed,+ recency + profile,conv-50,0.0,0.1
+all,turn+fact,Hybrid,conv-26,0.0,0.0
+all,turn+fact,Hybrid,conv-30,0.0,0.0
+all,turn+fact,Hybrid,conv-41,0.0,0.0
+all,turn+fact,Hybrid,conv-42,0.0,0.0
+all,turn+fact,Hybrid,conv-43,0.0,0.0
+all,turn+fact,Hybrid,conv-44,0.0,0.0
+all,turn+fact,Hybrid,conv-47,0.0,0.0
+all,turn+fact,Hybrid,conv-48,0.0,0.0
+all,turn+fact,Hybrid,conv-49,0.0,0.0
+all,turn+fact,Hybrid,conv-50,0.0,0.0
+all,turn+fact,+ recency,conv-26,0.0,0.0
+all,turn+fact,+ recency,conv-30,0.0,0.0
+all,turn+fact,+ recency,conv-41,0.0,0.0
+all,turn+fact,+ recency,conv-42,0.0,0.0
+all,turn+fact,+ recency,conv-43,0.0,0.0
+all,turn+fact,+ recency,conv-44,0.0,0.0
+all,turn+fact,+ recency,conv-47,0.0,0.0
+all,turn+fact,+ recency,conv-48,0.0,0.0
+all,turn+fact,+ recency,conv-49,0.0,0.0
+all,turn+fact,+ recency,conv-50,0.0,0.0
+all,turn+fact,+ profile,conv-26,0.0,0.0
+all,turn+fact,+ profile,conv-30,0.0,0.0
+all,turn+fact,+ profile,conv-41,0.0,0.0
+all,turn+fact,+ profile,conv-42,0.0,0.0
+all,turn+fact,+ profile,conv-43,0.0,0.0
+all,turn+fact,+ profile,conv-44,0.0,0.0
+all,turn+fact,+ profile,conv-47,0.0,0.0
+all,turn+fact,+ profile,conv-48,0.0,0.0
+all,turn+fact,+ profile,conv-49,0.0,0.0
+all,turn+fact,+ profile,conv-50,0.0,0.0
+all,turn+fact,+ recency + profile,conv-26,0.0,0.0
+all,turn+fact,+ recency + profile,conv-30,0.0,0.0
+all,turn+fact,+ recency + profile,conv-41,0.0,0.0
+all,turn+fact,+ recency + profile,conv-42,0.0,0.0
+all,turn+fact,+ recency + profile,conv-43,0.0,0.0
+all,turn+fact,+ recency + profile,conv-44,0.0,0.0
+all,turn+fact,+ recency + profile,conv-47,0.0,0.0
+all,turn+fact,+ recency + profile,conv-48,0.0,0.0
+all,turn+fact,+ recency + profile,conv-49,0.0,0.0
+all,turn+fact,+ recency + profile,conv-50,0.0,0.0
+answerable,turn,Hybrid,conv-26,0.0,0.0
+answerable,turn,Hybrid,conv-30,0.0,0.0
+answerable,turn,Hybrid,conv-41,0.0,0.0
+answerable,turn,Hybrid,conv-42,0.0,0.0
+answerable,turn,Hybrid,conv-43,0.0,0.0
+answerable,turn,Hybrid,conv-44,0.0,0.0
+answerable,turn,Hybrid,conv-47,0.0,0.0
+answerable,turn,Hybrid,conv-48,0.0,0.0
+answerable,turn,Hybrid,conv-49,0.0,0.0
+answerable,turn,Hybrid,conv-50,0.0,0.0
+answerable,turn,+ recency,conv-26,0.0,0.0
+answerable,turn,+ recency,conv-30,0.0,0.0
+answerable,turn,+ recency,conv-41,0.05,0.0
+answerable,turn,+ recency,conv-42,0.0,0.0
+answerable,turn,+ recency,conv-43,0.0,0.0
+answerable,turn,+ recency,conv-44,0.0,0.0
+answerable,turn,+ recency,conv-47,0.0,0.0
+answerable,turn,+ recency,conv-48,0.05,0.0
+answerable,turn,+ recency,conv-49,0.0,0.0
+answerable,turn,+ recency,conv-50,0.0,0.0
+answerable,turn,+ profile,conv-26,0.0,0.3
+answerable,turn,+ profile,conv-30,0.0,0.3
+answerable,turn,+ profile,conv-41,0.0,0.3
+answerable,turn,+ profile,conv-42,0.0,0.3
+answerable,turn,+ profile,conv-43,0.0,0.3
+answerable,turn,+ profile,conv-44,0.0,0.3
+answerable,turn,+ profile,conv-47,0.0,0.3
+answerable,turn,+ profile,conv-48,0.0,0.3
+answerable,turn,+ profile,conv-49,0.0,0.3
+answerable,turn,+ profile,conv-50,0.0,0.3
+answerable,turn,+ recency + profile,conv-26,0.0,0.3
+answerable,turn,+ recency + profile,conv-30,0.0,0.3
+answerable,turn,+ recency + profile,conv-41,0.0,0.3
+answerable,turn,+ recency + profile,conv-42,0.0,0.3
+answerable,turn,+ recency + profile,conv-43,0.0,0.3
+answerable,turn,+ recency + profile,conv-44,0.0,0.3
+answerable,turn,+ recency + profile,conv-47,0.0,0.3
+answerable,turn,+ recency + profile,conv-48,0.0,0.3
+answerable,turn,+ recency + profile,conv-49,0.0,0.3
+answerable,turn,+ recency + profile,conv-50,0.0,0.3
+answerable,fact,Hybrid,conv-26,0.0,0.0
+answerable,fact,Hybrid,conv-30,0.0,0.0
+answerable,fact,Hybrid,conv-41,0.0,0.0
+answerable,fact,Hybrid,conv-42,0.0,0.0
+answerable,fact,Hybrid,conv-43,0.0,0.0
+answerable,fact,Hybrid,conv-44,0.0,0.0
+answerable,fact,Hybrid,conv-47,0.0,0.0
+answerable,fact,Hybrid,conv-48,0.0,0.0
+answerable,fact,Hybrid,conv-49,0.0,0.0
+answerable,fact,Hybrid,conv-50,0.0,0.0
+answerable,fact,+ recency,conv-26,0.0,0.0
+answerable,fact,+ recency,conv-30,0.0,0.0
+answerable,fact,+ recency,conv-41,0.0,0.0
+answerable,fact,+ recency,conv-42,0.0,0.0
+answerable,fact,+ recency,conv-43,0.0,0.0
+answerable,fact,+ recency,conv-44,0.0,0.0
+answerable,fact,+ recency,conv-47,0.0,0.0
+answerable,fact,+ recency,conv-48,0.0,0.0
+answerable,fact,+ recency,conv-49,0.0,0.0
+answerable,fact,+ recency,conv-50,0.0,0.0
+answerable,fact,+ profile,conv-26,0.0,0.1
+answerable,fact,+ profile,conv-30,0.0,0.1
+answerable,fact,+ profile,conv-41,0.0,0.1
+answerable,fact,+ profile,conv-42,0.0,0.1
+answerable,fact,+ profile,conv-43,0.0,0.3
+answerable,fact,+ profile,conv-44,0.0,0.1
+answerable,fact,+ profile,conv-47,0.0,0.1
+answerable,fact,+ profile,conv-48,0.0,0.1
+answerable,fact,+ profile,conv-49,0.0,0.1
+answerable,fact,+ profile,conv-50,0.0,0.3
+answerable,fact,+ recency + profile,conv-26,0.0,0.1
+answerable,fact,+ recency + profile,conv-30,0.0,0.1
+answerable,fact,+ recency + profile,conv-41,0.0,0.1
+answerable,fact,+ recency + profile,conv-42,0.0,0.1
+answerable,fact,+ recency + profile,conv-43,0.0,0.3
+answerable,fact,+ recency + profile,conv-44,0.0,0.1
+answerable,fact,+ recency + profile,conv-47,0.0,0.1
+answerable,fact,+ recency + profile,conv-48,0.0,0.1
+answerable,fact,+ recency + profile,conv-49,0.0,0.1
+answerable,fact,+ recency + profile,conv-50,0.0,0.3
+answerable,summary,Hybrid,conv-26,0.0,0.0
+answerable,summary,Hybrid,conv-30,0.0,0.0
+answerable,summary,Hybrid,conv-41,0.0,0.0
+answerable,summary,Hybrid,conv-42,0.0,0.0
+answerable,summary,Hybrid,conv-43,0.0,0.0
+answerable,summary,Hybrid,conv-44,0.0,0.0
+answerable,summary,Hybrid,conv-47,0.0,0.0
+answerable,summary,Hybrid,conv-48,0.0,0.0
+answerable,summary,Hybrid,conv-49,0.0,0.0
+answerable,summary,Hybrid,conv-50,0.0,0.0
+answerable,summary,+ recency,conv-26,0.0,0.0
+answerable,summary,+ recency,conv-30,0.0,0.0
+answerable,summary,+ recency,conv-41,0.0,0.0
+answerable,summary,+ recency,conv-42,0.0,0.0
+answerable,summary,+ recency,conv-43,0.0,0.0
+answerable,summary,+ recency,conv-44,0.0,0.0
+answerable,summary,+ recency,conv-47,0.05,0.0
+answerable,summary,+ recency,conv-48,0.0,0.0
+answerable,summary,+ recency,conv-49,0.0,0.0
+answerable,summary,+ recency,conv-50,0.0,0.0
+answerable,summary,+ profile,conv-26,0.0,0.0
+answerable,summary,+ profile,conv-30,0.0,0.0
+answerable,summary,+ profile,conv-41,0.0,0.0
+answerable,summary,+ profile,conv-42,0.0,0.0
+answerable,summary,+ profile,conv-43,0.0,0.0
+answerable,summary,+ profile,conv-44,0.0,0.0
+answerable,summary,+ profile,conv-47,0.0,0.0
+answerable,summary,+ profile,conv-48,0.0,0.0
+answerable,summary,+ profile,conv-49,0.0,0.0
+answerable,summary,+ profile,conv-50,0.0,0.0
+answerable,summary,+ recency + profile,conv-26,0.0,0.0
+answerable,summary,+ recency + profile,conv-30,0.0,0.0
+answerable,summary,+ recency + profile,conv-41,0.0,0.0
+answerable,summary,+ recency + profile,conv-42,0.0,0.0
+answerable,summary,+ recency + profile,conv-43,0.0,0.0
+answerable,summary,+ recency + profile,conv-44,0.0,0.0
+answerable,summary,+ recency + profile,conv-47,0.05,0.0
+answerable,summary,+ recency + profile,conv-48,0.0,0.0
+answerable,summary,+ recency + profile,conv-49,0.0,0.0
+answerable,summary,+ recency + profile,conv-50,0.0,0.0
+answerable,mixed,Hybrid,conv-26,0.0,0.0
+answerable,mixed,Hybrid,conv-30,0.0,0.0
+answerable,mixed,Hybrid,conv-41,0.0,0.0
+answerable,mixed,Hybrid,conv-42,0.0,0.0
+answerable,mixed,Hybrid,conv-43,0.0,0.0
+answerable,mixed,Hybrid,conv-44,0.0,0.0
+answerable,mixed,Hybrid,conv-47,0.0,0.0
+answerable,mixed,Hybrid,conv-48,0.0,0.0
+answerable,mixed,Hybrid,conv-49,0.0,0.0
+answerable,mixed,Hybrid,conv-50,0.0,0.0
+answerable,mixed,+ recency,conv-26,0.0,0.0
+answerable,mixed,+ recency,conv-30,0.0,0.0
+answerable,mixed,+ recency,conv-41,0.0,0.0
+answerable,mixed,+ recency,conv-42,0.0,0.0
+answerable,mixed,+ recency,conv-43,0.0,0.0
+answerable,mixed,+ recency,conv-44,0.0,0.0
+answerable,mixed,+ recency,conv-47,0.0,0.0
+answerable,mixed,+ recency,conv-48,0.0,0.0
+answerable,mixed,+ recency,conv-49,0.0,0.0
+answerable,mixed,+ recency,conv-50,0.0,0.0
+answerable,mixed,+ profile,conv-26,0.0,0.3
+answerable,mixed,+ profile,conv-30,0.0,0.3
+answerable,mixed,+ profile,conv-41,0.0,0.3
+answerable,mixed,+ profile,conv-42,0.0,0.3
+answerable,mixed,+ profile,conv-43,0.0,0.3
+answerable,mixed,+ profile,conv-44,0.0,0.3
+answerable,mixed,+ profile,conv-47,0.0,0.3
+answerable,mixed,+ profile,conv-48,0.0,0.5
+answerable,mixed,+ profile,conv-49,0.0,0.3
+answerable,mixed,+ profile,conv-50,0.0,0.3
+answerable,mixed,+ recency + profile,conv-26,0.0,0.3
+answerable,mixed,+ recency + profile,conv-30,0.0,0.3
+answerable,mixed,+ recency + profile,conv-41,0.0,0.3
+answerable,mixed,+ recency + profile,conv-42,0.0,0.3
+answerable,mixed,+ recency + profile,conv-43,0.0,0.3
+answerable,mixed,+ recency + profile,conv-44,0.0,0.3
+answerable,mixed,+ recency + profile,conv-47,0.0,0.3
+answerable,mixed,+ recency + profile,conv-48,0.0,0.5
+answerable,mixed,+ recency + profile,conv-49,0.0,0.3
+answerable,mixed,+ recency + profile,conv-50,0.0,0.3
+answerable,turn+fact,Hybrid,conv-26,0.0,0.0
+answerable,turn+fact,Hybrid,conv-30,0.0,0.0
+answerable,turn+fact,Hybrid,conv-41,0.0,0.0
+answerable,turn+fact,Hybrid,conv-42,0.0,0.0
+answerable,turn+fact,Hybrid,conv-43,0.0,0.0
+answerable,turn+fact,Hybrid,conv-44,0.0,0.0
+answerable,turn+fact,Hybrid,conv-47,0.0,0.0
+answerable,turn+fact,Hybrid,conv-48,0.0,0.0
+answerable,turn+fact,Hybrid,conv-49,0.0,0.0
+answerable,turn+fact,Hybrid,conv-50,0.0,0.0
+answerable,turn+fact,+ recency,conv-26,0.0,0.0
+answerable,turn+fact,+ recency,conv-30,0.0,0.0
+answerable,turn+fact,+ recency,conv-41,0.0,0.0
+answerable,turn+fact,+ recency,conv-42,0.0,0.0
+answerable,turn+fact,+ recency,conv-43,0.0,0.0
+answerable,turn+fact,+ recency,conv-44,0.0,0.0
+answerable,turn+fact,+ recency,conv-47,0.0,0.0
+answerable,turn+fact,+ recency,conv-48,0.0,0.0
+answerable,turn+fact,+ recency,conv-49,0.0,0.0
+answerable,turn+fact,+ recency,conv-50,0.0,0.0
+answerable,turn+fact,+ profile,conv-26,0.0,0.3
+answerable,turn+fact,+ profile,conv-30,0.0,0.3
+answerable,turn+fact,+ profile,conv-41,0.0,0.3
+answerable,turn+fact,+ profile,conv-42,0.0,0.3
+answerable,turn+fact,+ profile,conv-43,0.0,0.3
+answerable,turn+fact,+ profile,conv-44,0.0,0.3
+answerable,turn+fact,+ profile,conv-47,0.0,0.3
+answerable,turn+fact,+ profile,conv-48,0.0,0.2
+answerable,turn+fact,+ profile,conv-49,0.0,0.3
+answerable,turn+fact,+ profile,conv-50,0.0,0.3
+answerable,turn+fact,+ recency + profile,conv-26,0.0,0.3
+answerable,turn+fact,+ recency + profile,conv-30,0.0,0.3
+answerable,turn+fact,+ recency + profile,conv-41,0.0,0.3
+answerable,turn+fact,+ recency + profile,conv-42,0.0,0.3
+answerable,turn+fact,+ recency + profile,conv-43,0.0,0.3
+answerable,turn+fact,+ recency + profile,conv-44,0.0,0.3
+answerable,turn+fact,+ recency + profile,conv-47,0.0,0.3
+answerable,turn+fact,+ recency + profile,conv-48,0.0,0.2
+answerable,turn+fact,+ recency + profile,conv-49,0.0,0.3
+answerable,turn+fact,+ recency + profile,conv-50,0.0,0.3

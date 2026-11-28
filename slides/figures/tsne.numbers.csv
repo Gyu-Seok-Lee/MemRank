@@ -1,0 +1,9 @@
+location,shown,source,key,column,format,script
+fig:tsne,663,results/slide_numbers.csv,"{""key"": ""conv41_turns""}",value,int,scripts/slide_numbers.py
+fig:tsne,324,results/slide_numbers.csv,"{""key"": ""conv41_facts""}",value,int,scripts/slide_numbers.py
+fig:tsne,32,results/slide_numbers.csv,"{""key"": ""conv41_summaries""}",value,int,scripts/slide_numbers.py
+fig:tsne,.40,results/tsne_conv41_minilm.csv,"{""uid"": ""D8:4""}",cos_to_question,p2,scripts/tsne_minilm.py
+fig:tsne,40,results/tsne_conv41_minilm.csv,"{""uid"": ""D8:4""}",cos_rank_all_units,int,scripts/tsne_minilm.py
+fig:tsne,"1,019",design,points in the t-SNE map other than the question (results/tsne_minilm.csv),,design,
+fig:tsne,.28,results/tsne_conv41_minilm.csv,"{""uid"": ""D22:7""}",cos_to_question,p2,scripts/tsne_minilm.py
+fig:tsne,354,results/tsne_conv41_minilm.csv,"{""uid"": ""D22:7""}",cos_rank_all_units,int,scripts/tsne_minilm.py

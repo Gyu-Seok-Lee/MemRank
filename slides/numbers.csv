@@ -1,0 +1,984 @@
+location,shown,source,key,column,format,script
+slide 1 notes,Fall 2026 · Final project,design,course term,,design,
+slide 2,"(Example) LoCoMo, Maharana et al., ACL 2024",design,dataset citation,,design,
+slide 3 notes,3,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""Hybrid"", ""uid"": ""D8:4""}",rank,int,scripts/full_rankings.py
+slide 3 notes,162,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""Hybrid"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+slide 3 notes,32,results/slide_numbers.csv,"{""key"": ""conv41_sessions""}",value,int,scripts/slide_numbers.py
+slide 3,"(Example) LoCoMo, Maharana et al., ACL 2024",design,dataset citation,,design,
+slide 5 notes,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",words,f0,scripts/run_qa_memory.py
+slide 5 notes,250,design,"word budget, LongMemEval and PerLTQA",,design,
+slide 6 notes,0.5,design,"alpha, fixed, not tuned",,design,
+slide 6,3,design,datasets,,design,
+slide 6,5,results/slide_numbers.csv,"{""key"": ""readers_n""}",value,int,scripts/slide_numbers.py
+slide 7 notes,1,design,method stage number,,design,
+slide 7 notes,5,results/slide_numbers.csv,"{""key"": ""q0_49_turn_units""}",value,int,scripts/slide_numbers.py
+slide 7 notes,188,results/slide_examples.json,"[""conv-49-q0"", ""budget""]",,text,scripts/slide_numbers.py
+slide 7 notes,8,results/slide_numbers.csv,"{""key"": ""q0_49_mixed_units""}",value,int,scripts/slide_numbers.py
+slide 7,188,results/slide_examples.json,"[""conv-49-q0"", ""budget""]",,text,scripts/slide_numbers.py
+slide 7,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",words,f0,scripts/run_qa_memory.py
+slide 7,"(Example) LoCoMo, Maharana et al., ACL 2024",design,dataset citation,,design,
+slide 8 notes,8,results/slide_numbers.csv,"{""key"": ""pl_case_rank_bm25""}",value,int,scripts/slide_numbers.py
+slide 8 notes,1,results/slide_numbers.csv,"{""key"": ""pl_case_rank_hybrid""}",value,int,scripts/slide_numbers.py
+slide 8 notes,2,design,method stage number,,design,
+slide 8,0.5,design,"alpha, fixed, not tuned",,design,
+slide 8,2010,results/slide_examples.json,"[""perltqa-case"", ""bm25_first"", ""text""]",,text,scripts/slide_numbers.py
+slide 8,2009,design,citations (README references),,design,
+slide 8,2019,design,citations (README references),,design,
+slide 9 notes,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",words,f0,scripts/run_qa_memory.py
+slide 9 notes,3,design,method stage number,,design,
+slide 9 notes,250,design,"word budget, LongMemEval and PerLTQA",,design,
+slide 9,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",words,f0,scripts/run_qa_memory.py
+slide 9,250,design,"word budget, LongMemEval and PerLTQA",,design,
+slide 10 notes,.67,design,"token_f1('Kyle.', 'Kyle, Sara'), memrank/metrics.py",,design,
+slide 10 notes,10,results/slide_numbers.csv,"{""key"": ""locomo_users""}",value,int,scripts/slide_numbers.py
+slide 10 notes,"1,982",results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+slide 10 notes,470,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+slide 10 notes,"8,588",results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+slide 10 notes,100,results/slide_numbers.csv,"{""key"": ""audit_n""}",value,int,scripts/slide_numbers.py
+slide 10,Llama-3.2-3B-Instruct,design,judge model (results/readers/judge_cache_*),,design,
+slide 10,100,results/slide_numbers.csv,"{""key"": ""audit_n""}",value,int,scripts/slide_numbers.py
+slide 11 notes,5,results/slide_numbers.csv,"{""key"": ""readers_n""}",value,int,scripts/slide_numbers.py
+slide 11,all-MiniLM-L6-v2,design,dense model name,,design,
+slide 11,5,results/slide_numbers.csv,"{""key"": ""readers_n""}",value,int,scripts/slide_numbers.py
+slide 11,Flan-T5-large,design,reader model name (results/readers/),,design,
+slide 11,Llama-3.2-1B-Instruct,design,reader model name (results/readers/),,design,
+slide 11,Llama-3.2-3B-Instruct,design,reader model name (results/readers/),,design,
+slide 11,Meta-Llama-3-8B-Instruct,design,reader model name (results/readers/),,design,
+slide 11,Qwen2.5-7B-Instruct,design,reader model name (results/readers/),,design,
+slide 11,0.5,design,"alpha, fixed, not tuned",,design,
+slide 11,32,design,max_new_tokens (memrank/llm.py),,design,
+slide 11,4,design,"CPU cores, efficiency.md header",,design,
+slide 11,8,design,reader model sizes (names),,design,
+slide 11,7,design,reader model sizes (names),,design,
+slide 12 notes,1,design,result number (slide title),,design,
+slide 12 notes,.634,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+slide 12 notes,.677,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+slide 12 notes,.684,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""compared"": ""BM25 + RM3, CV-tuned"", ""role"": ""tuned""}",value,p3,scripts/baseline_tests.py
+slide 13 notes,2,design,result number (slide title),,design,
+slide 13,2,design,recall_k: first k where the hybrid is highest,,design,
+slide 14 notes,3,design,result number (slide title),,design,
+slide 14 notes,5,results/slide_numbers.csv,"{""key"": ""readers_n""}",value,int,scripts/slide_numbers.py
+slide 14 notes,500,results/slide_numbers.csv,"{""key"": ""readers_questions""}",value,int,scripts/slide_numbers.py
+slide 14 notes,9%,results/slide_numbers.csv,"{""key"": ""readers_judge_none_min""}",value,pct0,scripts/slide_numbers.py
+slide 14 notes,14%,results/slide_numbers.csv,"{""key"": ""readers_judge_none_max""}",value,pct0,scripts/slide_numbers.py
+slide 14 notes,5,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_judge_sig""}",value,int,scripts/slide_numbers.py
+slide 14,5,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_judge_sig""}",value,int,scripts/slide_numbers.py
+slide 15 notes,.475,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""comparison"": ""Hybrid vs. BM25""}",p,p3,scripts/run_qa_more.py
+slide 15 notes,4,design,result number (slide title),,design,
+slide 15 notes,250,design,"word budget, LongMemEval and PerLTQA",,design,
+slide 15,250,design,"word budget, LongMemEval and PerLTQA",,design,
+slide 16 notes,5,design,result number (slide title),,design,
+slide 16 notes,.677,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+slide 16 notes,.634,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+slide 16 notes,.455,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+slide 16 notes,.434,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: mixed hybrid""",F1,p3,scripts/run_qa_memory.py
+slide 16 notes,.384,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",F1,p3,scripts/run_qa_memory.py
+slide 16 notes,.407,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: fact hybrid""",F1,p3,scripts/run_qa_memory.py
+slide 16 notes,.102,results/qa_memory_summary_t5_flan-t5-large.csv,"""No memory""",F1,p3,scripts/run_qa_memory.py
+slide 17 notes,6,design,result number (slide title),,design,
+slide 17 notes,0.29,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""BM25""}",ms / query,f2,scripts/run_efficiency.py
+slide 17 notes,2.40,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Hybrid linear a=0.5 (BM25 + minilm)""}",ms / query,f2,scripts/run_efficiency.py
+slide 18 notes,5,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_judge_sig""}",value,int,scripts/slide_numbers.py
+slide 18 notes,.634,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+slide 18 notes,.677,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+slide 18,5,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_judge_sig""}",value,int,scripts/slide_numbers.py
+slide 18,.634,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+slide 18,.677,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+slide 18,2.40,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Hybrid linear a=0.5 (BM25 + minilm)""}",ms / query,f2,scripts/run_efficiency.py
+fig:bg_memory,1,results/slide_examples.json,"[""background"", 0, ""session""]",,text,scripts/slide_numbers.py
+fig:bg_memory,17,results/slide_examples.json,"[""background"", 0, ""date""]",,text,scripts/slide_numbers.py
+fig:bg_memory,8,results/slide_examples.json,"[""background"", 1, ""session""]",,text,scripts/slide_numbers.py
+fig:bg_memory,6,results/slide_examples.json,"[""background"", 1, ""date""]",,text,scripts/slide_numbers.py
+fig:bg_memory,15,results/slide_examples.json,"[""background"", 2, ""session""]",,text,scripts/slide_numbers.py
+fig:bg_memory,20,results/slide_examples.json,"[""background"", 2, ""date""]",,text,scripts/slide_numbers.py
+fig:bg_memory,17,results/slide_examples.json,"[""background"", 3, ""session""]",,text,scripts/slide_numbers.py
+fig:bg_memory,3,results/slide_examples.json,"[""background"", 3, ""date""]",,text,scripts/slide_numbers.py
+fig:bg_memory,32,results/slide_numbers.csv,"{""key"": ""conv41_sessions""}",value,int,scripts/slide_numbers.py
+fig:bg_memory,663,results/slide_numbers.csv,"{""key"": ""conv41_turns""}",value,int,scripts/slide_numbers.py
+fig:intro,32,results/slide_numbers.csv,"{""key"": ""conv41_sessions""}",value,int,scripts/slide_numbers.py
+fig:intro,663,results/slide_numbers.csv,"{""key"": ""conv41_turns""}",value,int,scripts/slide_numbers.py
+fig:intro,8,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 0, ""session""]",,text,scripts/slide_numbers.py
+fig:intro,6,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 0, ""date""]",,text,scripts/slide_numbers.py
+fig:intro,22,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 1, ""session""]",,text,scripts/slide_numbers.py
+fig:intro,5,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 1, ""date""]",,text,scripts/slide_numbers.py
+fig:intro,4,results/slide_numbers.csv,"{""key"": ""q40_gap_months""}",value,int,scripts/slide_numbers.py
+fig:intro,1,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:intro,2,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:intro,3,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:intro,4,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:intro,5,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 4, ""rank""]",,text,scripts/slide_numbers.py
+fig:intro,5,design,axis tick / design constant,,design,
+fig:intro,162,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""Hybrid"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:intro,0,results/slide_numbers.csv,"{""key"": ""q40_rankers_sara_top20""}",value,int,scripts/slide_numbers.py
+fig:intro,11,results/slide_numbers.csv,"{""key"": ""q40_rankers""}",value,int,scripts/slide_numbers.py
+fig:intro,20,design,rank cutoff of the saved top-20 rankings,,design,
+fig:intro,.67,results/slide_numbers.csv,"{""key"": ""q40_f1_hybrid_turns""}",value,p2,scripts/slide_numbers.py
+fig:bg_ranking,1,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:bg_ranking,2,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:bg_ranking,3,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:bg_ranking,4,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:overview,1,design,method stage number,,design,
+fig:overview,27,results/slide_numbers.csv,"{""key"": ""unit_words_mean_turn""}",value,f0,scripts/slide_numbers.py
+fig:overview,15,results/slide_numbers.csv,"{""key"": ""unit_words_mean_fact""}",value,f0,scripts/slide_numbers.py
+fig:overview,105,results/slide_numbers.csv,"{""key"": ""unit_words_mean_summary""}",value,f0,scripts/slide_numbers.py
+fig:overview,2,design,method stage number,,design,
+fig:overview,1,design,formula constant,,design,
+fig:overview,0.5,design,axis tick / design constant,,design,
+fig:overview,3,design,method stage number,,design,
+fig:step1,188,results/slide_examples.json,"[""conv-49-q0"", ""budget""]",,text,scripts/slide_numbers.py
+fig:step1,5,results/slide_numbers.csv,"{""key"": ""q0_49_turn_units""}",value,int,scripts/slide_numbers.py
+fig:step1,1,results/slide_examples.json,"[""conv-49-q0"", ""turns_context"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,2,results/slide_examples.json,"[""conv-49-q0"", ""turns_context"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,3,results/slide_examples.json,"[""conv-49-q0"", ""turns_context"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,4,results/slide_examples.json,"[""conv-49-q0"", ""turns_context"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,5,results/slide_examples.json,"[""conv-49-q0"", ""turns_context"", 4, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,8,results/slide_numbers.csv,"{""key"": ""q0_49_mixed_units""}",value,int,scripts/slide_numbers.py
+fig:step1,1,results/slide_examples.json,"[""conv-49-q0"", ""mixed_context"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,2,results/slide_examples.json,"[""conv-49-q0"", ""mixed_context"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,3,results/slide_examples.json,"[""conv-49-q0"", ""mixed_context"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,4,results/slide_examples.json,"[""conv-49-q0"", ""mixed_context"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,5,results/slide_examples.json,"[""conv-49-q0"", ""mixed_context"", 4, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,6,results/slide_examples.json,"[""conv-49-q0"", ""mixed_context"", 5, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,7,results/slide_examples.json,"[""conv-49-q0"", ""mixed_context"", 6, ""rank""]",,text,scripts/slide_numbers.py
+fig:step1,8,results/slide_examples.json,"[""conv-49-q0"", ""mixed_context"", 7, ""rank""]",,text,scripts/slide_numbers.py
+fig:tab_datasets,"1,982",results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+fig:tab_datasets,470,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+fig:tab_datasets,"8,588",results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+fig:tab_datasets,588,results/slide_numbers.csv,"{""key"": ""units_per_user_turn""}",value,int,scripts/slide_numbers.py
+fig:tab_datasets,254,results/slide_numbers.csv,"{""key"": ""units_per_user_fact""}",value,int,scripts/slide_numbers.py
+fig:tab_datasets,27,results/slide_numbers.csv,"{""key"": ""units_per_user_summary""}",value,int,scripts/slide_numbers.py
+fig:tab_datasets,493,results/more_corpus_stats.csv,"{""dataset"": ""longmemeval"", ""kind"": ""turn""}",units_per_user,int,scripts/corpus_stats.py
+fig:tab_datasets,66,results/more_corpus_stats.csv,"{""dataset"": ""perltqa"", ""kind"": ""all""}",units_per_user,int,scripts/corpus_stats.py
+fig:tab_datasets,10,results/slide_numbers.csv,"{""key"": ""locomo_users""}",value,int,scripts/slide_numbers.py
+fig:tab_datasets,"1,536",results/slide_numbers.csv,"{""key"": ""answerable_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_datasets,500,results/slide_numbers.csv,"{""key"": ""readers_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_datasets,5,results/slide_numbers.csv,"{""key"": ""readers_n""}",value,int,scripts/slide_numbers.py
+fig:tab_datasets,870,design,"sum of units_per_user_turn, _fact and _summary (results/slide_numbers.csv)",,design,
+fig:tab_datasets,470,results/slide_numbers.csv,"{""key"": ""longmemeval_reader_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_datasets,.354,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""Hybrid""}",F1,p3,scripts/run_qa_more.py
+fig:tab_datasets,500,results/slide_numbers.csv,"{""key"": ""perltqa_reader_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_retrieval_main,.634,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.495,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.794,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.641,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.971,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_main,.664,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.500,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.796,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.635,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.970,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_main,.633,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.503,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.829,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.668,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.946,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.805,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_main,.578,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.419,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.832,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.668,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.766,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.585,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_main,.455,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.306,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.734,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.539,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.699,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.518,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_main,.677,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.519,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.842,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.670,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.967,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_main,.05,design,significance level,,design,
+fig:recall_k,1,design,axis tick / design constant,,design,
+fig:recall_k,5,design,axis tick / design constant,,design,
+fig:recall_k,10,design,axis tick / design constant,,design,
+fig:recall_k,15,design,axis tick / design constant,,design,
+fig:recall_k,20,design,axis tick / design constant,,design,
+fig:recall_k,.2,design,axis tick / design constant,,design,
+fig:recall_k,.4,design,axis tick / design constant,,design,
+fig:recall_k,.6,design,axis tick / design constant,,design,
+fig:recall_k,.8,design,axis tick / design constant,,design,
+fig:recall_k,10,design,k,,design,
+fig:recall_k,.677,results/recall_at_k_curve.csv,"{""method"": ""Hybrid linear a=0.5 (BM25 + minilm)"", ""k"": 10}",recall,p3,scripts/slide_data.py
+fig:recall_k,.634,results/recall_at_k_curve.csv,"{""method"": ""BM25"", ""k"": 10}",recall,p3,scripts/slide_data.py
+fig:tab_readers,9%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.11,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,38%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.39,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,39%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.41,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,47%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,56%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.57,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,9%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.10,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,31%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.33,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,30%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.35,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,39%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.39,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,42%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,14%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.12,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,41%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.38,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,40%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.41,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,49%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.45,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,58%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.57,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,11%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.11,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,40%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.38,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,40%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.41,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,50%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,60%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.59,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,11%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.11,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,38%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.37,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,41%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.40,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,49%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,61%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:tab_readers,.58,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:tab_readers,.05,design,significance level,,design,
+fig:tab_readers,60,results/slide_numbers.csv,"{""key"": ""readers_holm_family""}",value,int,scripts/slide_numbers.py
+fig:tab_more,.153,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",F1,p3,scripts/run_qa_more.py
+fig:tab_more,.350,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",F1,p3,scripts/run_qa_more.py
+fig:tab_more,.374,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",F1,p3,scripts/run_qa_more.py
+fig:tab_more,.458,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",F1,p3,scripts/run_qa_more.py
+fig:tab_more,.107,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""No memory""}",F1,p3,scripts/run_qa_more.py
+fig:tab_more,.350,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""BM25""}",F1,p3,scripts/run_qa_more.py
+fig:tab_more,.354,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""Hybrid""}",F1,p3,scripts/run_qa_more.py
+fig:tab_more,.382,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""Oracle""}",F1,p3,scripts/run_qa_more.py
+fig:tab_more,250,design,word budget on LongMemEval and PerLTQA (run_qa_more.py),,design,
+fig:tab_ablation,"1,982",results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+fig:tab_ablation,.677,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_ablation,.634,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_ablation,.455,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_ablation,.590,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""RRF (BM25, MiniLM)""}",mean,p3,?
+fig:tab_ablation,"1,536",results/slide_numbers.csv,"{""key"": ""answerable_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_ablation,.434,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: mixed hybrid""",F1,p3,scripts/run_qa_memory.py
+fig:tab_ablation,.384,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",F1,p3,scripts/run_qa_memory.py
+fig:tab_ablation,.407,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: fact hybrid""",F1,p3,scripts/run_qa_memory.py
+fig:tab_ablation,.102,results/qa_memory_summary_t5_flan-t5-large.csv,"""No memory""",F1,p3,scripts/run_qa_memory.py
+fig:tab_time,0.29,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""BM25""}",ms / query,f2,scripts/run_efficiency.py
+fig:tab_time,2.09,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Dense (minilm)""}",ms / query,f2,scripts/run_efficiency.py
+fig:tab_time,2.40,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Hybrid linear a=0.5 (BM25 + minilm)""}",ms / query,f2,scripts/run_efficiency.py
+fig:tab_time,"1,043",results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Reader: Flan-T5-large, top-5 hybrid turns""}",ms / query,int,scripts/run_efficiency.py
+fig:ablations,95%,design,interval level of ablation_ci.csv,,design,
+fig:ablations,.05,design,significance level,,design,
+fig:ablations,.677,results/ablation_ci.csv,"{""#"": 1}",reference,p3,scripts/slide_numbers.py
+fig:ablations,"1,982",results/ablation_ci.csv,"{""#"": 1}",questions,int,scripts/slide_numbers.py
+fig:ablations,−.044,results/ablation_ci.csv,"{""#"": 1}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.055,results/ablation_ci.csv,"{""#"": 1}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.032,results/ablation_ci.csv,"{""#"": 1}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 1}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.222,results/ablation_ci.csv,"{""#"": 2}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.244,results/ablation_ci.csv,"{""#"": 2}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.200,results/ablation_ci.csv,"{""#"": 2}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 2}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.088,results/ablation_ci.csv,"{""#"": 3}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.102,results/ablation_ci.csv,"{""#"": 3}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.074,results/ablation_ci.csv,"{""#"": 3}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 3}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.003,results/ablation_ci.csv,"{""#"": 4}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.011,results/ablation_ci.csv,"{""#"": 4}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,+.005,results/ablation_ci.csv,"{""#"": 4}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,.53,results/ablation_ci.csv,"{""#"": 4}",p,pval,scripts/slide_numbers.py
+fig:ablations,.434,results/ablation_ci.csv,"{""#"": 14}",reference,p3,scripts/slide_numbers.py
+fig:ablations,"1,536",results/ablation_ci.csv,"{""#"": 14}",questions,int,scripts/slide_numbers.py
+fig:ablations,−.333,results/ablation_ci.csv,"{""#"": 14}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.354,results/ablation_ci.csv,"{""#"": 14}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.312,results/ablation_ci.csv,"{""#"": 14}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 14}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.050,results/ablation_ci.csv,"{""#"": 8}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.066,results/ablation_ci.csv,"{""#"": 8}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.034,results/ablation_ci.csv,"{""#"": 8}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 8}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.027,results/ablation_ci.csv,"{""#"": 9}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.043,results/ablation_ci.csv,"{""#"": 9}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.012,results/ablation_ci.csv,"{""#"": 9}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 9}",p,pval,scripts/slide_numbers.py
+fig:ablations,+.004,results/ablation_ci.csv,"{""#"": 10}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.005,results/ablation_ci.csv,"{""#"": 10}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,+.012,results/ablation_ci.csv,"{""#"": 10}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,.41,results/ablation_ci.csv,"{""#"": 10}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.35,design,axis tick / design constant,,design,
+fig:ablations,−.30,design,axis tick / design constant,,design,
+fig:ablations,−.25,design,axis tick / design constant,,design,
+fig:ablations,−.20,design,axis tick / design constant,,design,
+fig:ablations,−.15,design,axis tick / design constant,,design,
+fig:ablations,−.10,design,axis tick / design constant,,design,
+fig:ablations,−.05,design,axis tick / design constant,,design,
+fig:ablations,0,design,axis tick / design constant,,design,
+fig:ablations,.514,results/ablation_ci.csv,"{""#"": 12}",reference,p3,scripts/slide_numbers.py
+fig:ablations,"1,536",results/ablation_ci.csv,"{""#"": 12}",questions,int,scripts/slide_numbers.py
+fig:ablations,+.028,results/ablation_ci.csv,"{""#"": 12}",change,d3,scripts/slide_numbers.py
+fig:ablations,+.023,results/ablation_ci.csv,"{""#"": 12}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,+.034,results/ablation_ci.csv,"{""#"": 12}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 12}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.001,results/ablation_ci.csv,"{""#"": 6}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.002,results/ablation_ci.csv,"{""#"": 6}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,0,results/ablation_ci.csv,"{""#"": 6}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,.050,results/ablation_ci.csv,"{""#"": 6}",p,pval,scripts/slide_numbers.py
+fig:ablations,.384,results/ablation_ci.csv,"{""#"": 13}",reference,p3,scripts/slide_numbers.py
+fig:ablations,"1,536",results/ablation_ci.csv,"{""#"": 13}",questions,int,scripts/slide_numbers.py
+fig:ablations,+.005,results/ablation_ci.csv,"{""#"": 13}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.003,results/ablation_ci.csv,"{""#"": 13}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,+.012,results/ablation_ci.csv,"{""#"": 13}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,.21,results/ablation_ci.csv,"{""#"": 13}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.01,design,axis tick / design constant,,design,
+fig:ablations,+.01,design,axis tick / design constant,,design,
+fig:ablations,+.02,design,axis tick / design constant,,design,
+fig:ablations,+.03,design,axis tick / design constant,,design,
+fig:case_gold,.67,results/slide_numbers.csv,"{""key"": ""q40_f1_gold""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,92,results/slide_numbers.csv,"{""key"": ""gold_multihop_n_flan-t5-large""}",value,int,scripts/slide_numbers.py
+fig:case_gold,.45,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_flan-t5-large""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,25%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_flan-t5-large""}",value,pct0,scripts/slide_numbers.py
+fig:case_gold,.41,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_Llama-3.2-1B-Instruct""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,29%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_Llama-3.2-1B-Instruct""}",value,pct0,scripts/slide_numbers.py
+fig:case_gold,.56,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_Llama-3.2-3B-Instruct""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,52%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_Llama-3.2-3B-Instruct""}",value,pct0,scripts/slide_numbers.py
+fig:case_gold,.56,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_Meta-Llama-3-8B-Instruct""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,53%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_Meta-Llama-3-8B-Instruct""}",value,pct0,scripts/slide_numbers.py
+fig:case_gold,.56,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_Qwen2.5-7B-Instruct""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,52%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_Qwen2.5-7B-Instruct""}",value,pct0,scripts/slide_numbers.py
+fig:case_lme,4,results/slide_examples.json,"[""lme-8e91e7d9"", ""gold""]",,text,scripts/slide_numbers.py
+fig:case_lme,3,results/slide_examples.json,"[""lme-8e91e7d9"", ""evidence"", 0, ""text""]",,text,scripts/slide_numbers.py
+fig:case_lme,1,design,axis tick / design constant,,design,
+fig:case_lme,5,design,axis tick / design constant,,design,
+fig:case_lme,10,design,axis tick / design constant,,design,
+fig:case_lme,50,design,axis tick / design constant,,design,
+fig:case_lme,100,design,axis tick / design constant,,design,
+fig:case_lme,300,design,axis tick / design constant,,design,
+fig:case_lme,7,results/slide_numbers.csv,"{""key"": ""lme_d_first_rank_minilm""}",value,int,scripts/slide_numbers.py
+fig:case_lme,26,results/slide_numbers.csv,"{""key"": ""lme_d_first_rank_hybrid""}",value,int,scripts/slide_numbers.py
+fig:case_lme,231,results/slide_numbers.csv,"{""key"": ""lme_d_first_rank_bm25""}",value,int,scripts/slide_numbers.py
+fig:case_lme,250,design,"word budget, LongMemEval and PerLTQA",,design,
+fig:case_lme,1,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,2,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,5,results/slide_examples.json,"[""lme-8e91e7d9"", ""hybrid_top5"", 2, ""text""]",,text,scripts/slide_numbers.py
+fig:case_lme,11,results/slide_examples.json,"[""lme-8e91e7d9"", ""hybrid_top5"", 2, ""text""]",,text,scripts/slide_numbers.py
+fig:case_lme,3,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,4,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,5,design,rank = position in the saved top-5 list,,design,
+fig:case_lme,2,results/slide_examples.json,"[""lme-8e91e7d9"", ""pred"", ""Hybrid""]",,text,scripts/slide_numbers.py
+fig:case_lme,2,results/slide_examples.json,"[""lme-8e91e7d9"", ""pred"", ""BM25""]",,text,scripts/slide_numbers.py
+fig:case_lme,193,results/slide_numbers.csv,"{""key"": ""comp_minilm_only""}",value,int,scripts/slide_numbers.py
+fig:case_lme,93,results/slide_numbers.csv,"{""key"": ""comp_minilm_only_dropped""}",value,int,scripts/slide_numbers.py
+fig:challenges,8,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 0, ""session""]",,text,scripts/slide_numbers.py
+fig:challenges,22,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 1, ""session""]",,text,scripts/slide_numbers.py
+fig:challenges,121,results/slide_numbers.csv,"{""key"": ""q40_gap_days""}",value,int,scripts/slide_numbers.py
+fig:challenges,162,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""Hybrid"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:challenges,158,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""MiniLM"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:challenges,5,design,top-5 context,,design,
+fig:challenges,663,results/slide_numbers.csv,"{""key"": ""conv41_turns""}",value,int,scripts/slide_numbers.py
+fig:challenges,5,results/slide_numbers.csv,"{""key"": ""q40_mixed_units""}",value,int,scripts/slide_numbers.py
+fig:challenges,124,results/slide_examples.json,"[""conv-41-q40"", ""budget""]",,text,scripts/slide_numbers.py
+fig:cost,"1,536",results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Dense (glove)""}",queries,int,scripts/run_efficiency.py
+fig:cost,20,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Reader: Flan-T5-large, top-5 hybrid turns""}",queries,int,scripts/run_efficiency.py
+fig:cost,0.1,design,axis tick / design constant,,design,
+fig:cost,1,design,axis tick / design constant,,design,
+fig:cost,10,design,axis tick / design constant,,design,
+fig:cost,100,design,axis tick / design constant,,design,
+fig:cost,1000,design,axis tick / design constant,,design,
+fig:cost,0.05,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Dense (glove)""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,0.12,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""LSA""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,0.23,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""TF-IDF cosine""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,0.29,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""BM25""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,0.30,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""QL Dirichlet""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,1.04,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""BM25 + RM3""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,2.09,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Dense (minilm)""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,2.40,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Hybrid linear a=0.5 (BM25 + minilm)""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,2.46,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Hybrid RRF (BM25 + minilm)""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,"1,043",results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Reader: Flan-T5-large, top-5 hybrid turns""}",ms / query,int,scripts/run_efficiency.py
+fig:lambda_beta,0,design,axis tick / design constant,,design,
+fig:lambda_beta,0.05,design,axis tick / design constant,,design,
+fig:lambda_beta,0.1,design,axis tick / design constant,,design,
+fig:lambda_beta,0.2,design,axis tick / design constant,,design,
+fig:lambda_beta,0.3,design,axis tick / design constant,,design,
+fig:lambda_beta,0.5,design,axis tick / design constant,,design,
+fig:lambda_beta,0,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.009,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.018,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.026,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.028,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.026,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,0,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.009,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.015,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.023,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.026,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.023,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.005,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.005,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.012,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.020,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.022,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.019,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.018,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.008,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,0,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.009,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.011,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.008,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.034,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.024,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.016,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.008,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.007,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.008,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.081,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.072,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.065,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.059,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.057,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.057,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.08,design,axis tick / design constant,,design,
+fig:lambda_beta,−.04,design,axis tick / design constant,,design,
+fig:lambda_beta,+.03,design,axis tick / design constant,,design,
+fig:lambda_beta,.05,design,significance level,,design,
+fig:lambda_beta,95%,design,bootstrap interval level (scripts/signal_ci.py),,design,
+fig:lambda_beta,+.02,design,axis tick / design constant,,design,
+fig:lambda_beta,+.04,design,axis tick / design constant,,design,
+fig:lambda_beta,+.028,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",mean diff,d3,scripts/run_memory.py
+fig:lambda_beta,< .001,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py
+fig:lambda_beta,+.0227,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",ci_low,d4,scripts/signal_ci.py
+fig:lambda_beta,+.0338,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",ci_high,d4,scripts/signal_ci.py
+fig:lambda_beta,+.0001,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",mean diff,d4,scripts/run_memory.py
+fig:lambda_beta,.96,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py
+fig:lambda_beta,−.0036,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",ci_low,d4,scripts/signal_ci.py
+fig:lambda_beta,+.0038,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",ci_high,d4,scripts/signal_ci.py
+fig:lambda_beta,+.005,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""mixed"", ""variant"": ""+ profile""}",mean diff,d3,scripts/run_memory.py
+fig:lambda_beta,.001,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""mixed"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py
+fig:lambda_beta,+.0019,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""all questions"", ""granularity"": ""mixed"", ""variant"": ""+ profile""}",ci_low,d4,scripts/signal_ci.py
+fig:lambda_beta,+.0075,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""all questions"", ""granularity"": ""mixed"", ""variant"": ""+ profile""}",ci_high,d4,scripts/signal_ci.py
+fig:lambda_beta,−.001,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ recency""}",mean diff,d3,scripts/run_memory.py
+fig:lambda_beta,.050,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ recency""}",p,pval,scripts/run_memory.py
+fig:lambda_beta,−.0025,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ recency""}",ci_low,d4,scripts/signal_ci.py
+fig:lambda_beta,−.0000,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ recency""}",ci_high,d4,scripts/signal_ci.py
+fig:lambda_beta,+.001,results/longmemeval_signals.csv,"{""granularity"": ""turn"", ""metric"": ""NDCG@10"", ""signal"": ""recency""}",diff,d3,scripts/run_more_datasets.py
+fig:lambda_beta,.66,results/longmemeval_signals.csv,"{""granularity"": ""turn"", ""metric"": ""NDCG@10"", ""signal"": ""recency""}",p,pval,scripts/run_more_datasets.py
+fig:lambda_beta,+.007,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10"", ""signal"": ""recency""}",diff,d3,scripts/run_more_datasets.py
+fig:lambda_beta,.026,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10"", ""signal"": ""recency""}",p,pval,scripts/run_more_datasets.py
+fig:lambda_beta,+.019,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10 [temporal-reasoning, n=127]""}",diff,d3,scripts/run_more_datasets.py
+fig:lambda_beta,.010,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10 [temporal-reasoning, n=127]""}",p,pval,scripts/run_more_datasets.py
+fig:lambda_beta,−.0003,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10 [knowledge-update, n=72]""}",diff,d4,scripts/run_more_datasets.py
+fig:lambda_beta,1,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10 [knowledge-update, n=72]""}",p,pval,scripts/run_more_datasets.py
+fig:limits,10,results/slide_numbers.csv,"{""key"": ""locomo_users""}",value,int,scripts/slide_numbers.py
+fig:limits,10,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo users"", ""metric"": ""R@10"", ""compared"": ""BM25"", ""role"": ""user level""}",users_improved,int,scripts/baseline_tests.py
+fig:limits,.002,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo users"", ""metric"": ""R@10"", ""compared"": ""BM25"", ""role"": ""user level""}",p,p3,scripts/baseline_tests.py
+fig:limits,32,results/slide_numbers.csv,"{""key"": ""audit_self_agree""}",value,int,scripts/slide_numbers.py
+fig:limits,36,results/slide_numbers.csv,"{""key"": ""audit_self_n""}",value,int,scripts/slide_numbers.py
+fig:limits,5,design,top-5 context,,design,
+fig:multihop,277,results/slide_numbers.csv,"{""key"": ""mh_n""}",value,int,scripts/slide_numbers.py
+fig:multihop,1,design,axis tick / design constant,,design,
+fig:multihop,5,design,axis tick / design constant,,design,
+fig:multihop,10,design,axis tick / design constant,,design,
+fig:multihop,50,design,axis tick / design constant,,design,
+fig:multihop,100,design,axis tick / design constant,,design,
+fig:multihop,500,design,axis tick / design constant,,design,
+fig:multihop,0%,design,axis tick / design constant,,design,
+fig:multihop,25%,design,axis tick / design constant,,design,
+fig:multihop,50%,design,axis tick / design constant,,design,
+fig:multihop,75%,design,axis tick / design constant,,design,
+fig:multihop,100%,design,axis tick / design constant,,design,
+fig:multihop,56%,results/slide_numbers.csv,"{""key"": ""mh_share_best_top5""}",value,pct0,scripts/slide_numbers.py
+fig:multihop,12%,results/slide_numbers.csv,"{""key"": ""mh_share_worst_top5""}",value,pct0,scripts/slide_numbers.py
+fig:multihop,4,results/slide_numbers.csv,"{""key"": ""mh_median_best""}",value,int,scripts/slide_numbers.py
+fig:multihop,89,results/slide_numbers.csv,"{""key"": ""mh_median_worst""}",value,int,scripts/slide_numbers.py
+fig:multihop,10,design,k,,design,
+fig:multihop,427,results/slide_numbers.csv,"{""key"": ""slate_n""}",value,int,scripts/slide_numbers.py
+fig:multihop,0.85,design,MMR setting,,design,
+fig:multihop,0.7,design,MMR setting,,design,
+fig:multihop,2,design,session cap setting,,design,
+fig:multihop,1,design,session cap setting,,design,
+fig:multihop,0,design,axis tick / design constant,,design,
+fig:multihop,.1,design,axis tick / design constant,,design,
+fig:multihop,.2,design,axis tick / design constant,,design,
+fig:multihop,.187,results/multihop_analysis.md,"{""_section"": ""k = 10"", ""method"": ""top-k (BM25 + RM3)""}",multi-evidence,p3,scripts/analyze_multihop.py
+fig:multihop,.178,results/multihop_analysis.md,"{""_section"": ""k = 10"", ""method"": ""MMR lambda=0.85""}",multi-evidence,p3,scripts/analyze_multihop.py
+fig:multihop,.169,results/multihop_analysis.md,"{""_section"": ""k = 10"", ""method"": ""MMR lambda=0.7""}",multi-evidence,p3,scripts/analyze_multihop.py
+fig:multihop,.164,results/multihop_analysis.md,"{""_section"": ""k = 10"", ""method"": ""Two-hop (seed = top-1 turn)""}",multi-evidence,p3,scripts/analyze_multihop.py
+fig:multihop,.112,results/multihop_analysis.md,"{""_section"": ""k = 10"", ""method"": ""Session cap 2""}",multi-evidence,p3,scripts/analyze_multihop.py
+fig:multihop,.061,results/multihop_analysis.md,"{""_section"": ""k = 10"", ""method"": ""Session cap 1""}",multi-evidence,p3,scripts/analyze_multihop.py
+fig:multihop,.201,results/multihop_analysis.md,"{""_section"": ""k = 10"", ""method"": ""Two-hop (seed = best gold turn, oracle)""}",multi-evidence,p3,scripts/analyze_multihop.py
+fig:multihop,.33,results/multihop_analysis.md,"{""_section"": ""k = 10"", ""method"": ""Two-hop (seed = best gold turn, oracle)""}",p (multi vs top-k),pval,scripts/analyze_multihop.py
+fig:overview_mini,0.5,design,hybrid weight alpha,,design,
+fig:overview_mini,1,design,method stage number,,design,
+fig:overview_mini,2,design,method stage number,,design,
+fig:overview_mini,3,design,method stage number,,design,
+fig:readers,500,results/slide_numbers.csv,"{""key"": ""readers_questions""}",value,int,scripts/slide_numbers.py
+fig:readers,9%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.11,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,38%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.39,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,39%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.41,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,47%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,56%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.57,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,9%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.10,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,31%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.33,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,30%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.35,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,39%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.39,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,42%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,14%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.12,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,41%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.38,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,40%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.41,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,49%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.45,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,58%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.57,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,11%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.11,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,40%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.38,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,40%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.41,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,50%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,60%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.59,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,11%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.11,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,38%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.37,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,41%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.40,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,49%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,61%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.58,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,5,results/slide_numbers.csv,"{""key"": ""readers_n""}",value,int,scripts/slide_numbers.py
+fig:readers,"1,536",results/slide_numbers.csv,"{""key"": ""answerable_questions""}",value,int,scripts/slide_numbers.py
+fig:readers,+.020,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_minus_bm25""}",value,d3,scripts/slide_numbers.py
+fig:readers,≤ .002,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_vs_bm25_p""}",value,pceil,scripts/slide_numbers.py
+fig:readers,.05,design,significance level,,design,
+fig:readers,60,results/slide_numbers.csv,"{""key"": ""readers_holm_family""}",value,int,scripts/slide_numbers.py
+fig:readers,5,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_judge_sig""}",value,int,scripts/slide_numbers.py
+fig:readers,3,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_F1_sig""}",value,int,scripts/slide_numbers.py
+fig:readers,0,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_EM_sig""}",value,int,scripts/slide_numbers.py
+fig:readers,0%,design,axis tick / design constant,,design,
+fig:readers,20%,design,axis tick / design constant,,design,
+fig:readers,40%,design,axis tick / design constant,,design,
+fig:readers,60%,design,axis tick / design constant,,design,
+fig:readers,250,design,word budget on LongMemEval and PerLTQA (run_qa_more.py),,design,
+fig:readers,.153,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.107,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""No memory""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.350,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.350,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""BM25""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.374,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.354,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""Hybrid""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.458,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.382,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""Oracle""}",F1,p3,scripts/run_qa_more.py
+fig:readers,+.024,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""comparison"": ""Hybrid vs. BM25""}",mean F1 diff,d3,scripts/run_qa_more.py
+fig:readers,.026,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""comparison"": ""Hybrid vs. BM25""}",p,pval,scripts/run_qa_more.py
+fig:readers,+.005,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""comparison"": ""Hybrid vs. BM25""}",mean F1 diff,d3,scripts/run_qa_more.py
+fig:readers,.48,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""comparison"": ""Hybrid vs. BM25""}",p,pval,scripts/run_qa_more.py
+fig:setup_eval,5,design,axis tick / design constant,,design,
+fig:setup_eval,.50,results/slide_numbers.csv,"{""key"": ""q40_r5""}",value,p2,scripts/slide_numbers.py
+fig:setup_eval,0,results/slide_numbers.csv,"{""key"": ""q40_allr5""}",value,int,scripts/slide_numbers.py
+fig:setup_eval,3,results/slide_numbers.csv,"{""key"": ""q40_mrr_denominator""}",value,int,scripts/slide_numbers.py
+fig:setup_eval,.33,results/slide_numbers.csv,"{""key"": ""q40_mrr""}",value,p2,scripts/slide_numbers.py
+fig:setup_eval,10,design,NDCG cutoff,,design,
+fig:setup_eval,.31,results/slide_numbers.csv,"{""key"": ""q40_ndcg10_from_ranks""}",value,p2,scripts/slide_numbers.py
+fig:setup_eval,1,design,formula constant,,design,
+fig:setup_eval,2,design,formula constant,,design,
+fig:setup_eval,162,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""Hybrid"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:setup_eval,.67,results/slide_numbers.csv,"{""key"": ""q40_f1_hybrid_turns""}",value,p2,scripts/slide_numbers.py
+fig:setup_eval,0,results/slide_numbers.csv,"{""key"": ""q40_em_hybrid_turns""}",value,int,scripts/slide_numbers.py
+fig:setup_eval,500,results/slide_numbers.csv,"{""key"": ""readers_questions""}",value,int,scripts/slide_numbers.py
+fig:setup_eval,100,design,"audit size, stated in the appendix judge table",,design,
+fig:setup_notation,8,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 0, ""session""]",,text,scripts/slide_numbers.py
+fig:setup_notation,22,results/slide_examples.json,"[""conv-41-q40"", ""evidence"", 1, ""session""]",,text,scripts/slide_numbers.py
+fig:setup_notation,32,results/slide_numbers.csv,"{""key"": ""conv41_sessions""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,0.5,design,hybrid weight alpha,,design,
+fig:setup_notation,663,results/slide_numbers.csv,"{""key"": ""conv41_turns""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,324,results/slide_numbers.csv,"{""key"": ""conv41_facts""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,32,results/slide_numbers.csv,"{""key"": ""conv41_summaries""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,1,design,convex combination,,design,
+fig:setup_notation,3,results/slide_numbers.csv,"{""key"": ""q40_mrr_denominator""}",value,int,scripts/slide_numbers.py
+fig:setup_notation,162,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""Hybrid"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:setup_notation,0,design,evaluated signal weights,,design,
+fig:setup_notation,1,design,indicator value,,design,
+fig:setup_notation,0,design,indicator value,,design,
+fig:setup_notation,5,design,top-5 context,,design,
+fig:setup_notation,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",words,f0,scripts/run_qa_memory.py
+fig:setup_notation,250,design,fixed word budget on LongMemEval and PerLTQA,,design,
+fig:setup_notation,124,results/slide_examples.json,"[""conv-41-q40"", ""budget""]",,text,scripts/slide_numbers.py
+fig:step2,1,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,2,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,3,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,4,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,5,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 4, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,6,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 5, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,9,results/evidence_ranks_full.csv,"{""qid"": ""conv-47-q127"", ""method"": ""BM25"", ""uid"": ""D24:4""}",rank,int,scripts/full_rankings.py
+fig:step2,1,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,2,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,3,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,4,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,5,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 4, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,6,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 5, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,5,results/evidence_ranks_full.csv,"{""qid"": ""conv-47-q127"", ""method"": ""MiniLM"", ""uid"": ""D24:4""}",rank,int,scripts/full_rankings.py
+fig:step2,1,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,2,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,3,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,4,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,5,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 4, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,6,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 5, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,1,results/evidence_ranks_full.csv,"{""qid"": ""conv-47-q127"", ""method"": ""Hybrid"", ""uid"": ""D24:4""}",rank,int,scripts/full_rankings.py
+fig:step2,"1,982",results/slide_numbers.csv,"{""key"": ""comp_questions""}",value,int,scripts/slide_numbers.py
+fig:step2,10,design,top-10 cutoff of the complementarity count,,design,
+fig:step2,515,results/slide_numbers.csv,"{""key"": ""comp_bm25_only_hybrid""}",value,int,scripts/slide_numbers.py
+fig:step2,547,results/slide_numbers.csv,"{""key"": ""comp_bm25_only""}",value,int,scripts/slide_numbers.py
+fig:step2,100,results/slide_numbers.csv,"{""key"": ""comp_minilm_only_hybrid""}",value,int,scripts/slide_numbers.py
+fig:step2,193,results/slide_numbers.csv,"{""key"": ""comp_minilm_only""}",value,int,scripts/slide_numbers.py
+fig:step2,27,results/slide_numbers.csv,"{""key"": ""comp_neither_hybrid""}",value,int,scripts/slide_numbers.py
+fig:step2,423,results/slide_numbers.csv,"{""key"": ""comp_neither""}",value,int,scripts/slide_numbers.py
+fig:step3,1,design,axis tick / design constant,,design,
+fig:step3,2,design,axis tick / design constant,,design,
+fig:step3,5,design,axis tick / design constant,,design,
+fig:step3,10,design,axis tick / design constant,,design,
+fig:step3,20,design,axis tick / design constant,,design,
+fig:step3,50,design,axis tick / design constant,,design,
+fig:step3,100,design,axis tick / design constant,,design,
+fig:step3,200,design,axis tick / design constant,,design,
+fig:step3,0,design,axis tick / design constant,,design,
+fig:step3,0.3,design,axis tick / design constant,,design,
+fig:step3,3,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.0"", ""uid"": ""D8:4""}",rank,int,scripts/full_rankings.py
+fig:step3,2,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.3"", ""uid"": ""D8:4""}",rank,int,scripts/full_rankings.py
+fig:step3,162,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.0"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:step3,126,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.3"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:step3,2,results/speaker_signal_ranks.csv,"{""qid"": ""conv-30-q91"", ""beta"": ""0.0"", ""uid"": ""D4:2""}",rank,int,scripts/full_rankings.py
+fig:step3,11,results/speaker_signal_ranks.csv,"{""qid"": ""conv-30-q91"", ""beta"": ""0.3"", ""uid"": ""D4:2""}",rank,int,scripts/full_rankings.py
+fig:step3,5,results/slide_examples.json,"[""conv-30-q91"", ""category""]",,text,scripts/slide_numbers.py
+fig:step3,0.3,design,"CV choice, results/memory_signal_cv_choices.csv",,design,
+fig:step3,10,design,"CV choice, results/memory_signal_cv_choices.csv",,design,
+fig:step3,0.05,design,"CV choices, results/memory_signal_cv_choices.csv",,design,
+fig:step3,0.1,design,"CV choices, results/memory_signal_cv_choices.csv",,design,
+fig:step3,+.028,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",mean diff,d3,scripts/run_memory.py
+fig:step3,< .001,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py
+fig:step3,+.0001,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",mean diff,d4,scripts/run_memory.py
+fig:step3,.96,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py
+fig:tab_granularity,"1,982",results/memory_granularity.md,"{"""": ""('turn', 'BM25')""}",queries,int,scripts/run_memory.py
+fig:tab_granularity,.634,results/memory_granularity.md,"{"""": ""('turn', 'BM25')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.455,results/memory_granularity.md,"{"""": ""('turn', 'Dense (minilm)')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.677,results/memory_granularity.md,"{"""": ""('turn', 'Hybrid')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,"1,676",results/memory_granularity.md,"{"""": ""('fact', 'BM25')""}",queries,int,scripts/run_memory.py
+fig:tab_granularity,.702,results/memory_granularity.md,"{"""": ""('fact', 'BM25')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.631,results/memory_granularity.md,"{"""": ""('fact', 'Dense (minilm)')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.760,results/memory_granularity.md,"{"""": ""('fact', 'Hybrid')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,"1,982",results/memory_granularity.md,"{"""": ""('summary', 'BM25')""}",queries,int,scripts/run_memory.py
+fig:tab_granularity,.836,results/memory_granularity.md,"{"""": ""('summary', 'BM25')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.777,results/memory_granularity.md,"{"""": ""('summary', 'Dense (minilm)')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.871,results/memory_granularity.md,"{"""": ""('summary', 'Hybrid')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,"1,982",results/memory_granularity.md,"{"""": ""('turn+fact', 'BM25')""}",queries,int,scripts/run_memory.py
+fig:tab_granularity,.584,results/memory_granularity.md,"{"""": ""('turn+fact', 'BM25')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.395,results/memory_granularity.md,"{"""": ""('turn+fact', 'Dense (minilm)')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.613,results/memory_granularity.md,"{"""": ""('turn+fact', 'Hybrid')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,"1,982",results/memory_granularity.md,"{"""": ""('mixed', 'BM25')""}",queries,int,scripts/run_memory.py
+fig:tab_granularity,.504,results/memory_granularity.md,"{"""": ""('mixed', 'BM25')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.338,results/memory_granularity.md,"{"""": ""('mixed', 'Dense (minilm)')""}",R@10,p3,scripts/run_memory.py
+fig:tab_granularity,.547,results/memory_granularity.md,"{"""": ""('mixed', 'Hybrid')""}",R@10,p3,scripts/run_memory.py
+fig:tab_judge,90/100,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""LLM judge (v2)""}",agrees with labels,raw,scripts/audit_judge.py
+fig:tab_judge,34,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""LLM judge (v2)""}",accepts,int,scripts/audit_judge.py
+fig:tab_judge,7,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""LLM judge (v2)""}",wrongly accepts,int,scripts/audit_judge.py
+fig:tab_judge,3,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""LLM judge (v2)""}",wrongly rejects,int,scripts/audit_judge.py
+fig:tab_judge,83/100,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""Exact match""}",agrees with labels,raw,scripts/audit_judge.py
+fig:tab_judge,13,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""Exact match""}",accepts,int,scripts/audit_judge.py
+fig:tab_judge,0,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""Exact match""}",wrongly accepts,int,scripts/audit_judge.py
+fig:tab_judge,17,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""Exact match""}",wrongly rejects,int,scripts/audit_judge.py
+fig:tab_judge,0.5,design,F1 threshold,,design,
+fig:tab_judge,84/100,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""F1 >= 0.5""}",agrees with labels,raw,scripts/audit_judge.py
+fig:tab_judge,34,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""F1 >= 0.5""}",accepts,int,scripts/audit_judge.py
+fig:tab_judge,10,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""F1 >= 0.5""}",wrongly accepts,int,scripts/audit_judge.py
+fig:tab_judge,6,results/readers/judge_audit.md,"{""_section"": ""Held-out"", ""score"": ""F1 >= 0.5""}",wrongly rejects,int,scripts/audit_judge.py
+fig:tab_judge,100,results/slide_numbers.csv,"{""key"": ""audit_n""}",value,int,scripts/slide_numbers.py
+fig:tab_judge,30,results/slide_numbers.csv,"{""key"": ""audit_correct""}",value,int,scripts/slide_numbers.py
+fig:tab_judge,79%,results/slide_numbers.csv,"{""key"": ""audit_judge_precision""}",value,pct0,scripts/slide_numbers.py
+fig:tab_judge,90%,results/slide_numbers.csv,"{""key"": ""audit_judge_recall""}",value,pct0,scripts/slide_numbers.py
+fig:tab_judge,36,results/slide_numbers.csv,"{""key"": ""audit_self_n""}",value,int,scripts/slide_numbers.py
+fig:tab_judge,32,results/slide_numbers.csv,"{""key"": ""audit_self_agree""}",value,int,scripts/slide_numbers.py
+fig:tab_more_cats,.112,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",knowledge-update,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.107,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",multi-session,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.093,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",single-session-assistant,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.044,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",single-session-preference,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.133,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",single-session-user,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.284,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",temporal-reasoning,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.427,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",knowledge-update,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.109,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",multi-session,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.598,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",single-session-assistant,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.087,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",single-session-preference,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.769,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",single-session-user,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.279,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",temporal-reasoning,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.460,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",knowledge-update,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.137,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",multi-session,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.624,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",single-session-assistant,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.086,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",single-session-preference,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.827,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",single-session-user,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.282,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",temporal-reasoning,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.609,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",knowledge-update,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.170,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",multi-session,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.699,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",single-session-assistant,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.119,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",single-session-preference,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.873,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",single-session-user,p3,scripts/run_qa_more.py
+fig:tab_more_cats,.412,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",temporal-reasoning,p3,scripts/run_qa_more.py
+fig:tab_more_cats,250,design,word budget,,design,
+fig:tab_qa_rankers,5,design,top-5 context,,design,
+fig:tab_qa_rankers,.102,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""No memory""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,0%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""No memory""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,.287,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 Dense (minilm)""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,39%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 Dense (minilm)""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,+.097,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_minus_minilm""}",value,d3,scripts/slide_numbers.py
+fig:tab_qa_rankers,< .001,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_vs_minilm_p""}",value,pval,scripts/slide_numbers.py
+fig:tab_qa_rankers,.364,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 BM25""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,54%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 BM25""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,+.020,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_minus_bm25""}",value,d3,scripts/slide_numbers.py
+fig:tab_qa_rankers,≤ .002,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_vs_bm25_p""}",value,pceil,scripts/slide_numbers.py
+fig:tab_qa_rankers,.373,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 BM25 + RM3""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,55%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 BM25 + RM3""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,+.011,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_minus_rm3""}",value,d3,scripts/slide_numbers.py
+fig:tab_qa_rankers,.061,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_vs_rm3_p""}",value,pval,scripts/slide_numbers.py
+fig:tab_qa_rankers,.384,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,59%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,.544,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Oracle evidence""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,100%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Oracle evidence""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,"1,536",results/slide_numbers.csv,"{""key"": ""answerable_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_qa_rankers,500,results/slide_numbers.csv,"{""key"": ""readers_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_retrieval_full,.634,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_full,.495,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_full,.794,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_full,.641,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_full,.971,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_full,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_full,.664,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_full,.500,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_full,.796,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_full,.635,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_full,.970,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_full,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_full,.633,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_full,.503,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_full,.829,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_full,.668,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_full,.946,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_full,.805,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_full,.578,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_full,.419,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_full,.832,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_full,.668,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_full,.766,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_full,.585,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_full,.358,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""LSA""}",mean,p3,?
+fig:tab_retrieval_full,.234,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""LSA""}",mean,p3,?
+fig:tab_retrieval_full,.587,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""LSA""}",mean,p3,?
+fig:tab_retrieval_full,.410,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""LSA""}",mean,p3,?
+fig:tab_retrieval_full,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""LSA""}",mean,p3,?
+fig:tab_retrieval_full,.604,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""LSA""}",mean,p3,?
+fig:tab_retrieval_full,.495,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""GloVe avg.""}",mean,p3,?
+fig:tab_retrieval_full,.360,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""GloVe avg.""}",mean,p3,?
+fig:tab_retrieval_full,.684,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""GloVe avg.""}",mean,p3,?
+fig:tab_retrieval_full,.537,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""GloVe avg.""}",mean,p3,?
+fig:tab_retrieval_full,.641,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""GloVe avg.""}",mean,p3,?
+fig:tab_retrieval_full,.465,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""GloVe avg.""}",mean,p3,?
+fig:tab_retrieval_full,.455,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_full,.306,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_full,.734,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_full,.539,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_full,.699,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_full,.518,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_full,.463,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""RRF (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.322,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""RRF (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.716,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""RRF (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.533,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""RRF (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.943,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""RRF (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.743,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""RRF (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.598,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.457,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.775,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.613,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.966,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.816,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, LSA)""}",mean,p3,?
+fig:tab_retrieval_full,.590,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""RRF (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.417,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""RRF (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.829,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""RRF (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.631,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""RRF (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.926,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""RRF (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.713,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""RRF (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.677,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.519,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.842,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.670,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.967,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_full,.05,design,significance level,,design,
+fig:tab_retrieval_short,.634,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_short,.495,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_short,.794,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_short,.641,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_short,.971,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_short,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25""}",mean,p3,?
+fig:tab_retrieval_short,.664,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_short,.500,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_short,.796,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_short,.635,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_short,.970,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_short,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""BM25 + RM3""}",mean,p3,?
+fig:tab_retrieval_short,.633,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_short,.503,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_short,.829,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_short,.668,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_short,.946,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_short,.805,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""QL (Dirichlet)""}",mean,p3,?
+fig:tab_retrieval_short,.578,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_short,.419,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_short,.832,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_short,.668,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_short,.766,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_short,.585,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""TF-IDF""}",mean,p3,?
+fig:tab_retrieval_short,.455,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_short,.306,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_short,.734,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_short,.539,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_short,.699,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_short,.518,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""MiniLM""}",mean,p3,?
+fig:tab_retrieval_short,.677,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_short,.519,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_short,.842,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_short,.670,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_short,.967,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_short,.817,results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""NDCG@10"", ""ranker"": ""Linear (BM25, MiniLM)""}",mean,p3,?
+fig:tab_retrieval_short,.684,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""compared"": ""BM25 + RM3, CV-tuned"", ""role"": ""tuned""}",value,p3,scripts/baseline_tests.py
+fig:tab_retrieval_short,.516,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""compared"": ""BM25 + RM3, CV-tuned"", ""role"": ""tuned""}",value,p3,scripts/baseline_tests.py
+fig:tab_retrieval_short,.692,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""compared"": ""Linear (tuned BM25, MiniLM)"", ""role"": ""tuned""}",value,p3,scripts/baseline_tests.py
+fig:tab_retrieval_short,.542,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""compared"": ""Linear (tuned BM25, MiniLM)"", ""role"": ""tuned""}",value,p3,scripts/baseline_tests.py
+fig:tab_retrieval_short,−.007,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""compared"": ""BM25 + RM3, CV-tuned"", ""role"": ""tuned""}",diff,d3,scripts/baseline_tests.py
+fig:tab_retrieval_short,.27,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""compared"": ""BM25 + RM3, CV-tuned"", ""role"": ""tuned""}",p,pval,scripts/baseline_tests.py
+fig:tab_retrieval_short,+.003,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""compared"": ""BM25 + RM3, CV-tuned"", ""role"": ""tuned""}",diff,d3,scripts/baseline_tests.py
+fig:tab_retrieval_short,.47,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""compared"": ""BM25 + RM3, CV-tuned"", ""role"": ""tuned""}",p,pval,scripts/baseline_tests.py
+fig:tab_retrieval_short,+.026,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""compared"": ""BM25 + RM3, CV-tuned"", ""role"": ""tuned hybrid vs tuned RM3""}",diff,d3,scripts/baseline_tests.py
+fig:tab_retrieval_short,< .001,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""NDCG@10"", ""compared"": ""BM25 + RM3, CV-tuned"", ""role"": ""tuned hybrid vs tuned RM3""}",p,pval,scripts/baseline_tests.py
+fig:tab_retrieval_short,.05,design,significance level,,design,
+fig:tab_retrieval_short,10,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo users"", ""metric"": ""R@10"", ""compared"": ""BM25"", ""role"": ""user level""}",users_improved,int,scripts/baseline_tests.py
+fig:tab_retrieval_short,10,design,LoCoMo conversations (users),,design,
+fig:tab_retrieval_short,.002,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo users"", ""metric"": ""R@10"", ""compared"": ""BM25"", ""role"": ""user level""}",p,pval,scripts/baseline_tests.py
+fig:tab_retrieval_short,.35,results/tables/baseline_tests.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""compared"": ""TF-IDF"", ""role"": ""runner-up (default settings)""}",p,p2,scripts/baseline_tests.py
+fig:tab_retrieval_short,.88,results/tables/baseline_tests.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""NDCG@10"", ""compared"": ""TF-IDF"", ""role"": ""runner-up (default settings)""}",p,p2,scripts/baseline_tests.py
+fig:tab_retrieval_short,−.004,results/tables/baseline_tests.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""compared"": ""BM25"", ""role"": ""runner-up (default settings)""}",diff,d3,scripts/baseline_tests.py
+fig:tab_retrieval_short,.02,results/tables/baseline_tests.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""compared"": ""BM25"", ""role"": ""runner-up (default settings)""}",p,p2,scripts/baseline_tests.py
+fig:tab_setup,"1,982",results/tables/retrieval_main_sig.csv,"{""dataset"": ""LoCoMo"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+fig:tab_setup,470,results/tables/retrieval_main_sig.csv,"{""dataset"": ""LongMemEval"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+fig:tab_setup,"8,588",results/tables/retrieval_main_sig.csv,"{""dataset"": ""PerLTQA"", ""metric"": ""R@10"", ""ranker"": ""BM25""}",queries,int,?
+fig:tab_setup,588,results/slide_numbers.csv,"{""key"": ""units_per_user_turn""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,254,results/slide_numbers.csv,"{""key"": ""units_per_user_fact""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,27,results/slide_numbers.csv,"{""key"": ""units_per_user_summary""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,493,results/more_corpus_stats.csv,"{""dataset"": ""longmemeval"", ""kind"": ""turn""}",units_per_user,int,scripts/corpus_stats.py
+fig:tab_setup,66,results/more_corpus_stats.csv,"{""dataset"": ""perltqa"", ""kind"": ""all""}",units_per_user,int,scripts/corpus_stats.py
+fig:tab_setup,10,results/slide_numbers.csv,"{""key"": ""locomo_users""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,"1,536",results/slide_numbers.csv,"{""key"": ""answerable_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,500,results/slide_numbers.csv,"{""key"": ""readers_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,5,results/slide_numbers.csv,"{""key"": ""readers_n""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,870,design,"sum of units_per_user_turn, _fact and _summary (results/slide_numbers.csv)",,design,
+fig:tab_setup,470,results/slide_numbers.csv,"{""key"": ""longmemeval_reader_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,.354,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""Hybrid""}",F1,p3,scripts/run_qa_more.py
+fig:tab_setup,500,results/slide_numbers.csv,"{""key"": ""perltqa_reader_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,1.2,design,BM25 default (memrank/retrievers.py),,design,
+fig:tab_setup,0.75,design,BM25 default,,design,
+fig:tab_setup,5,design,RM3 feedback turns,,design,
+fig:tab_setup,10,design,RM3 terms,,design,
+fig:tab_setup,0.6,design,RM3 original-query weight,,design,
+fig:tab_setup,50,design,QL mu,,design,
+fig:tab_setup,32,design,max_new_tokens (memrank/llm.py),,design,
+fig:tab_setup,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",words,f0,scripts/run_qa_memory.py
+fig:tab_setup,250,design,word budget on LongMemEval and PerLTQA (run_qa_more.py),,design,
+fig:tab_setup,"10,000",design,permutation count,,design,
+fig:tab_setup,.05,design,significance level,,design,
+fig:tab_setup,60,results/slide_numbers.csv,"{""key"": ""readers_holm_family""}",value,int,scripts/slide_numbers.py
+fig:tab_setup,4,design,"CPU cores, efficiency.md header",,design,
+fig:tab_setup,8,design,reader model sizes (names),,design,
+fig:tab_setup,7,design,reader model sizes (names),,design,
+fig:tab_units,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",words,int,scripts/run_qa_memory.py
+fig:tab_units,59%,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",evidence_covered,pct0,scripts/run_qa_memory.py
+fig:tab_units,.384,results/qa_memory_summary_t5_flan-t5-large.csv,"""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""",F1,p3,scripts/run_qa_memory.py
+fig:tab_units,151,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: fact hybrid""",words,int,scripts/run_qa_memory.py
+fig:tab_units,64%,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: fact hybrid""",evidence_covered,pct0,scripts/run_qa_memory.py
+fig:tab_units,.407,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: fact hybrid""",F1,p3,scripts/run_qa_memory.py
+fig:tab_units,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: summary hybrid""",words,int,scripts/run_qa_memory.py
+fig:tab_units,60%,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: summary hybrid""",evidence_covered,pct0,scripts/run_qa_memory.py
+fig:tab_units,.284,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: summary hybrid""",F1,p3,scripts/run_qa_memory.py
+fig:tab_units,151,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: turn+fact hybrid""",words,int,scripts/run_qa_memory.py
+fig:tab_units,69%,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: turn+fact hybrid""",evidence_covered,pct0,scripts/run_qa_memory.py
+fig:tab_units,.438,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: turn+fact hybrid""",F1,p3,scripts/run_qa_memory.py
+fig:tab_units,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: mixed hybrid""",words,int,scripts/run_qa_memory.py
+fig:tab_units,74%,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: mixed hybrid""",evidence_covered,pct0,scripts/run_qa_memory.py
+fig:tab_units,.434,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: mixed hybrid""",F1,p3,scripts/run_qa_memory.py
+fig:tab_units,152,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: turn hybrid + profile (CV on 1-4)""",words,int,scripts/run_qa_memory.py
+fig:tab_units,60%,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: turn hybrid + profile (CV on 1-4)""",evidence_covered,pct0,scripts/run_qa_memory.py
+fig:tab_units,.389,results/qa_memory_summary_t5_flan-t5-large.csv,"""Same budget: turn hybrid + profile (CV on 1-4)""",F1,p3,scripts/run_qa_memory.py
+fig:tab_units,59,results/qa_memory_summary_t5_flan-t5-large.csv,"""Oracle evidence""",words,int,scripts/run_qa_memory.py
+fig:tab_units,100%,results/qa_memory_summary_t5_flan-t5-large.csv,"""Oracle evidence""",evidence_covered,pct0,scripts/run_qa_memory.py
+fig:tab_units,.544,results/qa_memory_summary_t5_flan-t5-large.csv,"""Oracle evidence""",F1,p3,scripts/run_qa_memory.py
+fig:tab_units,0,results/qa_memory_summary_t5_flan-t5-large.csv,"""No memory""",words,int,scripts/run_qa_memory.py
+fig:tab_units,0%,results/qa_memory_summary_t5_flan-t5-large.csv,"""No memory""",evidence_covered,pct0,scripts/run_qa_memory.py
+fig:tab_units,.102,results/qa_memory_summary_t5_flan-t5-large.csv,"""No memory""",F1,p3,scripts/run_qa_memory.py
+fig:tab_units,.0,design,axis tick / design constant,,design,
+fig:tab_units,.2,design,axis tick / design constant,,design,
+fig:tab_units,.4,design,axis tick / design constant,,design,
+fig:tab_units,.6,design,axis tick / design constant,,design,
+fig:tab_units,+.004,results/ablations.csv,"{""ablation"": ""Summaries removed from the mixed index""}",change,d3,scripts/ablations.py
+fig:tab_units,.41,results/ablations.csv,"{""ablation"": ""Summaries removed from the mixed index""}",p,pval,scripts/ablations.py
+fig:tab_units,321,results/slide_numbers.csv,"{""key"": ""units_temporal_n""}",value,int,scripts/slide_numbers.py
+fig:tab_units,.315,results/slide_numbers.csv,"{""key"": ""units_temporal_f1_summary""}",value,p3,scripts/slide_numbers.py
+fig:tab_units,.247,results/slide_numbers.csv,"{""key"": ""units_temporal_f1_turnfact""}",value,p3,scripts/slide_numbers.py
+fig:tab_units,.249,results/slide_numbers.csv,"{""key"": ""units_temporal_f1_mixed""}",value,p3,scripts/slide_numbers.py
+fig:tab_units,"1,536",results/slide_numbers.csv,"{""key"": ""answerable_questions""}",value,int,scripts/slide_numbers.py
+fig:tryit,2.8,design,download size (scripts/download_data.sh),,design,
+fig:tryit,40,design,demo command,,design,
+fig:tryit,0.3,design,demo command (CV speaker weight),,design,
+fig:tryit,1,design,command step number,,design,
+fig:tryit,2,design,command step number,,design,
+fig:tryit,3,design,command step number,,design,
+fig:tryit,4,design,command step number,,design,
+fig:tryit,0.0,design,demo header,,design,
+fig:tryit,0.3,design,demo header,,design,
+fig:tryit,3,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.0"", ""uid"": ""D8:4""}",rank,int,scripts/full_rankings.py
+fig:tryit,2,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.3"", ""uid"": ""D8:4""}",rank,int,scripts/full_rankings.py
+fig:tryit,126,results/speaker_signal_ranks.csv,"{""qid"": ""conv-41-q40"", ""beta"": ""0.3"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:tryit,1,design,rank of D31:3 at speaker 0.3 (scripts/demo.py output),,design,
+fig:tryit,31,design,session number of the quoted turn (slide_examples.json),,design,
+fig:tryit,8,design,session number of the quoted turn (slide_examples.json),,design,
+fig:tryit,0,design,signal off,,design,
+fig:tsne,663,results/slide_numbers.csv,"{""key"": ""conv41_turns""}",value,int,scripts/slide_numbers.py
+fig:tsne,324,results/slide_numbers.csv,"{""key"": ""conv41_facts""}",value,int,scripts/slide_numbers.py
+fig:tsne,32,results/slide_numbers.csv,"{""key"": ""conv41_summaries""}",value,int,scripts/slide_numbers.py
+fig:tsne,.40,results/tsne_conv41_minilm.csv,"{""uid"": ""D8:4""}",cos_to_question,p2,scripts/tsne_minilm.py
+fig:tsne,40,results/tsne_conv41_minilm.csv,"{""uid"": ""D8:4""}",cos_rank_all_units,int,scripts/tsne_minilm.py
+fig:tsne,"1,019",design,points in the t-SNE map other than the question (results/tsne_minilm.csv),,design,
+fig:tsne,.28,results/tsne_conv41_minilm.csv,"{""uid"": ""D22:7""}",cos_to_question,p2,scripts/tsne_minilm.py
+fig:tsne,354,results/tsne_conv41_minilm.csv,"{""uid"": ""D22:7""}",cos_rank_all_units,int,scripts/tsne_minilm.py

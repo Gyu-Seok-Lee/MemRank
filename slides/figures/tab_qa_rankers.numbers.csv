@@ -1,0 +1,22 @@
+location,shown,source,key,column,format,script
+fig:tab_qa_rankers,5,design,top-5 context,,design,
+fig:tab_qa_rankers,.102,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""No memory""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,0%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""No memory""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,.287,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 Dense (minilm)""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,39%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 Dense (minilm)""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,+.097,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_minus_minilm""}",value,d3,scripts/slide_numbers.py
+fig:tab_qa_rankers,< .001,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_vs_minilm_p""}",value,pval,scripts/slide_numbers.py
+fig:tab_qa_rankers,.364,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 BM25""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,54%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 BM25""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,+.020,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_minus_bm25""}",value,d3,scripts/slide_numbers.py
+fig:tab_qa_rankers,≤ .002,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_vs_bm25_p""}",value,pceil,scripts/slide_numbers.py
+fig:tab_qa_rankers,.373,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 BM25 + RM3""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,55%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 BM25 + RM3""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,+.011,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_minus_rm3""}",value,d3,scripts/slide_numbers.py
+fig:tab_qa_rankers,.061,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_vs_rm3_p""}",value,pval,scripts/slide_numbers.py
+fig:tab_qa_rankers,.384,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,59%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Top-5 Hybrid linear a=0.5 (BM25 + minilm)""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,.544,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Oracle evidence""}",F1,p3,scripts/run_qa.py
+fig:tab_qa_rankers,100%,results/qa_summary_t5_flan-t5-large.md,"{""_section"": ""Answer F1"", ""condition"": ""Oracle evidence""}",evidence_recall,pct0,scripts/run_qa.py
+fig:tab_qa_rankers,"1,536",results/slide_numbers.csv,"{""key"": ""answerable_questions""}",value,int,scripts/slide_numbers.py
+fig:tab_qa_rankers,500,results/slide_numbers.csv,"{""key"": ""readers_questions""}",value,int,scripts/slide_numbers.py

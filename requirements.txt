@@ -1,0 +1,13 @@
+# Core: data, metrics, all rankers (BM25, RM3, QL, TF-IDF, LSA, GloVe, MiniLM via ONNX), demo, tests.
+# Runs on any laptop CPU, no Hugging Face access needed. Tested with Python 3.11 and 3.13 and the
+# versions in brackets.
+numpy>=1.26,<3          # [2.5.3]
+pandas>=2.1,<4          # [3.0.5]
+tabulate>=0.9           # [0.10.0]
+matplotlib>=3.8,<4      # [3.11.2]
+pytest>=8.0             # [9.1.1]
+onnxruntime>=1.17,<2    # [1.29.0] MiniLM dense retriever (ONNX copy from scripts/download_models.sh)
+tokenizers>=0.15        # [0.23.3]
+
+# Question answering (experiments 2 and 4, --answer in the demo): pip install -r requirements-qa.txt
+# Optional: bge-small / e5-small dense retrievers from Hugging Face: pip install sentence-transformers

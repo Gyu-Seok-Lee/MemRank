@@ -1,0 +1,1881 @@
+qid,category,condition,F1,sec,words,evidence_in_context
+e47becba,single-session-user,No memory,0.0,0.415,0,0.0
+e47becba,single-session-user,BM25,1.0,1.068,251,1.0
+e47becba,single-session-user,Hybrid,1.0,1.138,251,1.0
+e47becba,single-session-user,Oracle,1.0,1.087,251,1.0
+118b2229,single-session-user,No memory,0.3333333333333333,0.497,0,0.0
+118b2229,single-session-user,BM25,1.0,1.134,248,1.0
+118b2229,single-session-user,Hybrid,1.0,1.085,248,1.0
+118b2229,single-session-user,Oracle,1.0,0.51,16,1.0
+51a45a95,single-session-user,No memory,0.0,0.528,0,0.0
+51a45a95,single-session-user,BM25,1.0,0.956,251,1.0
+51a45a95,single-session-user,Hybrid,1.0,0.989,251,1.0
+51a45a95,single-session-user,Oracle,0.0,0.616,28,1.0
+58bf7951,single-session-user,No memory,0.0,0.479,0,0.0
+58bf7951,single-session-user,BM25,1.0,1.231,251,1.0
+58bf7951,single-session-user,Hybrid,1.0,1.247,251,1.0
+58bf7951,single-session-user,Oracle,1.0,0.693,38,1.0
+1e043500,single-session-user,No memory,0.0,0.491,0,0.0
+1e043500,single-session-user,BM25,1.0,1.2,251,1.0
+1e043500,single-session-user,Hybrid,1.0,1.213,251,1.0
+1e043500,single-session-user,Oracle,1.0,0.635,57,1.0
+c5e8278d,single-session-user,No memory,0.0,0.46,0,0.0
+c5e8278d,single-session-user,BM25,0.0,1.243,251,0.0
+c5e8278d,single-session-user,Hybrid,0.0,1.207,251,0.0
+c5e8278d,single-session-user,Oracle,1.0,0.505,56,1.0
+6ade9755,single-session-user,No memory,0.25,0.695,0,0.0
+6ade9755,single-session-user,BM25,0.22222222222222224,1.508,251,0.0
+6ade9755,single-session-user,Hybrid,0.22222222222222224,1.479,251,0.0
+6ade9755,single-session-user,Oracle,1.0,0.537,33,1.0
+6f9b354f,single-session-user,No memory,0.0,0.302,0,0.0
+6f9b354f,single-session-user,BM25,0.4,0.959,251,1.0
+6f9b354f,single-session-user,Hybrid,0.4,0.958,251,1.0
+6f9b354f,single-session-user,Oracle,0.4,0.457,61,1.0
+58ef2f1c,single-session-user,No memory,0.0,0.356,0,0.0
+58ef2f1c,single-session-user,BM25,0.6666666666666666,0.896,251,0.0
+58ef2f1c,single-session-user,Hybrid,0.6666666666666666,0.931,251,0.0
+58ef2f1c,single-session-user,Oracle,0.0,0.58,59,1.0
+f8c5f88b,single-session-user,No memory,0.5,0.353,0,0.0
+f8c5f88b,single-session-user,BM25,1.0,1.138,251,1.0
+f8c5f88b,single-session-user,Hybrid,1.0,1.074,251,1.0
+f8c5f88b,single-session-user,Oracle,1.0,0.632,54,1.0
+5d3d2817,single-session-user,No memory,0.0,0.494,0,0.0
+5d3d2817,single-session-user,BM25,0.5714285714285715,1.023,251,1.0
+5d3d2817,single-session-user,Hybrid,0.0,1.088,251,0.0
+5d3d2817,single-session-user,Oracle,0.5714285714285715,0.474,51,1.0
+7527f7e2,single-session-user,No memory,1.0,0.346,0,0.0
+7527f7e2,single-session-user,BM25,1.0,0.969,251,0.0
+7527f7e2,single-session-user,Hybrid,1.0,0.983,251,1.0
+7527f7e2,single-session-user,Oracle,1.0,0.492,54,1.0
+c960da58,single-session-user,No memory,0.0,0.346,0,0.0
+c960da58,single-session-user,BM25,1.0,0.989,251,1.0
+c960da58,single-session-user,Hybrid,1.0,0.995,251,1.0
+c960da58,single-session-user,Oracle,1.0,0.48,74,1.0
+3b6f954b,single-session-user,No memory,0.3636363636363636,0.762,0,0.0
+3b6f954b,single-session-user,BM25,0.7499999999999999,1.128,251,1.0
+3b6f954b,single-session-user,Hybrid,0.7499999999999999,1.02,243,1.0
+3b6f954b,single-session-user,Oracle,0.7499999999999999,0.566,71,1.0
+726462e0,single-session-user,No memory,0.0,0.308,0,0.0
+726462e0,single-session-user,BM25,1.0,0.941,251,1.0
+726462e0,single-session-user,Hybrid,1.0,0.949,251,1.0
+726462e0,single-session-user,Oracle,1.0,0.446,66,1.0
+94f70d80,single-session-user,No memory,0.0,0.529,0,0.0
+94f70d80,single-session-user,BM25,0.5,1.057,251,0.0
+94f70d80,single-session-user,Hybrid,0.5,1.193,251,0.0
+94f70d80,single-session-user,Oracle,1.0,0.507,55,1.0
+66f24dbb,single-session-user,No memory,0.0,0.53,0,0.0
+66f24dbb,single-session-user,BM25,0.5714285714285715,1.447,251,0.0
+66f24dbb,single-session-user,Hybrid,0.5714285714285715,1.583,251,0.0
+66f24dbb,single-session-user,Oracle,0.8,0.563,18,1.0
+ad7109d1,single-session-user,No memory,0.4,0.681,0,0.0
+ad7109d1,single-session-user,BM25,1.0,1.071,251,1.0
+ad7109d1,single-session-user,Hybrid,1.0,1.141,251,1.0
+ad7109d1,single-session-user,Oracle,1.0,0.544,58,1.0
+af8d2e46,single-session-user,No memory,0.0,0.4,0,0.0
+af8d2e46,single-session-user,BM25,0.6666666666666666,1.053,251,1.0
+af8d2e46,single-session-user,Hybrid,0.6666666666666666,1.029,251,1.0
+af8d2e46,single-session-user,Oracle,0.6666666666666666,0.553,66,1.0
+dccbc061,single-session-user,No memory,0.0,0.604,0,0.0
+dccbc061,single-session-user,BM25,0.5,1.653,251,1.0
+dccbc061,single-session-user,Hybrid,0.5,1.576,251,1.0
+dccbc061,single-session-user,Oracle,0.5,0.939,57,1.0
+c8c3f81d,single-session-user,No memory,1.0,0.298,0,0.0
+c8c3f81d,single-session-user,BM25,0.0,1.232,251,0.0
+c8c3f81d,single-session-user,Hybrid,1.0,1.042,251,1.0
+c8c3f81d,single-session-user,Oracle,1.0,0.418,49,1.0
+8ebdbe50,single-session-user,No memory,0.0,0.662,0,0.0
+8ebdbe50,single-session-user,BM25,1.0,0.987,251,1.0
+8ebdbe50,single-session-user,Hybrid,1.0,1.044,251,1.0
+8ebdbe50,single-session-user,Oracle,1.0,0.434,30,1.0
+6b168ec8,single-session-user,No memory,0.0,0.293,0,0.0
+6b168ec8,single-session-user,BM25,1.0,0.918,251,0.0
+6b168ec8,single-session-user,Hybrid,0.0,1.003,251,0.0
+6b168ec8,single-session-user,Oracle,1.0,0.459,70,1.0
+75499fd8,single-session-user,No memory,0.0,0.748,0,0.0
+75499fd8,single-session-user,BM25,0.0,1.226,251,0.0
+75499fd8,single-session-user,Hybrid,1.0,1.013,251,0.0
+75499fd8,single-session-user,Oracle,1.0,0.489,34,1.0
+21436231,single-session-user,No memory,0.0,0.458,0,0.0
+21436231,single-session-user,BM25,0.5,1.306,251,1.0
+21436231,single-session-user,Hybrid,0.5,1.214,251,1.0
+21436231,single-session-user,Oracle,0.5,0.599,61,1.0
+95bcc1c8,single-session-user,No memory,0.0,0.304,0,0.0
+95bcc1c8,single-session-user,BM25,0.5,1.041,251,1.0
+95bcc1c8,single-session-user,Hybrid,0.5,1.072,251,1.0
+95bcc1c8,single-session-user,Oracle,0.5,0.635,68,1.0
+0862e8bf,single-session-user,No memory,0.0,0.724,0,0.0
+0862e8bf,single-session-user,BM25,1.0,1.12,251,1.0
+0862e8bf,single-session-user,Hybrid,1.0,1.037,251,1.0
+0862e8bf,single-session-user,Oracle,1.0,0.415,38,1.0
+853b0a1d,single-session-user,No memory,0.5,0.403,0,0.0
+853b0a1d,single-session-user,BM25,0.5,1.101,251,1.0
+853b0a1d,single-session-user,Hybrid,0.5,1.074,251,0.0
+853b0a1d,single-session-user,Oracle,0.5,0.712,65,1.0
+a06e4cfe,single-session-user,No memory,0.0,0.377,0,0.0
+a06e4cfe,single-session-user,BM25,0.25,1.719,251,1.0
+a06e4cfe,single-session-user,Hybrid,0.25,1.656,251,1.0
+a06e4cfe,single-session-user,Oracle,1.0,0.498,58,1.0
+37d43f65,single-session-user,No memory,0.0,0.49,0,0.0
+37d43f65,single-session-user,BM25,1.0,1.063,251,1.0
+37d43f65,single-session-user,Hybrid,1.0,0.954,251,1.0
+37d43f65,single-session-user,Oracle,1.0,0.508,61,1.0
+b86304ba,single-session-user,No memory,0.14285714285714285,0.76,0,0.0
+b86304ba,single-session-user,BM25,0.823529411764706,1.378,251,1.0
+b86304ba,single-session-user,Hybrid,0.823529411764706,1.37,251,1.0
+b86304ba,single-session-user,Oracle,0.6250000000000001,0.724,28,1.0
+d52b4f67,single-session-user,No memory,0.0,0.446,0,0.0
+d52b4f67,single-session-user,BM25,1.0,1.045,251,1.0
+d52b4f67,single-session-user,Hybrid,1.0,1.069,251,1.0
+d52b4f67,single-session-user,Oracle,1.0,0.561,45,1.0
+25e5aa4f,single-session-user,No memory,0.6,0.504,0,0.0
+25e5aa4f,single-session-user,BM25,0.2857142857142857,0.946,251,0.0
+25e5aa4f,single-session-user,Hybrid,0.25,0.923,251,0.0
+25e5aa4f,single-session-user,Oracle,0.2857142857142857,0.494,66,1.0
+caf9ead2,single-session-user,No memory,0.0,0.448,0,0.0
+caf9ead2,single-session-user,BM25,1.0,0.983,251,1.0
+caf9ead2,single-session-user,Hybrid,1.0,1.089,251,1.0
+caf9ead2,single-session-user,Oracle,1.0,0.471,48,1.0
+8550ddae,single-session-user,No memory,0.0,0.536,0,0.0
+8550ddae,single-session-user,BM25,1.0,1.33,251,1.0
+8550ddae,single-session-user,Hybrid,1.0,1.423,251,1.0
+8550ddae,single-session-user,Oracle,1.0,0.838,77,1.0
+60d45044,single-session-user,No memory,0.0,0.305,0,0.0
+60d45044,single-session-user,BM25,1.0,1.214,251,1.0
+60d45044,single-session-user,Hybrid,1.0,1.233,251,1.0
+60d45044,single-session-user,Oracle,1.0,0.624,33,1.0
+3f1e9474,single-session-user,No memory,0.0,0.373,0,0.0
+3f1e9474,single-session-user,BM25,1.0,0.909,251,1.0
+3f1e9474,single-session-user,Hybrid,1.0,0.911,251,1.0
+3f1e9474,single-session-user,Oracle,1.0,0.504,84,1.0
+86b68151,single-session-user,No memory,0.0,0.401,0,0.0
+86b68151,single-session-user,BM25,0.0,1.227,251,0.0
+86b68151,single-session-user,Hybrid,1.0,1.03,251,1.0
+86b68151,single-session-user,Oracle,1.0,0.62,52,1.0
+577d4d32,single-session-user,No memory,0.16666666666666669,0.829,0,0.0
+577d4d32,single-session-user,BM25,1.0,0.897,251,1.0
+577d4d32,single-session-user,Hybrid,1.0,1.127,251,1.0
+577d4d32,single-session-user,Oracle,1.0,0.521,80,1.0
+ec81a493,single-session-user,No memory,0.0,0.437,0,0.0
+ec81a493,single-session-user,BM25,1.0,0.931,251,1.0
+ec81a493,single-session-user,Hybrid,1.0,0.997,251,1.0
+ec81a493,single-session-user,Oracle,1.0,0.44,34,1.0
+15745da0,single-session-user,No memory,0.0,0.439,0,0.0
+15745da0,single-session-user,BM25,1.0,1.044,251,1.0
+15745da0,single-session-user,Hybrid,1.0,1.023,251,1.0
+15745da0,single-session-user,Oracle,1.0,0.467,37,1.0
+e01b8e2f,single-session-user,No memory,0.0,0.408,0,0.0
+e01b8e2f,single-session-user,BM25,1.0,1.01,251,1.0
+e01b8e2f,single-session-user,Hybrid,1.0,0.982,251,1.0
+e01b8e2f,single-session-user,Oracle,1.0,0.462,38,1.0
+bc8a6e93,single-session-user,No memory,0.5,0.321,0,0.0
+bc8a6e93,single-session-user,BM25,1.0,1.158,251,1.0
+bc8a6e93,single-session-user,Hybrid,1.0,1.294,251,1.0
+bc8a6e93,single-session-user,Oracle,1.0,0.631,78,1.0
+ccb36322,single-session-user,No memory,0.0,0.328,0,0.0
+ccb36322,single-session-user,BM25,1.0,0.968,251,0.0
+ccb36322,single-session-user,Hybrid,1.0,1.041,251,1.0
+ccb36322,single-session-user,Oracle,1.0,0.439,29,1.0
+001be529,single-session-user,No memory,0.0,0.726,0,0.0
+001be529,single-session-user,BM25,1.0,1.148,251,1.0
+001be529,single-session-user,Hybrid,1.0,1.125,251,1.0
+001be529,single-session-user,Oracle,1.0,0.601,62,1.0
+b320f3f8,single-session-user,No memory,0.0,0.536,0,0.0
+b320f3f8,single-session-user,BM25,0.6666666666666666,1.196,251,1.0
+b320f3f8,single-session-user,Hybrid,0.6666666666666666,1.228,251,1.0
+b320f3f8,single-session-user,Oracle,0.6666666666666666,0.646,59,1.0
+19b5f2b3,single-session-user,No memory,0.0,0.355,0,0.0
+19b5f2b3,single-session-user,BM25,1.0,1.046,251,1.0
+19b5f2b3,single-session-user,Hybrid,1.0,1.17,251,1.0
+19b5f2b3,single-session-user,Oracle,1.0,0.47,44,1.0
+4fd1909e,single-session-user,No memory,0.0,0.452,0,0.0
+4fd1909e,single-session-user,BM25,1.0,1.126,251,1.0
+4fd1909e,single-session-user,Hybrid,1.0,1.227,251,1.0
+4fd1909e,single-session-user,Oracle,1.0,0.692,77,1.0
+545bd2b5,single-session-user,No memory,0.5,0.371,0,0.0
+545bd2b5,single-session-user,BM25,1.0,0.999,251,1.0
+545bd2b5,single-session-user,Hybrid,1.0,1.105,251,1.0
+545bd2b5,single-session-user,Oracle,1.0,0.519,44,1.0
+8a137a7f,single-session-user,No memory,0.4,0.548,0,0.0
+8a137a7f,single-session-user,BM25,1.0,1.194,251,1.0
+8a137a7f,single-session-user,Hybrid,1.0,1.306,251,1.0
+8a137a7f,single-session-user,Oracle,1.0,0.606,47,1.0
+76d63226,single-session-user,No memory,0.0,0.59,0,0.0
+76d63226,single-session-user,BM25,1.0,1.085,251,1.0
+76d63226,single-session-user,Hybrid,1.0,1.172,251,1.0
+76d63226,single-session-user,Oracle,1.0,0.546,71,1.0
+86f00804,single-session-user,No memory,0.0,0.503,0,0.0
+86f00804,single-session-user,BM25,1.0,1.466,251,1.0
+86f00804,single-session-user,Hybrid,1.0,1.458,251,1.0
+86f00804,single-session-user,Oracle,1.0,0.94,48,1.0
+8e9d538c,single-session-user,No memory,0.0,0.362,0,0.0
+8e9d538c,single-session-user,BM25,0.0,1.721,251,1.0
+8e9d538c,single-session-user,Hybrid,1.0,0.902,251,1.0
+8e9d538c,single-session-user,Oracle,1.0,0.923,251,1.0
+311778f1,single-session-user,No memory,0.0,0.367,0,0.0
+311778f1,single-session-user,BM25,0.6666666666666666,0.964,251,1.0
+311778f1,single-session-user,Hybrid,0.6666666666666666,0.981,251,1.0
+311778f1,single-session-user,Oracle,0.6666666666666666,0.506,58,1.0
+c19f7a0b,single-session-user,No memory,0.5,0.36,0,0.0
+c19f7a0b,single-session-user,BM25,0.8,1.064,251,1.0
+c19f7a0b,single-session-user,Hybrid,0.8,1.002,251,1.0
+c19f7a0b,single-session-user,Oracle,0.8,0.543,57,1.0
+4100d0a0,single-session-user,No memory,0.0,0.567,0,0.0
+4100d0a0,single-session-user,BM25,0.6666666666666666,0.957,251,0.0
+4100d0a0,single-session-user,Hybrid,0.6666666666666666,0.962,251,0.0
+4100d0a0,single-session-user,Oracle,0.6666666666666666,0.532,56,1.0
+29f2956b,single-session-user,No memory,0.0,0.588,0,0.0
+29f2956b,single-session-user,BM25,0.0,1.179,251,0.0
+29f2956b,single-session-user,Hybrid,1.0,0.979,251,1.0
+29f2956b,single-session-user,Oracle,1.0,0.514,45,1.0
+1faac195,single-session-user,No memory,0.0,0.489,0,0.0
+1faac195,single-session-user,BM25,1.0,0.954,251,1.0
+1faac195,single-session-user,Hybrid,1.0,0.998,251,1.0
+1faac195,single-session-user,Oracle,1.0,0.388,22,1.0
+faba32e5,single-session-user,No memory,0.5,0.361,0,0.0
+faba32e5,single-session-user,BM25,1.0,1.085,251,1.0
+faba32e5,single-session-user,Hybrid,1.0,1.051,251,1.0
+faba32e5,single-session-user,Oracle,1.0,0.515,68,1.0
+f4f1d8a4,single-session-user,No memory,0.5,0.36,0,0.0
+f4f1d8a4,single-session-user,BM25,1.0,0.988,250,1.0
+f4f1d8a4,single-session-user,Hybrid,1.0,0.983,250,1.0
+f4f1d8a4,single-session-user,Oracle,1.0,0.505,55,1.0
+c14c00dd,single-session-user,No memory,0.0,0.757,0,0.0
+c14c00dd,single-session-user,BM25,1.0,1.354,251,0.0
+c14c00dd,single-session-user,Hybrid,1.0,1.269,251,0.0
+c14c00dd,single-session-user,Oracle,1.0,0.689,40,1.0
+36580ce8,single-session-user,No memory,0.0,0.691,0,0.0
+36580ce8,single-session-user,BM25,1.0,1.164,251,1.0
+36580ce8,single-session-user,Hybrid,1.0,1.211,251,1.0
+36580ce8,single-session-user,Oracle,1.0,0.618,47,1.0
+3d86fd0a,single-session-user,No memory,0.3333333333333333,0.436,0,0.0
+3d86fd0a,single-session-user,BM25,0.8571428571428571,1.132,244,0.0
+3d86fd0a,single-session-user,Hybrid,1.0,1.182,251,1.0
+3d86fd0a,single-session-user,Oracle,1.0,0.675,29,1.0
+a82c026e,single-session-user,No memory,0.0,0.623,0,0.0
+a82c026e,single-session-user,BM25,0.8571428571428571,1.057,251,1.0
+a82c026e,single-session-user,Hybrid,1.0,1.201,251,1.0
+a82c026e,single-session-user,Oracle,1.0,0.663,50,1.0
+0a995998,multi-session,No memory,0.0,0.34,0,0.0
+0a995998,multi-session,BM25,0.0,1.384,251,1.0
+0a995998,multi-session,Hybrid,0.0,1.434,251,1.0
+0a995998,multi-session,Oracle,0.0,1.068,151,1.0
+6d550036,multi-session,No memory,0.0,0.773,0,0.0
+6d550036,multi-session,BM25,0.0,1.481,251,1.0
+6d550036,multi-session,Hybrid,0.0,1.436,251,0.0
+6d550036,multi-session,Oracle,0.0,1.347,251,1.0
+gpt4_59c863d7,multi-session,No memory,0.375,0.82,0,0.0
+gpt4_59c863d7,multi-session,BM25,0.18181818181818182,1.433,251,1.0
+gpt4_59c863d7,multi-session,Hybrid,0.18181818181818182,1.399,251,1.0
+gpt4_59c863d7,multi-session,Oracle,0.23728813559322035,2.532,242,1.0
+b5ef892d,multi-session,No memory,0.5,0.372,0,0.0
+b5ef892d,multi-session,BM25,0.5,0.971,251,0.0
+b5ef892d,multi-session,Hybrid,0.5,1.046,251,1.0
+b5ef892d,multi-session,Oracle,0.5,0.648,110,1.0
+e831120c,multi-session,No memory,0.5,0.404,0,0.0
+e831120c,multi-session,BM25,0.0,1.418,251,1.0
+e831120c,multi-session,Hybrid,0.0,1.356,251,1.0
+e831120c,multi-session,Oracle,0.5,0.64,91,1.0
+3a704032,multi-session,No memory,0.6666666666666666,0.379,0,0.0
+3a704032,multi-session,BM25,0.0,1.099,251,1.0
+3a704032,multi-session,Hybrid,0.0,1.129,251,1.0
+3a704032,multi-session,Oracle,0.0,0.734,87,1.0
+gpt4_d84a3211,multi-session,No memory,0.0,0.359,0,0.0
+gpt4_d84a3211,multi-session,BM25,0.0,1.088,251,0.0
+gpt4_d84a3211,multi-session,Hybrid,0.0,1.061,251,0.0
+gpt4_d84a3211,multi-session,Oracle,0.0,1.011,234,1.0
+aae3761f,multi-session,No memory,0.11764705882352941,0.586,0,0.0
+aae3761f,multi-session,BM25,0.13333333333333336,1.03,251,0.0
+aae3761f,multi-session,Hybrid,0.13333333333333336,1.183,251,0.0
+aae3761f,multi-session,Oracle,0.13333333333333336,0.756,164,1.0
+gpt4_f2262a51,multi-session,No memory,0.16666666666666669,0.297,0,0.0
+gpt4_f2262a51,multi-session,BM25,0.0,0.818,251,0.0
+gpt4_f2262a51,multi-session,Hybrid,0.0,0.977,251,0.0
+gpt4_f2262a51,multi-session,Oracle,0.0,0.939,251,1.0
+dd2973ad,multi-session,No memory,0.0,0.649,0,0.0
+dd2973ad,multi-session,BM25,0.0,1.269,251,1.0
+dd2973ad,multi-session,Hybrid,0.0,1.317,251,1.0
+dd2973ad,multi-session,Oracle,1.0,0.654,109,1.0
+c4a1ceb8,multi-session,No memory,0.0,0.323,0,0.0
+c4a1ceb8,multi-session,BM25,1.0,1.125,251,0.0
+c4a1ceb8,multi-session,Hybrid,1.0,1.093,251,0.0
+c4a1ceb8,multi-session,Oracle,0.0,2.085,227,1.0
+gpt4_a56e767c,multi-session,No memory,0.0,0.315,0,0.0
+gpt4_a56e767c,multi-session,BM25,0.11764705882352941,1.761,251,0.0
+gpt4_a56e767c,multi-session,Hybrid,0.11764705882352941,1.765,251,0.0
+gpt4_a56e767c,multi-session,Oracle,0.8000000000000002,1.302,251,1.0
+6cb6f249,multi-session,No memory,0.5,0.371,0,0.0
+6cb6f249,multi-session,BM25,0.5,1.066,251,0.0
+6cb6f249,multi-session,Hybrid,0.5,1.157,251,0.0
+6cb6f249,multi-session,Oracle,0.5,0.679,107,1.0
+46a3abf7,multi-session,No memory,0.0,0.341,0,0.0
+46a3abf7,multi-session,BM25,0.0,1.181,251,0.0
+46a3abf7,multi-session,Hybrid,0.0,1.162,251,0.0
+46a3abf7,multi-session,Oracle,0.0,0.847,171,1.0
+36b9f61e,multi-session,No memory,0.0,0.416,0,0.0
+36b9f61e,multi-session,BM25,0.0,1.837,251,0.0
+36b9f61e,multi-session,Hybrid,0.0,1.742,251,0.0
+36b9f61e,multi-session,Oracle,0.0,0.927,182,1.0
+28dc39ac,multi-session,No memory,0.5,0.471,0,0.0
+28dc39ac,multi-session,BM25,0.5,1.138,251,1.0
+28dc39ac,multi-session,Hybrid,0.5,1.162,251,1.0
+28dc39ac,multi-session,Oracle,0.0,0.961,211,1.0
+gpt4_2f8be40d,multi-session,No memory,0.3,0.84,0,0.0
+gpt4_2f8be40d,multi-session,BM25,0.25,1.245,251,0.0
+gpt4_2f8be40d,multi-session,Hybrid,0.25,1.325,251,0.0
+gpt4_2f8be40d,multi-session,Oracle,0.1111111111111111,1.438,233,1.0
+2e6d26dc,multi-session,No memory,0.0,0.336,0,0.0
+2e6d26dc,multi-session,BM25,0.0,1.032,251,0.0
+2e6d26dc,multi-session,Hybrid,0.0,0.989,251,1.0
+2e6d26dc,multi-session,Oracle,0.0,0.938,242,1.0
+gpt4_15e38248,multi-session,No memory,0.0,1.073,0,0.0
+gpt4_15e38248,multi-session,BM25,0.0,1.774,251,0.0
+gpt4_15e38248,multi-session,Hybrid,0.0,1.75,251,1.0
+gpt4_15e38248,multi-session,Oracle,0.0,1.337,251,1.0
+88432d0a,multi-session,No memory,0.0,0.519,0,0.0
+88432d0a,multi-session,BM25,0.0,1.203,251,0.0
+88432d0a,multi-session,Hybrid,0.0,1.333,251,0.0
+88432d0a,multi-session,Oracle,0.0,1.701,244,1.0
+80ec1f4f,multi-session,No memory,0.0,0.404,0,0.0
+80ec1f4f,multi-session,BM25,0.0,1.243,251,0.0
+80ec1f4f,multi-session,Hybrid,0.0,1.387,251,0.0
+80ec1f4f,multi-session,Oracle,1.0,0.524,66,1.0
+d23cf73b,multi-session,No memory,0.0,0.782,0,0.0
+d23cf73b,multi-session,BM25,0.0,1.916,251,1.0
+d23cf73b,multi-session,Hybrid,0.0,1.954,251,0.0
+d23cf73b,multi-session,Oracle,0.0,2.075,218,1.0
+gpt4_7fce9456,multi-session,No memory,0.0,0.287,0,0.0
+gpt4_7fce9456,multi-session,BM25,0.0,0.975,251,1.0
+gpt4_7fce9456,multi-session,Hybrid,0.0,0.925,251,1.0
+gpt4_7fce9456,multi-session,Oracle,0.13114754098360656,1.482,251,1.0
+d682f1a2,multi-session,No memory,1.0,0.261,0,0.0
+d682f1a2,multi-session,BM25,0.0,1.524,251,1.0
+d682f1a2,multi-session,Hybrid,0.0,1.452,251,1.0
+d682f1a2,multi-session,Oracle,0.0,1.067,116,1.0
+7024f17c,multi-session,No memory,0.5,0.374,0,0.0
+7024f17c,multi-session,BM25,0.5,1.053,251,1.0
+7024f17c,multi-session,Hybrid,0.5,0.968,251,1.0
+7024f17c,multi-session,Oracle,0.0,0.667,109,1.0
+gpt4_5501fe77,multi-session,No memory,0.0,0.361,0,0.0
+gpt4_5501fe77,multi-session,BM25,0.0,0.93,251,1.0
+gpt4_5501fe77,multi-session,Hybrid,0.0,0.978,251,1.0
+gpt4_5501fe77,multi-session,Oracle,0.0,0.723,178,1.0
+gpt4_2ba83207,multi-session,No memory,0.0,0.31,0,0.0
+gpt4_2ba83207,multi-session,BM25,0.0,1.457,251,0.0
+gpt4_2ba83207,multi-session,Hybrid,0.0,0.923,251,0.0
+gpt4_2ba83207,multi-session,Oracle,0.0,0.926,251,1.0
+2318644b,multi-session,No memory,0.0,0.369,0,0.0
+2318644b,multi-session,BM25,0.0,1.092,244,1.0
+2318644b,multi-session,Hybrid,0.0,1.225,251,1.0
+2318644b,multi-session,Oracle,0.0,0.596,122,1.0
+2ce6a0f2,multi-session,No memory,0.0,0.258,0,0.0
+2ce6a0f2,multi-session,BM25,0.0,1.052,251,0.0
+2ce6a0f2,multi-session,Hybrid,0.0,1.117,251,0.0
+2ce6a0f2,multi-session,Oracle,0.0,0.847,213,1.0
+gpt4_d12ceb0e,multi-session,No memory,0.0,0.311,0,0.0
+gpt4_d12ceb0e,multi-session,BM25,0.0,0.959,251,1.0
+gpt4_d12ceb0e,multi-session,Hybrid,0.0,0.977,251,1.0
+gpt4_d12ceb0e,multi-session,Oracle,0.0,0.779,176,1.0
+00ca467f,multi-session,No memory,0.0,0.274,0,0.0
+00ca467f,multi-session,BM25,0.0,0.972,251,1.0
+00ca467f,multi-session,Hybrid,1.0,1.064,251,1.0
+00ca467f,multi-session,Oracle,0.0,0.579,110,1.0
+b3c15d39,multi-session,No memory,0.16666666666666669,0.393,0,0.0
+b3c15d39,multi-session,BM25,0.16666666666666669,1.137,251,0.0
+b3c15d39,multi-session,Hybrid,0.16666666666666669,1.13,251,0.0
+b3c15d39,multi-session,Oracle,0.16666666666666669,0.736,133,1.0
+gpt4_31ff4165,multi-session,No memory,0.5,0.373,0,0.0
+gpt4_31ff4165,multi-session,BM25,0.0,1.29,251,0.0
+gpt4_31ff4165,multi-session,Hybrid,0.0,1.339,251,0.0
+gpt4_31ff4165,multi-session,Oracle,0.0,1.106,251,1.0
+eeda8a6d,multi-session,No memory,0.0,0.578,0,0.0
+eeda8a6d,multi-session,BM25,0.0,0.903,251,0.0
+eeda8a6d,multi-session,Hybrid,0.0,0.962,251,0.0
+eeda8a6d,multi-session,Oracle,0.0,0.583,85,1.0
+2788b940,multi-session,No memory,0.0,0.341,0,0.0
+2788b940,multi-session,BM25,0.0,1.657,251,0.0
+2788b940,multi-session,Hybrid,0.0,1.309,251,0.0
+2788b940,multi-session,Oracle,0.0,1.509,199,1.0
+60bf93ed,multi-session,No memory,0.16666666666666669,0.389,0,0.0
+60bf93ed,multi-session,BM25,0.0,1.227,251,1.0
+60bf93ed,multi-session,Hybrid,0.0,1.308,251,1.0
+60bf93ed,multi-session,Oracle,0.0,0.916,153,1.0
+9d25d4e0,multi-session,No memory,0.0,0.318,0,0.0
+9d25d4e0,multi-session,BM25,0.15384615384615385,1.807,251,0.0
+9d25d4e0,multi-session,Hybrid,0.15384615384615385,1.723,251,0.0
+9d25d4e0,multi-session,Oracle,0.0,1.955,251,1.0
+129d1232,multi-session,No memory,0.0,0.372,0,0.0
+129d1232,multi-session,BM25,0.0,1.065,251,1.0
+129d1232,multi-session,Hybrid,0.0,0.963,251,1.0
+129d1232,multi-session,Oracle,0.0,0.727,168,1.0
+60472f9c,multi-session,No memory,0.0,0.315,0,0.0
+60472f9c,multi-session,BM25,0.0,1.684,251,0.0
+60472f9c,multi-session,Hybrid,0.0,1.715,251,0.0
+60472f9c,multi-session,Oracle,1.0,0.538,112,1.0
+gpt4_194be4b3,multi-session,No memory,0.0,0.31,0,0.0
+gpt4_194be4b3,multi-session,BM25,0.048780487804878044,1.196,251,0.0
+gpt4_194be4b3,multi-session,Hybrid,0.048780487804878044,1.191,251,0.0
+gpt4_194be4b3,multi-session,Oracle,0.05128205128205127,0.791,177,1.0
+a9f6b44c,multi-session,No memory,0.0,0.406,0,0.0
+a9f6b44c,multi-session,BM25,0.0,0.96,251,1.0
+a9f6b44c,multi-session,Hybrid,1.0,0.966,251,1.0
+a9f6b44c,multi-session,Oracle,0.0,0.939,242,1.0
+d851d5ba,multi-session,No memory,0.0,0.36,0,0.0
+d851d5ba,multi-session,BM25,0.0,0.97,251,0.0
+d851d5ba,multi-session,Hybrid,0.0,0.941,251,0.0
+d851d5ba,multi-session,Oracle,0.0,1.22,221,1.0
+5a7937c8,multi-session,No memory,0.5,0.46,0,0.0
+5a7937c8,multi-session,BM25,0.0,1.54,251,1.0
+5a7937c8,multi-session,Hybrid,1.0,1.058,251,1.0
+5a7937c8,multi-session,Oracle,1.0,0.827,178,1.0
+gpt4_ab202e7f,multi-session,No memory,0.0,0.328,0,0.0
+gpt4_ab202e7f,multi-session,BM25,0.0,0.969,251,0.0
+gpt4_ab202e7f,multi-session,Hybrid,0.0,1.003,251,0.0
+gpt4_ab202e7f,multi-session,Oracle,0.0,1.0,251,1.0
+gpt4_e05b82a6,multi-session,No memory,0.5,0.477,0,0.0
+gpt4_e05b82a6,multi-session,BM25,0.1818181818181818,2.021,251,1.0
+gpt4_e05b82a6,multi-session,Hybrid,0.1818181818181818,1.891,251,1.0
+gpt4_e05b82a6,multi-session,Oracle,0.5,0.961,206,1.0
+gpt4_731e37d7,multi-session,No memory,0.0,0.355,0,0.0
+gpt4_731e37d7,multi-session,BM25,0.0,1.002,251,0.0
+gpt4_731e37d7,multi-session,Hybrid,0.0,0.997,251,0.0
+gpt4_731e37d7,multi-session,Oracle,0.0,1.147,251,1.0
+edced276,multi-session,No memory,0.5,0.45,0,0.0
+edced276,multi-session,BM25,0.0,0.896,251,1.0
+edced276,multi-session,Hybrid,0.0,0.967,251,1.0
+edced276,multi-session,Oracle,0.5,0.733,163,1.0
+10d9b85a,multi-session,No memory,0.5,0.484,0,0.0
+10d9b85a,multi-session,BM25,0.5,1.023,251,1.0
+10d9b85a,multi-session,Hybrid,0.5,0.972,251,1.0
+10d9b85a,multi-session,Oracle,0.5,0.661,123,1.0
+e3038f8c,multi-session,No memory,0.0,0.408,0,0.0
+e3038f8c,multi-session,BM25,0.0,0.875,251,0.0
+e3038f8c,multi-session,Hybrid,0.0,2.364,251,0.0
+e3038f8c,multi-session,Oracle,0.0,0.83,183,1.0
+2b8f3739,multi-session,No memory,0.0,0.362,0,0.0
+2b8f3739,multi-session,BM25,0.0,1.027,251,1.0
+2b8f3739,multi-session,Hybrid,0.0,1.102,251,1.0
+2b8f3739,multi-session,Oracle,0.0,0.897,200,1.0
+1a8a66a6,multi-session,No memory,0.0,0.308,0,0.0
+1a8a66a6,multi-session,BM25,0.0,1.529,251,1.0
+1a8a66a6,multi-session,Hybrid,0.0,1.535,251,1.0
+1a8a66a6,multi-session,Oracle,0.0,1.328,179,1.0
+c2ac3c61,multi-session,No memory,0.0,0.401,0,0.0
+c2ac3c61,multi-session,BM25,0.0,1.592,251,0.0
+c2ac3c61,multi-session,Hybrid,0.0,1.569,251,0.0
+c2ac3c61,multi-session,Oracle,0.0,1.793,84,1.0
+bf659f65,multi-session,No memory,0.0,0.814,0,0.0
+bf659f65,multi-session,BM25,0.0,1.547,251,1.0
+bf659f65,multi-session,Hybrid,0.0,1.51,251,1.0
+bf659f65,multi-session,Oracle,0.0,2.241,143,1.0
+gpt4_372c3eed,multi-session,No memory,0.0,0.317,0,0.0
+gpt4_372c3eed,multi-session,BM25,0.0,0.932,251,0.0
+gpt4_372c3eed,multi-session,Hybrid,0.5,1.184,251,1.0
+gpt4_372c3eed,multi-session,Oracle,0.5,0.881,195,1.0
+gpt4_2f91af09,multi-session,No memory,0.0,0.386,0,0.0
+gpt4_2f91af09,multi-session,BM25,0.0,1.362,251,1.0
+gpt4_2f91af09,multi-session,Hybrid,0.0,1.433,251,1.0
+gpt4_2f91af09,multi-session,Oracle,0.0,1.205,194,1.0
+81507db6,multi-session,No memory,0.0,0.33,0,0.0
+81507db6,multi-session,BM25,0.0,1.257,251,1.0
+81507db6,multi-session,Hybrid,0.0,1.212,251,1.0
+81507db6,multi-session,Oracle,0.0,0.887,152,1.0
+8a2466db,single-session-preference,No memory,0.0,0.343,0,0.0
+8a2466db,single-session-preference,BM25,0.15,1.068,251,0.0
+8a2466db,single-session-preference,Hybrid,0.15,1.078,251,1.0
+8a2466db,single-session-preference,Oracle,0.15,0.545,32,1.0
+06878be2,single-session-preference,No memory,0.0606060606060606,0.551,0,0.0
+06878be2,single-session-preference,BM25,0.1081081081081081,1.751,251,0.0
+06878be2,single-session-preference,Hybrid,0.0,1.173,251,0.0
+06878be2,single-session-preference,Oracle,0.0,1.011,112,1.0
+75832dbd,single-session-preference,No memory,0.04347826086956522,0.486,0,0.0
+75832dbd,single-session-preference,BM25,0.04347826086956522,1.149,251,0.0
+75832dbd,single-session-preference,Hybrid,0.04347826086956522,1.141,251,0.0
+75832dbd,single-session-preference,Oracle,0.24489795918367346,0.65,31,1.0
+0edc2aef,single-session-preference,No memory,0.041666666666666664,0.583,0,0.0
+0edc2aef,single-session-preference,BM25,0.03773584905660377,1.596,251,0.0
+0edc2aef,single-session-preference,Hybrid,0.03773584905660377,1.548,251,1.0
+0edc2aef,single-session-preference,Oracle,0.04081632653061224,0.869,34,1.0
+35a27287,single-session-preference,No memory,0.04081632653061224,0.558,0,0.0
+35a27287,single-session-preference,BM25,0.07017543859649122,1.522,251,0.0
+35a27287,single-session-preference,Hybrid,0.07017543859649122,1.619,251,0.0
+35a27287,single-session-preference,Oracle,0.03389830508474576,1.445,102,1.0
+32260d93,single-session-preference,No memory,0.0,0.595,0,0.0
+32260d93,single-session-preference,BM25,0.0,1.406,251,0.0
+32260d93,single-session-preference,Hybrid,0.2608695652173913,2.588,251,1.0
+32260d93,single-session-preference,Oracle,0.10256410256410255,1.028,35,1.0
+195a1a1b,single-session-preference,No memory,0.196078431372549,0.855,0,0.0
+195a1a1b,single-session-preference,BM25,0.0,1.144,251,0.0
+195a1a1b,single-session-preference,Hybrid,0.04347826086956522,1.173,251,0.0
+195a1a1b,single-session-preference,Oracle,0.15094339622641512,1.308,27,1.0
+afdc33df,single-session-preference,No memory,0.024390243902439022,0.543,0,0.0
+afdc33df,single-session-preference,BM25,0.0625,2.672,251,0.0
+afdc33df,single-session-preference,Hybrid,0.0625,2.638,251,0.0
+afdc33df,single-session-preference,Oracle,0.15730337078651685,1.425,96,1.0
+caf03d32,single-session-preference,No memory,0.07692307692307693,0.732,0,0.0
+caf03d32,single-session-preference,BM25,0.23529411764705882,2.485,251,1.0
+caf03d32,single-session-preference,Hybrid,0.1694915254237288,1.88,251,1.0
+caf03d32,single-session-preference,Oracle,0.1724137931034483,1.289,44,1.0
+54026fce,single-session-preference,No memory,0.05555555555555555,0.732,0,0.0
+54026fce,single-session-preference,BM25,0.023529411764705882,2.37,251,0.0
+54026fce,single-session-preference,Hybrid,0.023529411764705882,2.37,251,0.0
+54026fce,single-session-preference,Oracle,0.12658227848101264,1.288,35,1.0
+06f04340,single-session-preference,No memory,0.0,0.442,0,0.0
+06f04340,single-session-preference,BM25,0.04081632653061224,1.745,251,0.0
+06f04340,single-session-preference,Hybrid,0.041666666666666664,1.517,251,0.0
+06f04340,single-session-preference,Oracle,0.0784313725490196,0.932,36,1.0
+6b7dfb22,single-session-preference,No memory,0.0,0.878,0,0.0
+6b7dfb22,single-session-preference,BM25,0.13333333333333333,1.807,250,1.0
+6b7dfb22,single-session-preference,Hybrid,0.13157894736842105,1.9,251,1.0
+6b7dfb22,single-session-preference,Oracle,0.13157894736842105,1.219,46,1.0
+1a1907b4,single-session-preference,No memory,0.0,0.577,0,0.0
+1a1907b4,single-session-preference,BM25,0.08108108108108107,1.548,251,0.0
+1a1907b4,single-session-preference,Hybrid,0.07407407407407407,2.226,250,0.0
+1a1907b4,single-session-preference,Oracle,0.1282051282051282,1.316,47,1.0
+09d032c9,single-session-preference,No memory,0.03333333333333333,0.901,0,0.0
+09d032c9,single-session-preference,BM25,0.031746031746031744,1.797,251,0.0
+09d032c9,single-session-preference,Hybrid,0.05797101449275361,1.803,251,0.0
+09d032c9,single-session-preference,Oracle,0.08823529411764705,1.126,28,1.0
+38146c39,single-session-preference,No memory,0.0,0.922,0,0.0
+38146c39,single-session-preference,BM25,0.0909090909090909,1.233,251,0.0
+38146c39,single-session-preference,Hybrid,0.0909090909090909,1.217,251,0.0
+38146c39,single-session-preference,Oracle,0.0909090909090909,0.667,38,1.0
+d24813b1,single-session-preference,No memory,0.03076923076923077,0.497,0,0.0
+d24813b1,single-session-preference,BM25,0.03076923076923077,1.242,251,0.0
+d24813b1,single-session-preference,Hybrid,0.0,1.114,251,0.0
+d24813b1,single-session-preference,Oracle,0.09230769230769231,0.666,34,1.0
+57f827a0,single-session-preference,No memory,0.03636363636363637,0.565,0,0.0
+57f827a0,single-session-preference,BM25,0.03636363636363637,1.136,251,0.0
+57f827a0,single-session-preference,Hybrid,0.03636363636363637,1.189,251,0.0
+57f827a0,single-session-preference,Oracle,0.23188405797101452,1.735,32,1.0
+95228167,single-session-preference,No memory,0.08955223880597013,1.575,0,0.0
+95228167,single-session-preference,BM25,0.08955223880597013,2.347,251,0.0
+95228167,single-session-preference,Hybrid,0.08955223880597013,2.478,251,0.0
+95228167,single-session-preference,Oracle,0.1923076923076923,0.798,24,1.0
+505af2f5,single-session-preference,No memory,0.07142857142857142,0.695,0,0.0
+505af2f5,single-session-preference,BM25,0.2222222222222222,2.062,251,1.0
+505af2f5,single-session-preference,Hybrid,0.2222222222222222,2.152,251,1.0
+505af2f5,single-session-preference,Oracle,0.18181818181818182,0.787,39,1.0
+75f70248,single-session-preference,No memory,0.03225806451612903,1.008,0,0.0
+75f70248,single-session-preference,BM25,0.11267605633802816,2.244,251,1.0
+75f70248,single-session-preference,Hybrid,0.11267605633802816,2.413,251,1.0
+75f70248,single-session-preference,Oracle,0.11267605633802816,1.555,20,1.0
+d6233ab6,single-session-preference,No memory,0.027777777777777776,0.611,0,0.0
+d6233ab6,single-session-preference,BM25,0.0,0.97,251,0.0
+d6233ab6,single-session-preference,Hybrid,0.0,0.997,251,0.0
+d6233ab6,single-session-preference,Oracle,0.024390243902439025,1.625,124,1.0
+1da05512,single-session-preference,No memory,0.0,0.519,0,0.0
+1da05512,single-session-preference,BM25,0.11764705882352941,2.039,251,1.0
+1da05512,single-session-preference,Hybrid,0.11764705882352941,2.067,251,1.0
+1da05512,single-session-preference,Oracle,0.027777777777777776,0.752,77,1.0
+fca70973,single-session-preference,No memory,0.08602150537634408,0.743,0,0.0
+fca70973,single-session-preference,BM25,0.2429906542056075,2.693,251,1.0
+fca70973,single-session-preference,Hybrid,0.2524271844660194,2.462,251,1.0
+fca70973,single-session-preference,Oracle,0.2424242424242424,1.568,43,1.0
+b6025781,single-session-preference,No memory,0.125,0.959,0,0.0
+b6025781,single-session-preference,BM25,0.125,1.908,251,0.0
+b6025781,single-session-preference,Hybrid,0.028169014084507043,1.593,251,0.0
+b6025781,single-session-preference,Oracle,0.125,1.132,24,1.0
+a89d7624,single-session-preference,No memory,0.029850746268656716,0.565,0,0.0
+a89d7624,single-session-preference,BM25,0.07894736842105264,1.939,251,0.0
+a89d7624,single-session-preference,Hybrid,0.07894736842105264,1.901,251,1.0
+a89d7624,single-session-preference,Oracle,0.0,0.736,70,1.0
+b0479f84,single-session-preference,No memory,0.06451612903225806,0.499,0,0.0
+b0479f84,single-session-preference,BM25,0.1875,1.675,251,1.0
+b0479f84,single-session-preference,Hybrid,0.0,1.695,251,1.0
+b0479f84,single-session-preference,Oracle,0.1875,1.013,32,1.0
+1d4e3b97,single-session-preference,No memory,0.03125,0.829,0,0.0
+1d4e3b97,single-session-preference,BM25,0.0606060606060606,1.506,251,0.0
+1d4e3b97,single-session-preference,Hybrid,0.0606060606060606,1.519,251,0.0
+1d4e3b97,single-session-preference,Oracle,0.08955223880597016,1.245,73,1.0
+07b6f563,single-session-preference,No memory,0.03571428571428571,0.732,0,0.0
+07b6f563,single-session-preference,BM25,0.07407407407407407,1.096,243,1.0
+07b6f563,single-session-preference,Hybrid,0.1111111111111111,1.218,251,1.0
+07b6f563,single-session-preference,Oracle,0.1212121212121212,1.352,53,1.0
+1c0ddc50,single-session-preference,No memory,0.05633802816901408,0.768,0,0.0
+1c0ddc50,single-session-preference,BM25,0.0,1.954,251,0.0
+1c0ddc50,single-session-preference,Hybrid,0.07142857142857142,2.244,251,0.0
+1c0ddc50,single-session-preference,Oracle,0.13698630136986303,1.471,67,1.0
+0a34ad58,single-session-preference,No memory,0.041666666666666664,0.578,0,0.0
+0a34ad58,single-session-preference,BM25,0.13333333333333333,2.299,251,0.0
+0a34ad58,single-session-preference,Hybrid,0.13333333333333333,2.487,251,0.0
+0a34ad58,single-session-preference,Oracle,0.12,1.197,83,1.0
+d3ab962e,multi-session,No memory,0.4,0.582,0,0.0
+d3ab962e,multi-session,BM25,0.5,0.961,251,1.0
+d3ab962e,multi-session,Hybrid,0.5,0.975,251,1.0
+d3ab962e,multi-session,Oracle,0.5,0.655,118,1.0
+2311e44b,multi-session,No memory,0.0,0.479,0,0.0
+2311e44b,multi-session,BM25,0.0,1.033,251,1.0
+2311e44b,multi-session,Hybrid,0.0,1.05,251,1.0
+2311e44b,multi-session,Oracle,0.0,0.685,141,1.0
+cc06de0d,multi-session,No memory,0.0,0.712,0,0.0
+cc06de0d,multi-session,BM25,0.0,1.076,251,0.0
+cc06de0d,multi-session,Hybrid,0.0,1.157,251,0.0
+cc06de0d,multi-session,Oracle,0.0,0.547,84,1.0
+a11281a2,multi-session,No memory,0.0,0.396,0,0.0
+a11281a2,multi-session,BM25,0.0,1.039,251,0.0
+a11281a2,multi-session,Hybrid,0.0,1.061,251,1.0
+a11281a2,multi-session,Oracle,0.0,0.6,102,1.0
+4f54b7c9,multi-session,No memory,0.0,0.404,0,0.0
+4f54b7c9,multi-session,BM25,0.0,1.453,251,1.0
+4f54b7c9,multi-session,Hybrid,0.0,1.563,251,1.0
+4f54b7c9,multi-session,Oracle,0.0,0.557,117,1.0
+85fa3a3f,multi-session,No memory,0.0,0.378,0,0.0
+85fa3a3f,multi-session,BM25,0.0,1.049,251,1.0
+85fa3a3f,multi-session,Hybrid,0.0,1.099,251,1.0
+85fa3a3f,multi-session,Oracle,0.0,0.81,162,1.0
+9aaed6a3,multi-session,No memory,0.0,0.365,0,0.0
+9aaed6a3,multi-session,BM25,0.0,1.054,251,1.0
+9aaed6a3,multi-session,Hybrid,0.0,1.525,251,1.0
+9aaed6a3,multi-session,Oracle,0.0,0.644,71,1.0
+1f2b8d4f,multi-session,No memory,0.0,0.725,0,0.0
+1f2b8d4f,multi-session,BM25,0.0,1.162,251,0.0
+1f2b8d4f,multi-session,Hybrid,0.0,1.141,251,0.0
+1f2b8d4f,multi-session,Oracle,0.0,0.673,101,1.0
+e6041065,multi-session,No memory,0.0,0.334,0,0.0
+e6041065,multi-session,BM25,0.0,1.196,251,1.0
+e6041065,multi-session,Hybrid,0.0,0.995,251,1.0
+e6041065,multi-session,Oracle,0.0,0.748,149,1.0
+51c32626,multi-session,No memory,0.0,0.514,0,0.0
+51c32626,multi-session,BM25,0.0,1.1,251,0.0
+51c32626,multi-session,Hybrid,0.0,1.123,251,0.0
+51c32626,multi-session,Oracle,1.0,0.699,79,1.0
+d905b33f,multi-session,No memory,0.0,0.34,0,0.0
+d905b33f,multi-session,BM25,1.0,1.059,251,0.0
+d905b33f,multi-session,Hybrid,1.0,1.107,251,1.0
+d905b33f,multi-session,Oracle,0.6666666666666666,0.923,112,1.0
+7405e8b1,multi-session,No memory,1.0,0.381,0,0.0
+7405e8b1,multi-session,BM25,1.0,1.151,251,0.0
+7405e8b1,multi-session,Hybrid,1.0,1.248,251,0.0
+7405e8b1,multi-session,Oracle,1.0,0.668,92,1.0
+f35224e0,multi-session,No memory,0.0,0.439,0,0.0
+f35224e0,multi-session,BM25,0.0,1.189,251,1.0
+f35224e0,multi-session,Hybrid,0.0,1.164,251,1.0
+f35224e0,multi-session,Oracle,0.0,0.727,135,1.0
+6456829e,multi-session,No memory,0.0,0.316,0,0.0
+6456829e,multi-session,BM25,0.0,1.208,251,1.0
+6456829e,multi-session,Hybrid,0.0,1.243,251,0.0
+6456829e,multi-session,Oracle,0.0,0.742,110,1.0
+a4996e51,multi-session,No memory,0.0,0.721,0,0.0
+a4996e51,multi-session,BM25,0.6666666666666666,1.088,251,0.0
+a4996e51,multi-session,Hybrid,0.6666666666666666,1.058,251,0.0
+a4996e51,multi-session,Oracle,0.0,0.68,145,1.0
+3c1045c8,multi-session,No memory,0.0,1.12,0,0.0
+3c1045c8,multi-session,BM25,0.14285714285714285,1.746,251,1.0
+3c1045c8,multi-session,Hybrid,0.14285714285714285,1.802,251,1.0
+3c1045c8,multi-session,Oracle,0.5,0.678,108,1.0
+60036106,multi-session,No memory,0.0,0.424,0,0.0
+60036106,multi-session,BM25,0.0,1.057,251,0.0
+60036106,multi-session,Hybrid,0.0,1.045,251,1.0
+60036106,multi-session,Oracle,0.0,0.566,94,1.0
+681a1674,multi-session,No memory,0.0,0.354,0,0.0
+681a1674,multi-session,BM25,0.0,1.291,251,1.0
+681a1674,multi-session,Hybrid,0.0,1.134,251,1.0
+681a1674,multi-session,Oracle,1.0,0.515,95,1.0
+e25c3b8d,multi-session,No memory,0.0,0.391,0,0.0
+e25c3b8d,multi-session,BM25,0.0,1.096,251,1.0
+e25c3b8d,multi-session,Hybrid,0.0,1.149,251,1.0
+e25c3b8d,multi-session,Oracle,0.0,0.536,87,1.0
+4adc0475,multi-session,No memory,0.0,0.611,0,0.0
+4adc0475,multi-session,BM25,0.0,1.28,251,1.0
+4adc0475,multi-session,Hybrid,0.0,1.222,251,1.0
+4adc0475,multi-session,Oracle,0.0,0.704,78,1.0
+4bc144e2,multi-session,No memory,0.0,0.355,0,0.0
+4bc144e2,multi-session,BM25,0.0,1.043,251,0.0
+4bc144e2,multi-session,Hybrid,0.0,1.017,251,0.0
+4bc144e2,multi-session,Oracle,0.0,0.641,117,1.0
+ef66a6e5,multi-session,No memory,0.0,0.576,0,0.0
+ef66a6e5,multi-session,BM25,0.0,1.335,251,1.0
+ef66a6e5,multi-session,Hybrid,0.0,1.468,248,1.0
+ef66a6e5,multi-session,Oracle,0.0,0.965,74,1.0
+5025383b,multi-session,No memory,0.0,0.941,0,0.0
+5025383b,multi-session,BM25,0.1818181818181818,1.683,251,1.0
+5025383b,multi-session,Hybrid,0.5,1.311,251,1.0
+5025383b,multi-session,Oracle,1.0,0.742,120,1.0
+a1cc6108,multi-session,No memory,0.0,0.601,0,0.0
+a1cc6108,multi-session,BM25,0.0,1.052,248,0.0
+a1cc6108,multi-session,Hybrid,0.0,0.929,248,0.0
+a1cc6108,multi-session,Oracle,0.0,0.752,128,1.0
+9ee3ecd6,multi-session,No memory,0.6666666666666666,0.363,0,0.0
+9ee3ecd6,multi-session,BM25,0.0,1.051,251,1.0
+9ee3ecd6,multi-session,Hybrid,0.0,1.037,251,1.0
+9ee3ecd6,multi-session,Oracle,0.0,0.563,100,1.0
+3fdac837,multi-session,No memory,0.11764705882352941,0.474,0,0.0
+3fdac837,multi-session,BM25,0.11764705882352941,1.218,251,0.0
+3fdac837,multi-session,Hybrid,0.0,1.331,251,1.0
+3fdac837,multi-session,Oracle,0.11764705882352941,0.543,60,1.0
+91b15a6e,multi-session,No memory,0.0,0.368,0,0.0
+91b15a6e,multi-session,BM25,0.0,1.071,251,0.0
+91b15a6e,multi-session,Hybrid,0.0,1.064,251,1.0
+91b15a6e,multi-session,Oracle,0.0,0.628,108,1.0
+27016adc,multi-session,No memory,0.0,0.442,0,0.0
+27016adc,multi-session,BM25,0.0,2.187,251,0.0
+27016adc,multi-session,Hybrid,0.0,1.436,251,0.0
+27016adc,multi-session,Oracle,0.0,0.646,77,1.0
+720133ac,multi-session,No memory,0.0,0.388,0,0.0
+720133ac,multi-session,BM25,0.0,0.999,251,1.0
+720133ac,multi-session,Hybrid,0.0,0.974,251,1.0
+720133ac,multi-session,Oracle,0.0,0.606,117,1.0
+77eafa52,multi-session,No memory,0.0,0.395,0,0.0
+77eafa52,multi-session,BM25,0.0,1.123,251,0.0
+77eafa52,multi-session,Hybrid,0.0,1.86,251,0.0
+77eafa52,multi-session,Oracle,0.0,0.824,118,1.0
+8979f9ec,multi-session,No memory,0.4,0.497,0,0.0
+8979f9ec,multi-session,BM25,0.0,1.247,251,0.0
+8979f9ec,multi-session,Hybrid,0.0,1.284,251,0.0
+8979f9ec,multi-session,Oracle,0.0,0.779,117,1.0
+0100672e,multi-session,No memory,0.0,0.363,0,0.0
+0100672e,multi-session,BM25,0.0,1.034,251,0.0
+0100672e,multi-session,Hybrid,0.0,1.07,251,1.0
+0100672e,multi-session,Oracle,0.0,0.662,136,1.0
+a96c20ee,multi-session,No memory,0.3333333333333333,0.521,0,0.0
+a96c20ee,multi-session,BM25,1.0,0.97,251,1.0
+a96c20ee,multi-session,Hybrid,1.0,1.141,251,1.0
+a96c20ee,multi-session,Oracle,1.0,0.672,90,1.0
+92a0aa75,multi-session,No memory,0.14285714285714288,1.138,0,0.0
+92a0aa75,multi-session,BM25,0.0,1.174,251,0.0
+92a0aa75,multi-session,Hybrid,0.0,1.257,251,0.0
+92a0aa75,multi-session,Oracle,0.25,0.869,142,1.0
+3fe836c9,multi-session,No memory,0.0,0.513,0,0.0
+3fe836c9,multi-session,BM25,0.0,1.116,251,1.0
+3fe836c9,multi-session,Hybrid,0.0,1.08,251,1.0
+3fe836c9,multi-session,Oracle,0.0,0.604,92,1.0
+1c549ce4,multi-session,No memory,0.0,0.405,0,0.0
+1c549ce4,multi-session,BM25,0.0,0.997,251,0.0
+1c549ce4,multi-session,Hybrid,0.0,1.026,251,0.0
+1c549ce4,multi-session,Oracle,0.0,0.595,95,1.0
+6c49646a,multi-session,No memory,0.5,0.417,0,0.0
+6c49646a,multi-session,BM25,0.5,1.055,251,1.0
+6c49646a,multi-session,Hybrid,0.5,1.049,251,1.0
+6c49646a,multi-session,Oracle,0.5,0.708,114,1.0
+1192316e,multi-session,No memory,0.0,0.456,0,0.0
+1192316e,multi-session,BM25,0.0,1.104,251,1.0
+1192316e,multi-session,Hybrid,0.0,1.162,251,1.0
+1192316e,multi-session,Oracle,0.5,0.699,111,1.0
+0ea62687,multi-session,No memory,0.0,0.545,0,0.0
+0ea62687,multi-session,BM25,0.0,1.043,251,1.0
+0ea62687,multi-session,Hybrid,0.0,1.095,251,1.0
+0ea62687,multi-session,Oracle,0.0,0.559,96,1.0
+67e0d0f2,multi-session,No memory,0.0,0.43,0,0.0
+67e0d0f2,multi-session,BM25,0.0,1.488,251,1.0
+67e0d0f2,multi-session,Hybrid,0.0,1.613,251,1.0
+67e0d0f2,multi-session,Oracle,0.0,0.788,100,1.0
+bb7c3b45,multi-session,No memory,0.0,0.377,0,0.0
+bb7c3b45,multi-session,BM25,0.0,1.134,251,1.0
+bb7c3b45,multi-session,Hybrid,0.0,0.995,251,1.0
+bb7c3b45,multi-session,Oracle,0.0,0.62,100,1.0
+ba358f49,multi-session,No memory,0.0,0.34,0,0.0
+ba358f49,multi-session,BM25,0.0,0.997,251,1.0
+ba358f49,multi-session,Hybrid,0.0,0.996,251,1.0
+ba358f49,multi-session,Oracle,0.0,0.615,102,1.0
+61f8c8f8,multi-session,No memory,0.0,0.775,0,0.0
+61f8c8f8,multi-session,BM25,0.5,1.013,251,0.0
+61f8c8f8,multi-session,Hybrid,0.5,1.002,251,0.0
+61f8c8f8,multi-session,Oracle,0.5,0.595,79,1.0
+60159905,multi-session,No memory,0.0,0.596,0,0.0
+60159905,multi-session,BM25,0.0,1.614,251,1.0
+60159905,multi-session,Hybrid,0.0,1.425,251,1.0
+60159905,multi-session,Oracle,0.0,1.304,135,1.0
+ef9cf60a,multi-session,No memory,0.0,0.373,0,0.0
+ef9cf60a,multi-session,BM25,0.0,1.06,251,0.0
+ef9cf60a,multi-session,Hybrid,0.0,0.994,251,0.0
+ef9cf60a,multi-session,Oracle,0.0,0.612,122,1.0
+73d42213,multi-session,No memory,0.5,0.389,0,0.0
+73d42213,multi-session,BM25,1.0,1.074,251,0.0
+73d42213,multi-session,Hybrid,1.0,1.118,251,0.0
+73d42213,multi-session,Oracle,0.0,1.273,120,1.0
+bc149d6b,multi-session,No memory,0.5,0.443,0,0.0
+bc149d6b,multi-session,BM25,0.5,1.017,251,0.0
+bc149d6b,multi-session,Hybrid,0.14285714285714285,1.777,251,1.0
+bc149d6b,multi-session,Oracle,0.5,0.618,97,1.0
+099778bb,multi-session,No memory,0.0,0.417,0,0.0
+099778bb,multi-session,BM25,0.0,1.553,251,0.0
+099778bb,multi-session,Hybrid,0.0,1.668,251,0.0
+099778bb,multi-session,Oracle,1.0,0.648,113,1.0
+09ba9854,multi-session,No memory,0.0,0.376,0,0.0
+09ba9854,multi-session,BM25,0.0,1.441,251,0.0
+09ba9854,multi-session,Hybrid,0.0,1.098,251,1.0
+09ba9854,multi-session,Oracle,0.0,0.47,50,1.0
+d6062bb9,multi-session,No memory,0.0,0.41,0,0.0
+d6062bb9,multi-session,BM25,0.0,1.099,251,0.0
+d6062bb9,multi-session,Hybrid,0.0,1.104,251,1.0
+d6062bb9,multi-session,Oracle,0.0,0.786,129,1.0
+157a136e,multi-session,No memory,0.0,0.429,0,0.0
+157a136e,multi-session,BM25,0.0,0.842,251,1.0
+157a136e,multi-session,Hybrid,0.0,1.164,251,1.0
+157a136e,multi-session,Oracle,0.0,0.879,137,1.0
+c18a7dc8,multi-session,No memory,0.0,0.624,0,0.0
+c18a7dc8,multi-session,BM25,0.0,1.801,251,0.0
+c18a7dc8,multi-session,Hybrid,0.0,1.545,251,0.0
+c18a7dc8,multi-session,Oracle,0.0,0.654,156,1.0
+a3332713,multi-session,No memory,0.0,0.37,0,0.0
+a3332713,multi-session,BM25,0.0,1.362,250,1.0
+a3332713,multi-session,Hybrid,0.0,0.968,250,1.0
+a3332713,multi-session,Oracle,0.0,0.631,158,1.0
+55241a1f,multi-session,No memory,0.0,0.338,0,0.0
+55241a1f,multi-session,BM25,0.0,0.967,251,0.0
+55241a1f,multi-session,Hybrid,0.0,1.036,251,0.0
+55241a1f,multi-session,Oracle,0.0,0.644,124,1.0
+a08a253f,multi-session,No memory,0.4,0.551,0,0.0
+a08a253f,multi-session,BM25,0.4,1.269,251,1.0
+a08a253f,multi-session,Hybrid,0.4,1.375,251,1.0
+a08a253f,multi-session,Oracle,0.4,0.767,92,1.0
+f0e564bc,multi-session,No memory,0.0,0.492,0,0.0
+f0e564bc,multi-session,BM25,0.0,1.092,251,0.0
+f0e564bc,multi-session,Hybrid,0.0,1.153,251,0.0
+f0e564bc,multi-session,Oracle,0.0,0.715,84,1.0
+078150f1,multi-session,No memory,0.0,0.382,0,0.0
+078150f1,multi-session,BM25,0.0,0.965,251,1.0
+078150f1,multi-session,Hybrid,0.0,1.009,251,1.0
+078150f1,multi-session,Oracle,0.0,1.098,251,1.0
+8cf4d046,multi-session,No memory,0.0,0.393,0,0.0
+8cf4d046,multi-session,BM25,0.0,1.171,251,0.0
+8cf4d046,multi-session,Hybrid,0.0,1.05,251,0.0
+8cf4d046,multi-session,Oracle,0.0,1.095,215,1.0
+a346bb18,multi-session,No memory,0.0,0.367,0,0.0
+a346bb18,multi-session,BM25,0.0,1.13,251,1.0
+a346bb18,multi-session,Hybrid,0.0,1.138,251,1.0
+a346bb18,multi-session,Oracle,0.0,0.707,118,1.0
+37f165cf,multi-session,No memory,0.0,0.409,0,0.0
+37f165cf,multi-session,BM25,0.0,1.352,251,0.0
+37f165cf,multi-session,Hybrid,0.0,1.188,251,1.0
+37f165cf,multi-session,Oracle,0.0,0.71,99,1.0
+8e91e7d9,multi-session,No memory,0.0,0.384,0,0.0
+8e91e7d9,multi-session,BM25,0.0,1.201,251,0.0
+8e91e7d9,multi-session,Hybrid,0.0,1.199,251,0.0
+8e91e7d9,multi-session,Oracle,1.0,0.706,146,1.0
+87f22b4a,multi-session,No memory,0.0,0.373,0,0.0
+87f22b4a,multi-session,BM25,0.0,1.292,251,1.0
+87f22b4a,multi-session,Hybrid,0.0,1.413,251,1.0
+87f22b4a,multi-session,Oracle,0.0,0.706,100,1.0
+e56a43b9,multi-session,No memory,0.0,0.457,0,0.0
+e56a43b9,multi-session,BM25,1.0,1.018,251,1.0
+e56a43b9,multi-session,Hybrid,1.0,1.065,251,1.0
+e56a43b9,multi-session,Oracle,0.0,0.56,107,1.0
+efc3f7c2,multi-session,No memory,0.0,0.758,0,0.0
+efc3f7c2,multi-session,BM25,0.0,1.566,251,1.0
+efc3f7c2,multi-session,Hybrid,0.0,1.491,251,1.0
+efc3f7c2,multi-session,Oracle,0.0,0.606,68,1.0
+21d02d0d,multi-session,No memory,0.0,0.325,0,0.0
+21d02d0d,multi-session,BM25,0.0,0.931,251,1.0
+21d02d0d,multi-session,Hybrid,0.0,0.909,251,1.0
+21d02d0d,multi-session,Oracle,0.0,0.725,152,1.0
+gpt4_59149c77,temporal-reasoning,No memory,0.16666666666666669,0.418,0,0.0
+gpt4_59149c77,temporal-reasoning,BM25,0.0,1.192,251,1.0
+gpt4_59149c77,temporal-reasoning,Hybrid,0.0,1.133,251,1.0
+gpt4_59149c77,temporal-reasoning,Oracle,0.16666666666666669,0.809,114,1.0
+gpt4_f49edff3,temporal-reasoning,No memory,0.7692307692307693,2.034,0,0.0
+gpt4_f49edff3,temporal-reasoning,BM25,0.7450980392156864,2.6,251,1.0
+gpt4_f49edff3,temporal-reasoning,Hybrid,0.7450980392156864,2.662,251,1.0
+gpt4_f49edff3,temporal-reasoning,Oracle,0.7450980392156864,2.274,164,1.0
+71017276,temporal-reasoning,No memory,0.0,0.457,0,0.0
+71017276,temporal-reasoning,BM25,0.0,1.201,251,1.0
+71017276,temporal-reasoning,Hybrid,0.0,1.151,251,0.0
+71017276,temporal-reasoning,Oracle,0.0,0.7,84,1.0
+b46e15ed,temporal-reasoning,No memory,0.0,0.332,0,0.0
+b46e15ed,temporal-reasoning,BM25,0.0,1.045,251,0.0
+b46e15ed,temporal-reasoning,Hybrid,0.0,1.087,251,0.0
+b46e15ed,temporal-reasoning,Oracle,0.0,1.114,251,1.0
+gpt4_fa19884c,temporal-reasoning,No memory,0.16666666666666669,0.497,0,0.0
+gpt4_fa19884c,temporal-reasoning,BM25,0.0,1.033,251,1.0
+gpt4_fa19884c,temporal-reasoning,Hybrid,0.0,1.014,251,1.0
+gpt4_fa19884c,temporal-reasoning,Oracle,0.16666666666666669,0.764,96,1.0
+0bc8ad92,temporal-reasoning,No memory,0.0,0.372,0,0.0
+0bc8ad92,temporal-reasoning,BM25,0.0,0.992,251,0.0
+0bc8ad92,temporal-reasoning,Hybrid,0.0,0.988,251,0.0
+0bc8ad92,temporal-reasoning,Oracle,0.0,0.995,203,1.0
+af082822,temporal-reasoning,No memory,0.0,0.429,0,0.0
+af082822,temporal-reasoning,BM25,0.5,1.168,251,1.0
+af082822,temporal-reasoning,Hybrid,0.0,1.069,244,1.0
+af082822,temporal-reasoning,Oracle,0.0,0.697,99,1.0
+gpt4_4929293a,temporal-reasoning,No memory,1.0,0.623,0,0.0
+gpt4_4929293a,temporal-reasoning,BM25,1.0,1.325,251,1.0
+gpt4_4929293a,temporal-reasoning,Hybrid,1.0,1.206,251,1.0
+gpt4_4929293a,temporal-reasoning,Oracle,1.0,0.801,110,1.0
+gpt4_b5700ca9,temporal-reasoning,No memory,0.4,0.518,0,0.0
+gpt4_b5700ca9,temporal-reasoning,BM25,0.0,1.714,251,1.0
+gpt4_b5700ca9,temporal-reasoning,Hybrid,0.0,1.715,251,1.0
+gpt4_b5700ca9,temporal-reasoning,Oracle,0.5,0.597,60,1.0
+9a707b81,temporal-reasoning,No memory,0.15384615384615383,0.559,0,0.0
+9a707b81,temporal-reasoning,BM25,0.15384615384615383,1.311,251,1.0
+9a707b81,temporal-reasoning,Hybrid,0.0,1.35,251,1.0
+9a707b81,temporal-reasoning,Oracle,0.0,0.81,124,1.0
+gpt4_1d4ab0c9,temporal-reasoning,No memory,0.16666666666666669,0.489,0,0.0
+gpt4_1d4ab0c9,temporal-reasoning,BM25,0.16666666666666669,1.065,251,1.0
+gpt4_1d4ab0c9,temporal-reasoning,Hybrid,0.16666666666666669,1.036,251,1.0
+gpt4_1d4ab0c9,temporal-reasoning,Oracle,0.0,0.567,90,1.0
+gpt4_e072b769,temporal-reasoning,No memory,1.0,0.527,0,0.0
+gpt4_e072b769,temporal-reasoning,BM25,1.0,1.2,251,0.0
+gpt4_e072b769,temporal-reasoning,Hybrid,1.0,1.267,251,0.0
+gpt4_e072b769,temporal-reasoning,Oracle,1.0,0.579,55,1.0
+0db4c65d,temporal-reasoning,No memory,0.16666666666666669,0.489,0,0.0
+0db4c65d,temporal-reasoning,BM25,0.16666666666666669,1.377,251,1.0
+0db4c65d,temporal-reasoning,Hybrid,0.16666666666666669,1.433,251,1.0
+0db4c65d,temporal-reasoning,Oracle,0.0,0.758,92,1.0
+gpt4_1d80365e,temporal-reasoning,No memory,0.33333333333333337,0.382,0,0.0
+gpt4_1d80365e,temporal-reasoning,BM25,0.33333333333333337,1.165,251,1.0
+gpt4_1d80365e,temporal-reasoning,Hybrid,0.14285714285714288,1.438,251,1.0
+gpt4_1d80365e,temporal-reasoning,Oracle,0.33333333333333337,0.655,112,1.0
+gpt4_7f6b06db,temporal-reasoning,No memory,0.2,1.451,0,0.0
+gpt4_7f6b06db,temporal-reasoning,BM25,0.06557377049180328,2.701,249,0.0
+gpt4_7f6b06db,temporal-reasoning,Hybrid,0.0,0.999,251,0.0
+gpt4_7f6b06db,temporal-reasoning,Oracle,0.13559322033898305,2.334,158,1.0
+gpt4_6dc9b45b,temporal-reasoning,No memory,0.6666666666666666,0.429,0,0.0
+gpt4_6dc9b45b,temporal-reasoning,BM25,0.6666666666666666,1.224,251,1.0
+gpt4_6dc9b45b,temporal-reasoning,Hybrid,0.6666666666666666,1.157,251,1.0
+gpt4_6dc9b45b,temporal-reasoning,Oracle,0.6666666666666666,0.651,54,1.0
+gpt4_8279ba02,temporal-reasoning,No memory,0.28571428571428575,0.448,0,0.0
+gpt4_8279ba02,temporal-reasoning,BM25,0.28571428571428575,1.396,251,0.0
+gpt4_8279ba02,temporal-reasoning,Hybrid,0.0,1.329,251,1.0
+gpt4_8279ba02,temporal-reasoning,Oracle,0.28571428571428575,0.562,53,1.0
+gpt4_18c2b244,temporal-reasoning,No memory,0.7272727272727273,1.82,0,0.0
+gpt4_18c2b244,temporal-reasoning,BM25,0.7272727272727273,2.538,251,1.0
+gpt4_18c2b244,temporal-reasoning,Hybrid,0.7272727272727273,2.603,251,1.0
+gpt4_18c2b244,temporal-reasoning,Oracle,0.7499999999999999,2.483,153,1.0
+gpt4_a1b77f9c,temporal-reasoning,No memory,0.08695652173913042,0.442,0,0.0
+gpt4_a1b77f9c,temporal-reasoning,BM25,0.08695652173913042,1.311,251,1.0
+gpt4_a1b77f9c,temporal-reasoning,Hybrid,0.08695652173913042,1.346,251,1.0
+gpt4_a1b77f9c,temporal-reasoning,Oracle,0.08695652173913042,1.19,251,1.0
+gpt4_1916e0ea,temporal-reasoning,No memory,0.16666666666666669,0.418,0,0.0
+gpt4_1916e0ea,temporal-reasoning,BM25,0.16666666666666669,1.278,251,1.0
+gpt4_1916e0ea,temporal-reasoning,Hybrid,0.16666666666666669,1.261,251,1.0
+gpt4_1916e0ea,temporal-reasoning,Oracle,0.16666666666666669,0.839,121,1.0
+gpt4_7a0daae1,temporal-reasoning,No memory,0.0,0.455,0,0.0
+gpt4_7a0daae1,temporal-reasoning,BM25,0.0,1.253,251,1.0
+gpt4_7a0daae1,temporal-reasoning,Hybrid,0.0,1.414,251,1.0
+gpt4_7a0daae1,temporal-reasoning,Oracle,0.0,0.723,118,1.0
+gpt4_468eb063,temporal-reasoning,No memory,0.28571428571428575,0.543,0,0.0
+gpt4_468eb063,temporal-reasoning,BM25,0.0,1.901,251,0.0
+gpt4_468eb063,temporal-reasoning,Hybrid,0.13333333333333333,1.88,251,0.0
+gpt4_468eb063,temporal-reasoning,Oracle,0.28571428571428575,0.728,69,1.0
+gpt4_7abb270c,temporal-reasoning,No memory,0.0,0.589,0,0.0
+gpt4_7abb270c,temporal-reasoning,BM25,0.5500000000000002,2.418,251,1.0
+gpt4_7abb270c,temporal-reasoning,Hybrid,0.6060606060606061,2.075,251,1.0
+gpt4_7abb270c,temporal-reasoning,Oracle,0.8235294117647058,2.082,251,1.0
+gpt4_1e4a8aeb,temporal-reasoning,No memory,0.16666666666666669,0.421,0,0.0
+gpt4_1e4a8aeb,temporal-reasoning,BM25,0.16666666666666669,1.124,251,0.0
+gpt4_1e4a8aeb,temporal-reasoning,Hybrid,0.0,1.071,251,1.0
+gpt4_1e4a8aeb,temporal-reasoning,Oracle,0.0,0.697,108,1.0
+gpt4_4fc4f797,temporal-reasoning,No memory,0.16666666666666669,0.408,0,0.0
+gpt4_4fc4f797,temporal-reasoning,BM25,0.0,1.066,251,1.0
+gpt4_4fc4f797,temporal-reasoning,Hybrid,0.16666666666666669,1.122,251,1.0
+gpt4_4fc4f797,temporal-reasoning,Oracle,0.16666666666666669,0.668,89,1.0
+4dfccbf7,temporal-reasoning,No memory,0.16666666666666669,0.5,0,0.0
+4dfccbf7,temporal-reasoning,BM25,0.0,1.585,251,1.0
+4dfccbf7,temporal-reasoning,Hybrid,0.16666666666666669,1.252,251,1.0
+4dfccbf7,temporal-reasoning,Oracle,0.16666666666666669,0.759,144,1.0
+gpt4_61e13b3c,temporal-reasoning,No memory,1.0,0.421,0,0.0
+gpt4_61e13b3c,temporal-reasoning,BM25,1.0,1.144,251,1.0
+gpt4_61e13b3c,temporal-reasoning,Hybrid,1.0,1.094,251,1.0
+gpt4_61e13b3c,temporal-reasoning,Oracle,1.0,0.627,92,1.0
+gpt4_45189cb4,temporal-reasoning,No memory,0.07142857142857142,1.849,0,0.0
+gpt4_45189cb4,temporal-reasoning,BM25,0.0,1.718,251,0.0
+gpt4_45189cb4,temporal-reasoning,Hybrid,0.0,1.675,251,0.0
+gpt4_45189cb4,temporal-reasoning,Oracle,0.5,1.417,209,1.0
+2ebe6c90,temporal-reasoning,No memory,0.16666666666666669,0.432,0,0.0
+2ebe6c90,temporal-reasoning,BM25,0.16666666666666669,1.175,251,1.0
+2ebe6c90,temporal-reasoning,Hybrid,0.0,1.459,251,1.0
+2ebe6c90,temporal-reasoning,Oracle,0.16666666666666669,0.654,75,1.0
+gpt4_e061b84f,temporal-reasoning,No memory,0.0,1.275,0,0.0
+gpt4_e061b84f,temporal-reasoning,BM25,0.22222222222222224,2.445,251,0.0
+gpt4_e061b84f,temporal-reasoning,Hybrid,0.0,1.321,251,0.0
+gpt4_e061b84f,temporal-reasoning,Oracle,0.5517241379310345,1.291,131,1.0
+370a8ff4,temporal-reasoning,No memory,0.0,0.419,0,0.0
+370a8ff4,temporal-reasoning,BM25,0.0,1.158,251,1.0
+370a8ff4,temporal-reasoning,Hybrid,0.0,1.106,251,1.0
+370a8ff4,temporal-reasoning,Oracle,0.0,0.749,96,1.0
+gpt4_d6585ce8,temporal-reasoning,No memory,0.0,0.492,0,0.0
+gpt4_d6585ce8,temporal-reasoning,BM25,0.0,1.241,251,0.0
+gpt4_d6585ce8,temporal-reasoning,Hybrid,0.13793103448275862,2.616,251,0.0
+gpt4_d6585ce8,temporal-reasoning,Oracle,0.0,1.652,251,1.0
+gpt4_4ef30696,temporal-reasoning,No memory,0.16666666666666669,0.515,0,0.0
+gpt4_4ef30696,temporal-reasoning,BM25,0.18181818181818182,1.117,251,1.0
+gpt4_4ef30696,temporal-reasoning,Hybrid,0.16666666666666669,1.256,251,1.0
+gpt4_4ef30696,temporal-reasoning,Oracle,0.18181818181818182,0.578,79,1.0
+gpt4_ec93e27f,temporal-reasoning,No memory,1.0,0.345,0,0.0
+gpt4_ec93e27f,temporal-reasoning,BM25,1.0,1.043,251,0.0
+gpt4_ec93e27f,temporal-reasoning,Hybrid,0.18181818181818182,1.745,251,0.0
+gpt4_ec93e27f,temporal-reasoning,Oracle,0.0,0.609,110,1.0
+6e984301,temporal-reasoning,No memory,0.6666666666666666,0.417,0,0.0
+6e984301,temporal-reasoning,BM25,0.0,1.149,251,1.0
+6e984301,temporal-reasoning,Hybrid,0.0,1.199,251,1.0
+6e984301,temporal-reasoning,Oracle,0.6666666666666666,0.686,123,1.0
+8077ef71,temporal-reasoning,No memory,0.15384615384615383,0.521,0,0.0
+8077ef71,temporal-reasoning,BM25,0.0,1.443,251,1.0
+8077ef71,temporal-reasoning,Hybrid,0.15384615384615383,1.08,251,1.0
+8077ef71,temporal-reasoning,Oracle,0.15384615384615383,0.628,68,1.0
+gpt4_f420262c,temporal-reasoning,No memory,0.22222222222222224,0.544,0,0.0
+gpt4_f420262c,temporal-reasoning,BM25,0.5714285714285715,1.199,251,1.0
+gpt4_f420262c,temporal-reasoning,Hybrid,0.5714285714285715,1.146,251,1.0
+gpt4_f420262c,temporal-reasoning,Oracle,0.33333333333333337,1.15,251,1.0
+gpt4_8e165409,temporal-reasoning,No memory,0.16666666666666669,0.425,0,0.0
+gpt4_8e165409,temporal-reasoning,BM25,0.0,1.039,251,1.0
+gpt4_8e165409,temporal-reasoning,Hybrid,0.0,1.026,251,1.0
+gpt4_8e165409,temporal-reasoning,Oracle,0.0,0.644,111,1.0
+gpt4_74aed68e,temporal-reasoning,No memory,0.16666666666666669,0.412,0,0.0
+gpt4_74aed68e,temporal-reasoning,BM25,0.0,1.024,251,1.0
+gpt4_74aed68e,temporal-reasoning,Hybrid,0.0,1.037,251,1.0
+gpt4_74aed68e,temporal-reasoning,Oracle,0.16666666666666669,0.754,125,1.0
+bcbe585f,temporal-reasoning,No memory,0.0,0.42,0,0.0
+bcbe585f,temporal-reasoning,BM25,0.0,1.373,251,1.0
+bcbe585f,temporal-reasoning,Hybrid,0.0,1.13,251,1.0
+bcbe585f,temporal-reasoning,Oracle,0.0,0.602,54,1.0
+gpt4_21adecb5,temporal-reasoning,No memory,0.5,0.396,0,0.0
+gpt4_21adecb5,temporal-reasoning,BM25,0.0,1.066,251,1.0
+gpt4_21adecb5,temporal-reasoning,Hybrid,0.5,0.993,251,0.0
+gpt4_21adecb5,temporal-reasoning,Oracle,0.5,0.607,79,1.0
+5e1b23de,temporal-reasoning,No memory,0.5,0.426,0,0.0
+5e1b23de,temporal-reasoning,BM25,0.0,1.405,251,0.0
+5e1b23de,temporal-reasoning,Hybrid,0.0,1.466,251,0.0
+5e1b23de,temporal-reasoning,Oracle,0.5,0.577,71,1.0
+gpt4_98f46fc6,temporal-reasoning,No memory,0.22222222222222224,0.426,0,0.0
+gpt4_98f46fc6,temporal-reasoning,BM25,0.22222222222222224,1.332,251,0.0
+gpt4_98f46fc6,temporal-reasoning,Hybrid,0.22222222222222224,1.276,251,0.0
+gpt4_98f46fc6,temporal-reasoning,Oracle,0.6,0.698,97,1.0
+gpt4_af6db32f,temporal-reasoning,No memory,0.28571428571428575,0.462,0,0.0
+gpt4_af6db32f,temporal-reasoning,BM25,0.0,1.166,249,1.0
+gpt4_af6db32f,temporal-reasoning,Hybrid,0.0,1.239,249,1.0
+gpt4_af6db32f,temporal-reasoning,Oracle,0.28571428571428575,0.698,66,1.0
+eac54adc,temporal-reasoning,No memory,0.28571428571428575,0.515,0,0.0
+eac54adc,temporal-reasoning,BM25,0.2222222222222222,1.583,251,1.0
+eac54adc,temporal-reasoning,Hybrid,0.2222222222222222,1.685,251,1.0
+eac54adc,temporal-reasoning,Oracle,0.0,0.617,97,1.0
+gpt4_7ddcf75f,temporal-reasoning,No memory,0.28571428571428575,0.629,0,0.0
+gpt4_7ddcf75f,temporal-reasoning,BM25,0.42857142857142855,1.088,251,1.0
+gpt4_7ddcf75f,temporal-reasoning,Hybrid,0.0,1.287,251,1.0
+gpt4_7ddcf75f,temporal-reasoning,Oracle,0.42857142857142855,0.572,55,1.0
+gpt4_a2d1d1f6,temporal-reasoning,No memory,0.42857142857142855,0.459,0,0.0
+gpt4_a2d1d1f6,temporal-reasoning,BM25,0.0,1.102,251,1.0
+gpt4_a2d1d1f6,temporal-reasoning,Hybrid,0.0,1.132,251,1.0
+gpt4_a2d1d1f6,temporal-reasoning,Oracle,0.42857142857142855,0.581,52,1.0
+gpt4_85da3956,temporal-reasoning,No memory,1.0,0.445,0,0.0
+gpt4_85da3956,temporal-reasoning,BM25,1.0,1.166,251,1.0
+gpt4_85da3956,temporal-reasoning,Hybrid,0.6666666666666666,1.098,251,1.0
+gpt4_85da3956,temporal-reasoning,Oracle,1.0,0.599,67,1.0
+gpt4_b0863698,temporal-reasoning,No memory,0.28571428571428575,0.523,0,0.0
+gpt4_b0863698,temporal-reasoning,BM25,0.0,1.698,251,0.0
+gpt4_b0863698,temporal-reasoning,Hybrid,0.0,1.167,251,1.0
+gpt4_b0863698,temporal-reasoning,Oracle,0.28571428571428575,0.724,49,1.0
+gpt4_68e94287,temporal-reasoning,No memory,0.0,0.645,0,0.0
+gpt4_68e94287,temporal-reasoning,BM25,0.0,1.484,251,1.0
+gpt4_68e94287,temporal-reasoning,Hybrid,0.0,1.533,251,1.0
+gpt4_68e94287,temporal-reasoning,Oracle,0.0,1.519,102,1.0
+gpt4_e414231e,temporal-reasoning,No memory,0.16666666666666669,0.508,0,0.0
+gpt4_e414231e,temporal-reasoning,BM25,0.0,1.065,251,1.0
+gpt4_e414231e,temporal-reasoning,Hybrid,0.0,1.027,251,1.0
+gpt4_e414231e,temporal-reasoning,Oracle,0.0,0.622,125,1.0
+gpt4_7ca326fa,temporal-reasoning,No memory,0.5454545454545454,0.511,0,0.0
+gpt4_7ca326fa,temporal-reasoning,BM25,0.4,1.143,251,1.0
+gpt4_7ca326fa,temporal-reasoning,Hybrid,0.5454545454545454,1.345,251,1.0
+gpt4_7ca326fa,temporal-reasoning,Oracle,0.36363636363636365,0.935,159,1.0
+gpt4_7bc6cf22,temporal-reasoning,No memory,0.28571428571428575,0.597,0,0.0
+gpt4_7bc6cf22,temporal-reasoning,BM25,0.28571428571428575,1.383,251,1.0
+gpt4_7bc6cf22,temporal-reasoning,Hybrid,0.28571428571428575,1.389,251,1.0
+gpt4_7bc6cf22,temporal-reasoning,Oracle,0.28571428571428575,0.708,44,1.0
+2ebe6c92,temporal-reasoning,No memory,0.0,0.473,0,0.0
+2ebe6c92,temporal-reasoning,BM25,0.0,1.498,251,0.0
+2ebe6c92,temporal-reasoning,Hybrid,0.4,1.318,251,1.0
+2ebe6c92,temporal-reasoning,Oracle,0.4,0.797,75,1.0
+gpt4_e061b84g,temporal-reasoning,No memory,0.0,0.493,0,0.0
+gpt4_e061b84g,temporal-reasoning,BM25,0.0,1.133,251,0.0
+gpt4_e061b84g,temporal-reasoning,Hybrid,0.0,1.084,251,0.0
+gpt4_e061b84g,temporal-reasoning,Oracle,1.0,0.826,37,1.0
+71017277,temporal-reasoning,No memory,0.5,0.414,0,0.0
+71017277,temporal-reasoning,BM25,0.5,1.247,251,0.0
+71017277,temporal-reasoning,Hybrid,0.0,1.169,244,0.0
+71017277,temporal-reasoning,Oracle,1.0,0.634,84,1.0
+b46e15ee,temporal-reasoning,No memory,0.6666666666666665,0.701,0,0.0
+b46e15ee,temporal-reasoning,BM25,0.4000000000000001,1.391,251,0.0
+b46e15ee,temporal-reasoning,Hybrid,0.28571428571428575,1.169,251,0.0
+b46e15ee,temporal-reasoning,Oracle,0.7499999999999999,0.632,48,1.0
+gpt4_d6585ce9,temporal-reasoning,No memory,0.5,0.393,0,0.0
+gpt4_d6585ce9,temporal-reasoning,BM25,0.28571428571428575,1.24,251,0.0
+gpt4_d6585ce9,temporal-reasoning,Hybrid,0.28571428571428575,1.191,251,0.0
+gpt4_d6585ce9,temporal-reasoning,Oracle,1.0,0.552,49,1.0
+gpt4_1e4a8aec,temporal-reasoning,No memory,0.0,0.566,0,0.0
+gpt4_1e4a8aec,temporal-reasoning,BM25,0.0,1.294,251,0.0
+gpt4_1e4a8aec,temporal-reasoning,Hybrid,0.0,1.259,251,0.0
+gpt4_1e4a8aec,temporal-reasoning,Oracle,0.8000000000000002,0.755,34,1.0
+gpt4_f420262d,temporal-reasoning,No memory,0.0,0.362,0,0.0
+gpt4_f420262d,temporal-reasoning,BM25,1.0,1.009,251,0.0
+gpt4_f420262d,temporal-reasoning,Hybrid,1.0,1.095,251,0.0
+gpt4_f420262d,temporal-reasoning,Oracle,1.0,0.795,138,1.0
+gpt4_59149c78,temporal-reasoning,No memory,0.4,0.445,0,0.0
+gpt4_59149c78,temporal-reasoning,BM25,0.5714285714285715,1.375,251,0.0
+gpt4_59149c78,temporal-reasoning,Hybrid,0.5714285714285715,1.318,251,0.0
+gpt4_59149c78,temporal-reasoning,Oracle,1.0,0.712,66,1.0
+gpt4_e414231f,temporal-reasoning,No memory,0.0,0.441,0,0.0
+gpt4_e414231f,temporal-reasoning,BM25,0.5,1.128,251,0.0
+gpt4_e414231f,temporal-reasoning,Hybrid,0.5,1.035,251,0.0
+gpt4_e414231f,temporal-reasoning,Oracle,1.0,0.544,58,1.0
+gpt4_4929293b,temporal-reasoning,No memory,0.0,0.659,0,0.0
+gpt4_4929293b,temporal-reasoning,BM25,0.0,1.02,251,0.0
+gpt4_4929293b,temporal-reasoning,Hybrid,0.0,1.128,251,0.0
+gpt4_4929293b,temporal-reasoning,Oracle,0.5,0.51,51,1.0
+gpt4_468eb064,temporal-reasoning,No memory,0.0,0.549,0,0.0
+gpt4_468eb064,temporal-reasoning,BM25,1.0,0.964,251,1.0
+gpt4_468eb064,temporal-reasoning,Hybrid,1.0,1.13,251,1.0
+gpt4_468eb064,temporal-reasoning,Oracle,1.0,0.484,69,1.0
+gpt4_fa19884d,temporal-reasoning,No memory,0.0,0.424,0,0.0
+gpt4_fa19884d,temporal-reasoning,BM25,0.0,1.222,251,0.0
+gpt4_fa19884d,temporal-reasoning,Hybrid,0.0,1.392,251,0.0
+gpt4_fa19884d,temporal-reasoning,Oracle,0.5,0.601,68,1.0
+9a707b82,temporal-reasoning,No memory,0.0,0.432,0,0.0
+9a707b82,temporal-reasoning,BM25,0.0,1.388,251,0.0
+9a707b82,temporal-reasoning,Hybrid,0.0,1.522,251,0.0
+9a707b82,temporal-reasoning,Oracle,1.0,0.562,84,1.0
+eac54add,temporal-reasoning,No memory,0.16666666666666666,0.625,0,0.0
+eac54add,temporal-reasoning,BM25,0.30769230769230765,1.483,251,0.0
+eac54add,temporal-reasoning,Hybrid,0.14285714285714285,2.39,251,0.0
+eac54add,temporal-reasoning,Oracle,0.8750000000000001,0.964,39,1.0
+4dfccbf8,temporal-reasoning,No memory,0.18181818181818182,0.518,0,0.0
+4dfccbf8,temporal-reasoning,BM25,1.0,1.579,251,1.0
+4dfccbf8,temporal-reasoning,Hybrid,0.14285714285714285,1.407,251,1.0
+4dfccbf8,temporal-reasoning,Oracle,0.8571428571428571,0.962,50,1.0
+0bc8ad93,temporal-reasoning,No memory,0.36363636363636365,0.706,0,0.0
+0bc8ad93,temporal-reasoning,BM25,0.4444444444444445,1.477,251,1.0
+0bc8ad93,temporal-reasoning,Hybrid,0.36363636363636365,1.315,251,0.0
+0bc8ad93,temporal-reasoning,Oracle,0.36363636363636365,0.808,50,1.0
+6e984302,temporal-reasoning,No memory,0.0,0.503,0,0.0
+6e984302,temporal-reasoning,BM25,0.18181818181818182,1.29,251,0.0
+6e984302,temporal-reasoning,Hybrid,0.18181818181818182,1.329,251,0.0
+6e984302,temporal-reasoning,Oracle,0.4,0.665,56,1.0
+gpt4_8279ba03,temporal-reasoning,No memory,0.0,0.341,0,0.0
+gpt4_8279ba03,temporal-reasoning,BM25,0.0,1.141,251,0.0
+gpt4_8279ba03,temporal-reasoning,Hybrid,0.0,1.426,251,0.0
+gpt4_8279ba03,temporal-reasoning,Oracle,1.0,0.509,49,1.0
+gpt4_b5700ca0,temporal-reasoning,No memory,0.25,0.73,0,0.0
+gpt4_b5700ca0,temporal-reasoning,BM25,0.0,1.55,251,0.0
+gpt4_b5700ca0,temporal-reasoning,Hybrid,1.0,1.413,251,1.0
+gpt4_b5700ca0,temporal-reasoning,Oracle,1.0,0.64,59,1.0
+gpt4_68e94288,temporal-reasoning,No memory,0.0,0.721,0,0.0
+gpt4_68e94288,temporal-reasoning,BM25,0.0,1.094,251,0.0
+gpt4_68e94288,temporal-reasoning,Hybrid,0.0,1.412,251,0.0
+gpt4_68e94288,temporal-reasoning,Oracle,0.0,0.817,42,1.0
+gpt4_2655b836,temporal-reasoning,No memory,0.0,0.576,0,0.0
+gpt4_2655b836,temporal-reasoning,BM25,0.0,1.777,251,0.0
+gpt4_2655b836,temporal-reasoning,Hybrid,0.5714285714285715,1.133,251,1.0
+gpt4_2655b836,temporal-reasoning,Oracle,0.5714285714285715,0.774,124,1.0
+gpt4_2487a7cb,temporal-reasoning,No memory,0.0,0.456,0,0.0
+gpt4_2487a7cb,temporal-reasoning,BM25,0.0,1.195,251,1.0
+gpt4_2487a7cb,temporal-reasoning,Hybrid,0.0,1.247,251,1.0
+gpt4_2487a7cb,temporal-reasoning,Oracle,0.0,0.825,140,1.0
+gpt4_76048e76,temporal-reasoning,No memory,1.0,0.499,0,0.0
+gpt4_76048e76,temporal-reasoning,BM25,1.0,1.066,243,1.0
+gpt4_76048e76,temporal-reasoning,Hybrid,1.0,1.235,251,1.0
+gpt4_76048e76,temporal-reasoning,Oracle,1.0,0.67,122,1.0
+gpt4_2312f94c,temporal-reasoning,No memory,1.0,0.567,0,0.0
+gpt4_2312f94c,temporal-reasoning,BM25,1.0,1.255,251,1.0
+gpt4_2312f94c,temporal-reasoning,Hybrid,1.0,1.259,251,1.0
+gpt4_2312f94c,temporal-reasoning,Oracle,0.0,0.837,128,1.0
+0bb5a684,temporal-reasoning,No memory,0.16666666666666669,0.414,0,0.0
+0bb5a684,temporal-reasoning,BM25,0.16666666666666669,1.147,251,1.0
+0bb5a684,temporal-reasoning,Hybrid,0.16666666666666669,1.092,251,1.0
+0bb5a684,temporal-reasoning,Oracle,0.16666666666666669,0.753,122,1.0
+08f4fc43,temporal-reasoning,No memory,0.16666666666666669,0.451,0,0.0
+08f4fc43,temporal-reasoning,BM25,0.16666666666666669,1.101,251,1.0
+08f4fc43,temporal-reasoning,Hybrid,0.16666666666666669,1.042,251,1.0
+08f4fc43,temporal-reasoning,Oracle,0.16666666666666669,0.76,115,1.0
+2c63a862,temporal-reasoning,No memory,0.16666666666666669,0.406,0,0.0
+2c63a862,temporal-reasoning,BM25,0.16666666666666669,1.219,251,1.0
+2c63a862,temporal-reasoning,Hybrid,0.16666666666666669,1.248,251,1.0
+2c63a862,temporal-reasoning,Oracle,0.16666666666666669,0.667,95,1.0
+gpt4_385a5000,temporal-reasoning,No memory,1.0,0.407,0,0.0
+gpt4_385a5000,temporal-reasoning,BM25,0.0,1.125,251,0.0
+gpt4_385a5000,temporal-reasoning,Hybrid,0.0,1.184,251,0.0
+gpt4_385a5000,temporal-reasoning,Oracle,1.0,0.605,102,1.0
+2a1811e2,temporal-reasoning,No memory,0.0,0.447,0,0.0
+2a1811e2,temporal-reasoning,BM25,0.16666666666666669,1.145,251,1.0
+2a1811e2,temporal-reasoning,Hybrid,0.16666666666666669,1.135,251,1.0
+2a1811e2,temporal-reasoning,Oracle,0.16666666666666669,0.787,111,1.0
+bbf86515,temporal-reasoning,No memory,0.5,0.403,0,0.0
+bbf86515,temporal-reasoning,BM25,0.5,1.189,251,1.0
+bbf86515,temporal-reasoning,Hybrid,0.5,1.267,251,1.0
+bbf86515,temporal-reasoning,Oracle,0.5,0.719,123,1.0
+gpt4_5dcc0aab,temporal-reasoning,No memory,0.0,0.447,0,0.0
+gpt4_5dcc0aab,temporal-reasoning,BM25,0.0,1.342,251,0.0
+gpt4_5dcc0aab,temporal-reasoning,Hybrid,1.0,1.147,251,1.0
+gpt4_5dcc0aab,temporal-reasoning,Oracle,0.8,0.496,35,1.0
+gpt4_0b2f1d21,temporal-reasoning,No memory,0.5714285714285715,0.637,0,0.0
+gpt4_0b2f1d21,temporal-reasoning,BM25,0.25,1.434,251,0.0
+gpt4_0b2f1d21,temporal-reasoning,Hybrid,0.8571428571428571,1.227,251,0.0
+gpt4_0b2f1d21,temporal-reasoning,Oracle,0.0,0.865,119,1.0
+f0853d11,temporal-reasoning,No memory,0.16666666666666669,0.391,0,0.0
+f0853d11,temporal-reasoning,BM25,0.16666666666666669,1.168,251,1.0
+f0853d11,temporal-reasoning,Hybrid,0.16666666666666669,1.139,251,1.0
+f0853d11,temporal-reasoning,Oracle,0.16666666666666669,0.712,98,1.0
+gpt4_6ed717ea,temporal-reasoning,No memory,0.0,0.36,0,0.0
+gpt4_6ed717ea,temporal-reasoning,BM25,1.0,1.316,251,0.0
+gpt4_6ed717ea,temporal-reasoning,Hybrid,1.0,1.26,251,0.0
+gpt4_6ed717ea,temporal-reasoning,Oracle,0.25,0.804,103,1.0
+gpt4_70e84552,temporal-reasoning,No memory,1.0,0.465,0,0.0
+gpt4_70e84552,temporal-reasoning,BM25,1.0,1.261,251,0.0
+gpt4_70e84552,temporal-reasoning,Hybrid,1.0,1.317,251,0.0
+gpt4_70e84552,temporal-reasoning,Oracle,1.0,0.814,149,1.0
+a3838d2b,temporal-reasoning,No memory,0.0,0.385,0,0.0
+a3838d2b,temporal-reasoning,BM25,0.0,2.062,251,0.0
+a3838d2b,temporal-reasoning,Hybrid,0.0,2.125,251,0.0
+a3838d2b,temporal-reasoning,Oracle,0.0,1.399,251,1.0
+gpt4_93159ced,temporal-reasoning,No memory,0.0,0.759,0,0.0
+gpt4_93159ced,temporal-reasoning,BM25,0.75,1.24,251,1.0
+gpt4_93159ced,temporal-reasoning,Hybrid,0.6666666666666666,1.046,251,1.0
+gpt4_93159ced,temporal-reasoning,Oracle,0.36363636363636365,1.283,211,1.0
+gpt4_2d58bcd6,temporal-reasoning,No memory,1.0,0.574,0,0.0
+gpt4_2d58bcd6,temporal-reasoning,BM25,1.0,1.306,251,1.0
+gpt4_2d58bcd6,temporal-reasoning,Hybrid,1.0,1.339,251,1.0
+gpt4_2d58bcd6,temporal-reasoning,Oracle,1.0,0.95,123,1.0
+gpt4_65aabe59,temporal-reasoning,No memory,1.0,0.503,0,0.0
+gpt4_65aabe59,temporal-reasoning,BM25,1.0,1.173,251,0.0
+gpt4_65aabe59,temporal-reasoning,Hybrid,1.0,1.164,251,0.0
+gpt4_65aabe59,temporal-reasoning,Oracle,1.0,0.978,207,1.0
+982b5123,temporal-reasoning,No memory,0.6666666666666666,0.412,0,0.0
+982b5123,temporal-reasoning,BM25,0.4,1.142,251,1.0
+982b5123,temporal-reasoning,Hybrid,0.4,1.088,251,1.0
+982b5123,temporal-reasoning,Oracle,0.4,0.682,108,1.0
+b9cfe692,temporal-reasoning,No memory,0.0,0.399,0,0.0
+b9cfe692,temporal-reasoning,BM25,0.4,1.472,251,1.0
+b9cfe692,temporal-reasoning,Hybrid,0.4,1.479,251,1.0
+b9cfe692,temporal-reasoning,Oracle,0.4,0.925,95,1.0
+gpt4_4edbafa2,temporal-reasoning,No memory,0.4,0.382,0,0.0
+gpt4_4edbafa2,temporal-reasoning,BM25,0.8,1.31,251,1.0
+gpt4_4edbafa2,temporal-reasoning,Hybrid,0.8,1.344,251,1.0
+gpt4_4edbafa2,temporal-reasoning,Oracle,0.8,0.79,88,1.0
+c8090214,temporal-reasoning,No memory,0.16666666666666669,0.391,0,0.0
+c8090214,temporal-reasoning,BM25,0.16666666666666669,1.127,251,1.0
+c8090214,temporal-reasoning,Hybrid,0.16666666666666669,1.102,251,1.0
+c8090214,temporal-reasoning,Oracle,0.0,0.872,124,1.0
+gpt4_483dd43c,temporal-reasoning,No memory,0.0,0.473,0,0.0
+gpt4_483dd43c,temporal-reasoning,BM25,0.0,1.131,251,1.0
+gpt4_483dd43c,temporal-reasoning,Hybrid,0.0,1.192,251,1.0
+gpt4_483dd43c,temporal-reasoning,Oracle,0.0,0.71,113,1.0
+e4e14d04,temporal-reasoning,No memory,0.0,0.49,0,0.0
+e4e14d04,temporal-reasoning,BM25,0.5,1.119,251,1.0
+e4e14d04,temporal-reasoning,Hybrid,0.5,1.208,251,1.0
+e4e14d04,temporal-reasoning,Oracle,0.5,0.689,105,1.0
+c9f37c46,temporal-reasoning,No memory,0.0,1.161,0,0.0
+c9f37c46,temporal-reasoning,BM25,0.16666666666666669,2.037,251,1.0
+c9f37c46,temporal-reasoning,Hybrid,0.16666666666666669,2.173,251,1.0
+c9f37c46,temporal-reasoning,Oracle,0.5,0.688,107,1.0
+gpt4_2c50253f,temporal-reasoning,No memory,0.5,0.397,0,0.0
+gpt4_2c50253f,temporal-reasoning,BM25,0.0,1.302,251,1.0
+gpt4_2c50253f,temporal-reasoning,Hybrid,0.5,1.143,251,1.0
+gpt4_2c50253f,temporal-reasoning,Oracle,0.5,0.756,130,1.0
+dcfa8644,temporal-reasoning,No memory,0.16666666666666669,0.518,0,0.0
+dcfa8644,temporal-reasoning,BM25,0.16666666666666669,1.21,251,1.0
+dcfa8644,temporal-reasoning,Hybrid,0.16666666666666669,1.152,251,1.0
+dcfa8644,temporal-reasoning,Oracle,0.16666666666666669,0.679,116,1.0
+gpt4_b4a80587,temporal-reasoning,No memory,0.0,0.624,0,0.0
+gpt4_b4a80587,temporal-reasoning,BM25,0.0,1.308,251,1.0
+gpt4_b4a80587,temporal-reasoning,Hybrid,0.0,1.301,251,1.0
+gpt4_b4a80587,temporal-reasoning,Oracle,0.0,0.862,73,1.0
+gpt4_9a159967,temporal-reasoning,No memory,0.0,0.372,0,0.0
+gpt4_9a159967,temporal-reasoning,BM25,0.5,1.039,251,0.0
+gpt4_9a159967,temporal-reasoning,Hybrid,0.5,1.126,251,0.0
+gpt4_9a159967,temporal-reasoning,Oracle,1.0,1.094,229,1.0
+cc6d1ec1,temporal-reasoning,No memory,0.0,0.753,0,0.0
+cc6d1ec1,temporal-reasoning,BM25,0.0,1.264,251,1.0
+cc6d1ec1,temporal-reasoning,Hybrid,0.0,1.163,251,1.0
+cc6d1ec1,temporal-reasoning,Oracle,0.5,0.782,112,1.0
+gpt4_8c8961ae,temporal-reasoning,No memory,0.0,0.457,0,0.0
+gpt4_8c8961ae,temporal-reasoning,BM25,0.0,1.137,251,1.0
+gpt4_8c8961ae,temporal-reasoning,Hybrid,0.0,1.157,251,1.0
+gpt4_8c8961ae,temporal-reasoning,Oracle,0.0,0.731,112,1.0
+gpt4_d9af6064,temporal-reasoning,No memory,1.0,0.418,0,0.0
+gpt4_d9af6064,temporal-reasoning,BM25,0.0,1.118,251,0.0
+gpt4_d9af6064,temporal-reasoning,Hybrid,0.0,1.242,251,0.0
+gpt4_d9af6064,temporal-reasoning,Oracle,0.0,0.806,118,1.0
+gpt4_7de946e7,temporal-reasoning,No memory,1.0,0.421,0,0.0
+gpt4_7de946e7,temporal-reasoning,BM25,0.0,1.023,251,1.0
+gpt4_7de946e7,temporal-reasoning,Hybrid,0.0,1.072,251,1.0
+gpt4_7de946e7,temporal-reasoning,Oracle,1.0,0.859,138,1.0
+d01c6aa8,temporal-reasoning,No memory,0.0,0.643,0,0.0
+d01c6aa8,temporal-reasoning,BM25,0.0,1.225,251,0.0
+d01c6aa8,temporal-reasoning,Hybrid,0.0,1.806,251,0.0
+d01c6aa8,temporal-reasoning,Oracle,0.0,0.604,92,1.0
+993da5e2,temporal-reasoning,No memory,0.0,0.944,0,0.0
+993da5e2,temporal-reasoning,BM25,0.0,1.112,251,1.0
+993da5e2,temporal-reasoning,Hybrid,0.0,1.063,251,1.0
+993da5e2,temporal-reasoning,Oracle,0.0,0.793,117,1.0
+a3045048,temporal-reasoning,No memory,0.16666666666666669,0.424,0,0.0
+a3045048,temporal-reasoning,BM25,0.0,2.38,251,1.0
+a3045048,temporal-reasoning,Hybrid,0.0,2.176,251,1.0
+a3045048,temporal-reasoning,Oracle,0.16666666666666669,0.795,123,1.0
+gpt4_d31cdae3,temporal-reasoning,No memory,0.2,0.49,0,0.0
+gpt4_d31cdae3,temporal-reasoning,BM25,1.0,1.485,251,1.0
+gpt4_d31cdae3,temporal-reasoning,Hybrid,1.0,1.575,251,1.0
+gpt4_d31cdae3,temporal-reasoning,Oracle,0.2,0.912,152,1.0
+gpt4_cd90e484,temporal-reasoning,No memory,0.0,0.477,0,0.0
+gpt4_cd90e484,temporal-reasoning,BM25,0.0,1.166,251,1.0
+gpt4_cd90e484,temporal-reasoning,Hybrid,0.0,1.262,251,1.0
+gpt4_cd90e484,temporal-reasoning,Oracle,0.0,1.038,171,1.0
+gpt4_88806d6e,temporal-reasoning,No memory,0.0,0.471,0,0.0
+gpt4_88806d6e,temporal-reasoning,BM25,0.0,1.17,251,0.0
+gpt4_88806d6e,temporal-reasoning,Hybrid,0.0,1.173,251,0.0
+gpt4_88806d6e,temporal-reasoning,Oracle,0.0,0.713,103,1.0
+gpt4_4cd9eba1,temporal-reasoning,No memory,0.0,0.42,0,0.0
+gpt4_4cd9eba1,temporal-reasoning,BM25,0.0,1.185,251,1.0
+gpt4_4cd9eba1,temporal-reasoning,Hybrid,0.0,1.062,251,1.0
+gpt4_4cd9eba1,temporal-reasoning,Oracle,0.0,0.78,125,1.0
+gpt4_93f6379c,temporal-reasoning,No memory,1.0,0.469,0,0.0
+gpt4_93f6379c,temporal-reasoning,BM25,1.0,1.228,251,1.0
+gpt4_93f6379c,temporal-reasoning,Hybrid,1.0,1.157,251,1.0
+gpt4_93f6379c,temporal-reasoning,Oracle,1.0,0.707,85,1.0
+b29f3365,temporal-reasoning,No memory,0.0,0.833,0,0.0
+b29f3365,temporal-reasoning,BM25,0.5,1.158,251,1.0
+b29f3365,temporal-reasoning,Hybrid,0.5,1.15,251,1.0
+b29f3365,temporal-reasoning,Oracle,0.5,0.603,87,1.0
+gpt4_2f56ae70,temporal-reasoning,No memory,0.0,0.33,0,0.0
+gpt4_2f56ae70,temporal-reasoning,BM25,0.0,1.085,251,0.0
+gpt4_2f56ae70,temporal-reasoning,Hybrid,0.0,1.056,251,0.0
+gpt4_2f56ae70,temporal-reasoning,Oracle,0.0,0.846,129,1.0
+6613b389,temporal-reasoning,No memory,0.0,0.479,0,0.0
+6613b389,temporal-reasoning,BM25,0.0,1.137,251,1.0
+6613b389,temporal-reasoning,Hybrid,0.0,1.115,251,1.0
+6613b389,temporal-reasoning,Oracle,0.0,0.732,99,1.0
+gpt4_78cf46a3,temporal-reasoning,No memory,0.22222222222222224,0.839,0,0.0
+gpt4_78cf46a3,temporal-reasoning,BM25,0.25,1.261,251,0.0
+gpt4_78cf46a3,temporal-reasoning,Hybrid,0.25,1.23,251,1.0
+gpt4_78cf46a3,temporal-reasoning,Oracle,0.25,0.733,70,1.0
+gpt4_0a05b494,temporal-reasoning,No memory,0.0,0.488,0,0.0
+gpt4_0a05b494,temporal-reasoning,BM25,0.7272727272727272,1.597,251,1.0
+gpt4_0a05b494,temporal-reasoning,Hybrid,0.7272727272727272,1.644,251,1.0
+gpt4_0a05b494,temporal-reasoning,Oracle,0.0,0.938,152,1.0
+gpt4_1a1dc16d,temporal-reasoning,No memory,1.0,0.449,0,0.0
+gpt4_1a1dc16d,temporal-reasoning,BM25,0.0,1.157,251,1.0
+gpt4_1a1dc16d,temporal-reasoning,Hybrid,0.0,1.038,251,1.0
+gpt4_1a1dc16d,temporal-reasoning,Oracle,1.0,0.922,166,1.0
+gpt4_2f584639,temporal-reasoning,No memory,0.5714285714285715,0.507,0,0.0
+gpt4_2f584639,temporal-reasoning,BM25,0.4444444444444445,1.367,251,1.0
+gpt4_2f584639,temporal-reasoning,Hybrid,0.4444444444444445,1.221,251,1.0
+gpt4_2f584639,temporal-reasoning,Oracle,0.4444444444444445,1.012,142,1.0
+gpt4_213fd887,temporal-reasoning,No memory,1.0,0.473,0,0.0
+gpt4_213fd887,temporal-reasoning,BM25,0.0,1.972,251,1.0
+gpt4_213fd887,temporal-reasoning,Hybrid,0.0,1.869,251,1.0
+gpt4_213fd887,temporal-reasoning,Oracle,1.0,0.769,129,1.0
+gpt4_5438fa52,temporal-reasoning,No memory,1.0,0.42,0,0.0
+gpt4_5438fa52,temporal-reasoning,BM25,1.0,1.216,251,1.0
+gpt4_5438fa52,temporal-reasoning,Hybrid,1.0,1.178,251,1.0
+gpt4_5438fa52,temporal-reasoning,Oracle,1.0,0.71,92,1.0
+gpt4_c27434e8,temporal-reasoning,No memory,0.28571428571428575,0.427,0,0.0
+gpt4_c27434e8,temporal-reasoning,BM25,0.22222222222222224,1.406,251,1.0
+gpt4_c27434e8,temporal-reasoning,Hybrid,0.22222222222222224,1.473,251,0.0
+gpt4_c27434e8,temporal-reasoning,Oracle,0.22222222222222224,0.937,105,1.0
+gpt4_fe651585,temporal-reasoning,No memory,0.0,0.327,0,0.0
+gpt4_fe651585,temporal-reasoning,BM25,0.0,1.029,251,0.0
+gpt4_fe651585,temporal-reasoning,Hybrid,0.0,1.182,251,1.0
+gpt4_fe651585,temporal-reasoning,Oracle,1.0,0.711,105,1.0
+8c18457d,temporal-reasoning,No memory,0.16666666666666669,0.544,0,0.0
+8c18457d,temporal-reasoning,BM25,0.16666666666666669,1.248,251,1.0
+8c18457d,temporal-reasoning,Hybrid,0.16666666666666669,1.287,251,1.0
+8c18457d,temporal-reasoning,Oracle,0.16666666666666669,0.975,141,1.0
+6a1eabeb,knowledge-update,No memory,0.0,1.981,0,0.0
+6a1eabeb,knowledge-update,BM25,0.0,1.114,251,1.0
+6a1eabeb,knowledge-update,Hybrid,0.0,1.05,251,1.0
+6a1eabeb,knowledge-update,Oracle,0.0,0.646,100,1.0
+6aeb4375,knowledge-update,No memory,0.0,0.628,0,0.0
+6aeb4375,knowledge-update,BM25,0.25,1.727,251,1.0
+6aeb4375,knowledge-update,Hybrid,0.25,1.553,251,1.0
+6aeb4375,knowledge-update,Oracle,1.0,0.508,70,1.0
+830ce83f,knowledge-update,No memory,0.0,0.39,0,0.0
+830ce83f,knowledge-update,BM25,0.0,1.577,246,0.0
+830ce83f,knowledge-update,Hybrid,0.0,1.094,248,0.0
+830ce83f,knowledge-update,Oracle,0.0,0.695,81,1.0
+852ce960,knowledge-update,No memory,1.0,0.369,0,0.0
+852ce960,knowledge-update,BM25,0.0,1.217,251,1.0
+852ce960,knowledge-update,Hybrid,0.0,1.309,251,1.0
+852ce960,knowledge-update,Oracle,0.0,0.709,99,1.0
+945e3d21,knowledge-update,No memory,0.4,0.376,0,0.0
+945e3d21,knowledge-update,BM25,1.0,1.408,251,1.0
+945e3d21,knowledge-update,Hybrid,1.0,1.44,251,1.0
+945e3d21,knowledge-update,Oracle,1.0,0.945,152,1.0
+d7c942c3,knowledge-update,No memory,0.0,0.35,0,0.0
+d7c942c3,knowledge-update,BM25,1.0,1.082,251,1.0
+d7c942c3,knowledge-update,Hybrid,1.0,1.099,251,1.0
+d7c942c3,knowledge-update,Oracle,1.0,0.643,123,1.0
+71315a70,knowledge-update,No memory,0.5,0.488,0,0.0
+71315a70,knowledge-update,BM25,1.0,1.253,251,1.0
+71315a70,knowledge-update,Hybrid,1.0,1.244,251,1.0
+71315a70,knowledge-update,Oracle,1.0,0.809,112,1.0
+89941a93,knowledge-update,No memory,0.0,0.324,0,0.0
+89941a93,knowledge-update,BM25,0.0,1.028,251,0.0
+89941a93,knowledge-update,Hybrid,0.0,1.109,251,0.0
+89941a93,knowledge-update,Oracle,1.0,0.582,135,1.0
+ce6d2d27,knowledge-update,No memory,0.0,0.321,0,0.0
+ce6d2d27,knowledge-update,BM25,1.0,1.124,251,1.0
+ce6d2d27,knowledge-update,Hybrid,0.0,1.179,251,1.0
+ce6d2d27,knowledge-update,Oracle,0.0,0.66,107,1.0
+9ea5eabc,knowledge-update,No memory,0.0,0.504,0,0.0
+9ea5eabc,knowledge-update,BM25,0.0,1.121,251,1.0
+9ea5eabc,knowledge-update,Hybrid,0.0,1.168,251,1.0
+9ea5eabc,knowledge-update,Oracle,0.0,0.628,75,1.0
+07741c44,knowledge-update,No memory,0.0,0.547,0,0.0
+07741c44,knowledge-update,BM25,1.0,1.282,251,1.0
+07741c44,knowledge-update,Hybrid,0.8,1.126,251,0.0
+07741c44,knowledge-update,Oracle,1.0,0.828,103,1.0
+a1eacc2a,knowledge-update,No memory,0.0,0.66,0,0.0
+a1eacc2a,knowledge-update,BM25,0.0,0.973,251,1.0
+a1eacc2a,knowledge-update,Hybrid,0.0,1.02,251,1.0
+a1eacc2a,knowledge-update,Oracle,0.0,0.772,118,1.0
+184da446,knowledge-update,No memory,0.0,0.415,0,0.0
+184da446,knowledge-update,BM25,0.0,1.076,251,1.0
+184da446,knowledge-update,Hybrid,1.0,1.133,250,1.0
+184da446,knowledge-update,Oracle,0.0,0.642,111,1.0
+031748ae,knowledge-update,No memory,0.16000000000000003,0.525,0,0.0
+031748ae,knowledge-update,BM25,0.18181818181818182,1.064,251,1.0
+031748ae,knowledge-update,Hybrid,0.18181818181818182,1.07,251,1.0
+031748ae,knowledge-update,Oracle,0.18181818181818182,0.743,123,1.0
+4d6b87c8,knowledge-update,No memory,0.0,0.441,0,0.0
+4d6b87c8,knowledge-update,BM25,1.0,0.988,251,1.0
+4d6b87c8,knowledge-update,Hybrid,1.0,1.026,251,1.0
+4d6b87c8,knowledge-update,Oracle,1.0,0.676,109,1.0
+0f05491a,knowledge-update,No memory,0.0,0.413,0,0.0
+0f05491a,knowledge-update,BM25,0.0,1.058,244,0.0
+0f05491a,knowledge-update,Hybrid,0.0,1.056,244,0.0
+0f05491a,knowledge-update,Oracle,0.0,0.679,89,1.0
+08e075c7,knowledge-update,No memory,0.0,0.45,0,0.0
+08e075c7,knowledge-update,BM25,1.0,1.214,251,1.0
+08e075c7,knowledge-update,Hybrid,0.5,1.131,251,1.0
+08e075c7,knowledge-update,Oracle,1.0,0.727,133,1.0
+f9e8c073,knowledge-update,No memory,0.0,0.439,0,0.0
+f9e8c073,knowledge-update,BM25,1.0,1.259,251,1.0
+f9e8c073,knowledge-update,Hybrid,0.0,1.083,251,1.0
+f9e8c073,knowledge-update,Oracle,1.0,0.694,151,1.0
+41698283,knowledge-update,No memory,0.4,0.61,0,0.0
+41698283,knowledge-update,BM25,0.3333333333333333,1.35,251,1.0
+41698283,knowledge-update,Hybrid,0.3333333333333333,1.302,251,1.0
+41698283,knowledge-update,Oracle,1.0,0.94,127,1.0
+2698e78f,knowledge-update,No memory,1.0,0.373,0,0.0
+2698e78f,knowledge-update,BM25,1.0,1.267,251,1.0
+2698e78f,knowledge-update,Hybrid,0.4,1.335,250,1.0
+2698e78f,knowledge-update,Oracle,1.0,0.714,131,1.0
+b6019101,knowledge-update,No memory,0.0,0.274,0,0.0
+b6019101,knowledge-update,BM25,0.0,1.28,251,1.0
+b6019101,knowledge-update,Hybrid,1.0,1.065,251,1.0
+b6019101,knowledge-update,Oracle,0.5,0.745,108,1.0
+45dc21b6,knowledge-update,No memory,0.0,0.852,0,0.0
+45dc21b6,knowledge-update,BM25,1.0,1.044,251,1.0
+45dc21b6,knowledge-update,Hybrid,1.0,1.047,251,1.0
+45dc21b6,knowledge-update,Oracle,1.0,0.519,100,1.0
+5a4f22c0,knowledge-update,No memory,0.0,0.482,0,0.0
+5a4f22c0,knowledge-update,BM25,1.0,1.264,251,1.0
+5a4f22c0,knowledge-update,Hybrid,1.0,1.165,251,1.0
+5a4f22c0,knowledge-update,Oracle,1.0,0.941,133,1.0
+6071bd76,knowledge-update,No memory,0.16666666666666669,0.376,0,0.0
+6071bd76,knowledge-update,BM25,0.16666666666666669,1.087,251,1.0
+6071bd76,knowledge-update,Hybrid,0.16666666666666669,1.184,251,1.0
+6071bd76,knowledge-update,Oracle,0.16666666666666669,0.883,130,1.0
+e493bb7c,knowledge-update,No memory,0.0,0.416,0,0.0
+e493bb7c,knowledge-update,BM25,0.0,1.273,251,1.0
+e493bb7c,knowledge-update,Hybrid,0.0,1.129,251,1.0
+e493bb7c,knowledge-update,Oracle,0.0,0.953,177,1.0
+618f13b2,knowledge-update,No memory,0.0,0.772,0,0.0
+618f13b2,knowledge-update,BM25,0.0,1.045,251,1.0
+618f13b2,knowledge-update,Hybrid,0.0,1.052,251,1.0
+618f13b2,knowledge-update,Oracle,0.0,0.741,136,1.0
+72e3ee87,knowledge-update,No memory,0.0,0.441,0,0.0
+72e3ee87,knowledge-update,BM25,0.6666666666666666,1.21,251,1.0
+72e3ee87,knowledge-update,Hybrid,0.6666666666666666,1.362,251,1.0
+72e3ee87,knowledge-update,Oracle,1.0,0.777,95,1.0
+c4ea545c,knowledge-update,No memory,1.0,0.426,0,0.0
+c4ea545c,knowledge-update,BM25,1.0,1.243,251,1.0
+c4ea545c,knowledge-update,Hybrid,1.0,1.379,251,1.0
+c4ea545c,knowledge-update,Oracle,1.0,0.658,78,1.0
+01493427,knowledge-update,No memory,0.0,0.499,0,0.0
+01493427,knowledge-update,BM25,1.0,1.17,251,1.0
+01493427,knowledge-update,Hybrid,1.0,1.026,251,1.0
+01493427,knowledge-update,Oracle,1.0,0.635,123,1.0
+6a27ffc2,knowledge-update,No memory,0.0,0.421,0,0.0
+6a27ffc2,knowledge-update,BM25,0.0,1.106,251,1.0
+6a27ffc2,knowledge-update,Hybrid,0.0,1.097,251,1.0
+6a27ffc2,knowledge-update,Oracle,0.0,0.669,101,1.0
+2133c1b5,knowledge-update,No memory,0.0,0.584,0,0.0
+2133c1b5,knowledge-update,BM25,1.0,1.161,251,1.0
+2133c1b5,knowledge-update,Hybrid,1.0,1.227,251,1.0
+2133c1b5,knowledge-update,Oracle,1.0,0.694,98,1.0
+18bc8abd,knowledge-update,No memory,0.0,0.505,0,0.0
+18bc8abd,knowledge-update,BM25,1.0,1.273,251,1.0
+18bc8abd,knowledge-update,Hybrid,1.0,1.409,251,1.0
+18bc8abd,knowledge-update,Oracle,1.0,0.871,113,1.0
+db467c8c,knowledge-update,No memory,0.0,0.622,0,0.0
+db467c8c,knowledge-update,BM25,0.0,1.424,251,0.0
+db467c8c,knowledge-update,Hybrid,0.5,1.104,251,1.0
+db467c8c,knowledge-update,Oracle,1.0,0.75,119,1.0
+7a87bd0c,knowledge-update,No memory,0.0,1.143,0,0.0
+7a87bd0c,knowledge-update,BM25,0.5,1.11,249,0.0
+7a87bd0c,knowledge-update,Hybrid,0.5,0.97,249,0.0
+7a87bd0c,knowledge-update,Oracle,1.0,0.672,109,1.0
+e61a7584,knowledge-update,No memory,0.0,0.423,0,0.0
+e61a7584,knowledge-update,BM25,0.0,1.274,251,0.0
+e61a7584,knowledge-update,Hybrid,1.0,1.145,251,1.0
+e61a7584,knowledge-update,Oracle,1.0,0.725,114,1.0
+1cea1afa,knowledge-update,No memory,0.0,0.395,0,0.0
+1cea1afa,knowledge-update,BM25,0.6666666666666666,1.148,251,0.0
+1cea1afa,knowledge-update,Hybrid,0.6666666666666666,1.186,251,0.0
+1cea1afa,knowledge-update,Oracle,1.0,0.609,102,1.0
+ed4ddc30,knowledge-update,No memory,0.0,0.425,0,0.0
+ed4ddc30,knowledge-update,BM25,0.6666666666666666,1.136,251,1.0
+ed4ddc30,knowledge-update,Hybrid,0.6666666666666666,1.091,251,1.0
+ed4ddc30,knowledge-update,Oracle,0.0,0.678,111,1.0
+8fb83627,knowledge-update,No memory,0.0,0.5,0,0.0
+8fb83627,knowledge-update,BM25,0.0,1.602,251,0.0
+8fb83627,knowledge-update,Hybrid,0.0,1.638,251,0.0
+8fb83627,knowledge-update,Oracle,0.0,1.519,133,1.0
+b01defab,knowledge-update,No memory,1.0,0.337,0,0.0
+b01defab,knowledge-update,BM25,1.0,1.139,251,1.0
+b01defab,knowledge-update,Hybrid,1.0,1.069,251,0.0
+b01defab,knowledge-update,Oracle,1.0,0.748,125,1.0
+22d2cb42,knowledge-update,No memory,0.15384615384615385,0.904,0,0.0
+22d2cb42,knowledge-update,BM25,0.0,1.15,251,0.0
+22d2cb42,knowledge-update,Hybrid,0.8000000000000002,1.288,251,0.0
+22d2cb42,knowledge-update,Oracle,0.5714285714285715,0.49,32,1.0
+0e4e4c46,knowledge-update,No memory,0.0,0.418,0,0.0
+0e4e4c46,knowledge-update,BM25,1.0,1.273,251,1.0
+0e4e4c46,knowledge-update,Hybrid,1.0,1.258,251,1.0
+0e4e4c46,knowledge-update,Oracle,1.0,0.86,118,1.0
+4b24c848,knowledge-update,No memory,0.0,0.46,0,0.0
+4b24c848,knowledge-update,BM25,1.0,1.237,251,1.0
+4b24c848,knowledge-update,Hybrid,1.0,1.335,251,1.0
+4b24c848,knowledge-update,Oracle,1.0,0.604,83,1.0
+7e974930,knowledge-update,No memory,0.0,0.376,0,0.0
+7e974930,knowledge-update,BM25,1.0,1.292,251,1.0
+7e974930,knowledge-update,Hybrid,1.0,1.244,251,1.0
+7e974930,knowledge-update,Oracle,1.0,0.674,91,1.0
+603deb26,knowledge-update,No memory,0.0,1.072,0,0.0
+603deb26,knowledge-update,BM25,0.6666666666666666,1.192,251,1.0
+603deb26,knowledge-update,Hybrid,0.6666666666666666,1.377,251,1.0
+603deb26,knowledge-update,Oracle,0.6666666666666666,0.944,152,1.0
+59524333,knowledge-update,No memory,0.22222222222222224,0.766,0,0.0
+59524333,knowledge-update,BM25,0.5,1.259,251,1.0
+59524333,knowledge-update,Hybrid,1.0,1.338,251,1.0
+59524333,knowledge-update,Oracle,1.0,0.764,85,1.0
+5831f84d,knowledge-update,No memory,0.0,0.443,0,0.0
+5831f84d,knowledge-update,BM25,0.4,1.524,251,1.0
+5831f84d,knowledge-update,Hybrid,0.4,1.423,251,1.0
+5831f84d,knowledge-update,Oracle,1.0,0.64,99,1.0
+eace081b,knowledge-update,No memory,0.0,0.337,0,0.0
+eace081b,knowledge-update,BM25,0.0,1.285,251,0.0
+eace081b,knowledge-update,Hybrid,1.0,1.399,251,0.0
+eace081b,knowledge-update,Oracle,1.0,0.68,21,1.0
+affe2881,knowledge-update,No memory,0.0,0.497,0,0.0
+affe2881,knowledge-update,BM25,0.0,1.085,251,1.0
+affe2881,knowledge-update,Hybrid,0.0,1.065,251,1.0
+affe2881,knowledge-update,Oracle,0.0,0.661,100,1.0
+50635ada,knowledge-update,No memory,0.0,0.626,0,0.0
+50635ada,knowledge-update,BM25,0.5,1.563,246,0.0
+50635ada,knowledge-update,Hybrid,0.5,1.652,246,0.0
+50635ada,knowledge-update,Oracle,1.0,0.698,78,1.0
+e66b632c,knowledge-update,No memory,0.0,0.663,0,0.0
+e66b632c,knowledge-update,BM25,0.5,1.326,251,1.0
+e66b632c,knowledge-update,Hybrid,0.5,1.245,251,1.0
+e66b632c,knowledge-update,Oracle,1.0,1.171,180,1.0
+0ddfec37,knowledge-update,No memory,0.0,0.499,0,0.0
+0ddfec37,knowledge-update,BM25,0.0,1.172,251,1.0
+0ddfec37,knowledge-update,Hybrid,0.0,1.106,251,1.0
+0ddfec37,knowledge-update,Oracle,0.0,0.67,125,1.0
+f685340e,knowledge-update,No memory,0.21428571428571427,0.732,0,0.0
+f685340e,knowledge-update,BM25,0.23076923076923078,1.372,251,1.0
+f685340e,knowledge-update,Hybrid,0.23076923076923078,1.206,251,1.0
+f685340e,knowledge-update,Oracle,0.23076923076923078,0.713,97,1.0
+cc5ded98,knowledge-update,No memory,0.16666666666666666,0.875,0,0.0
+cc5ded98,knowledge-update,BM25,0.8,1.144,251,0.0
+cc5ded98,knowledge-update,Hybrid,0.8,1.308,251,0.0
+cc5ded98,knowledge-update,Oracle,0.4,0.749,89,1.0
+dfde3500,knowledge-update,No memory,0.0,0.38,0,0.0
+dfde3500,knowledge-update,BM25,1.0,1.057,251,1.0
+dfde3500,knowledge-update,Hybrid,1.0,1.056,251,1.0
+dfde3500,knowledge-update,Oracle,1.0,0.547,76,1.0
+69fee5aa,knowledge-update,No memory,0.0,0.501,0,0.0
+69fee5aa,knowledge-update,BM25,0.0,1.134,251,1.0
+69fee5aa,knowledge-update,Hybrid,0.0,1.071,251,1.0
+69fee5aa,knowledge-update,Oracle,0.0,0.649,103,1.0
+7401057b,knowledge-update,No memory,0.0,0.461,0,0.0
+7401057b,knowledge-update,BM25,0.0,2.69,251,1.0
+7401057b,knowledge-update,Hybrid,0.0,2.744,251,0.0
+7401057b,knowledge-update,Oracle,1.0,0.614,93,1.0
+cf22b7bf,knowledge-update,No memory,0.28571428571428575,0.522,0,0.0
+cf22b7bf,knowledge-update,BM25,1.0,1.137,251,1.0
+cf22b7bf,knowledge-update,Hybrid,1.0,1.087,251,1.0
+cf22b7bf,knowledge-update,Oracle,1.0,0.819,183,1.0
+a2f3aa27,knowledge-update,No memory,0.0,0.364,0,0.0
+a2f3aa27,knowledge-update,BM25,0.0,1.144,251,0.0
+a2f3aa27,knowledge-update,Hybrid,0.0,1.187,251,0.0
+a2f3aa27,knowledge-update,Oracle,0.0,0.743,146,1.0
+c7dc5443,knowledge-update,No memory,0.0,0.521,0,0.0
+c7dc5443,knowledge-update,BM25,0.0,1.794,251,0.0
+c7dc5443,knowledge-update,Hybrid,0.0,1.723,251,0.0
+c7dc5443,knowledge-update,Oracle,0.0,0.736,103,1.0
+06db6396,knowledge-update,No memory,0.0,0.673,0,0.0
+06db6396,knowledge-update,BM25,0.0,1.123,251,1.0
+06db6396,knowledge-update,Hybrid,0.0,1.084,251,1.0
+06db6396,knowledge-update,Oracle,0.6666666666666666,0.646,99,1.0
+3ba21379,knowledge-update,No memory,0.0,0.415,0,0.0
+3ba21379,knowledge-update,BM25,1.0,1.303,251,0.0
+3ba21379,knowledge-update,Hybrid,1.0,1.314,251,0.0
+3ba21379,knowledge-update,Oracle,0.22222222222222224,0.914,75,1.0
+9bbe84a2,knowledge-update,No memory,0.0,0.909,0,0.0
+9bbe84a2,knowledge-update,BM25,0.28571428571428575,1.262,251,0.0
+9bbe84a2,knowledge-update,Hybrid,0.4,1.248,251,0.0
+9bbe84a2,knowledge-update,Oracle,0.6666666666666666,0.643,101,1.0
+10e09553,knowledge-update,No memory,0.0,0.55,0,0.0
+10e09553,knowledge-update,BM25,0.0,2.558,251,0.0
+10e09553,knowledge-update,Hybrid,0.0,1.384,251,0.0
+10e09553,knowledge-update,Oracle,0.5,0.881,109,1.0
+dad224aa,knowledge-update,No memory,0.25,0.686,0,0.0
+dad224aa,knowledge-update,BM25,0.5,1.319,251,0.0
+dad224aa,knowledge-update,Hybrid,0.5,1.208,251,0.0
+dad224aa,knowledge-update,Oracle,0.5,0.774,132,1.0
+ba61f0b9,knowledge-update,No memory,0.0,0.357,0,0.0
+ba61f0b9,knowledge-update,BM25,0.0,1.278,251,1.0
+ba61f0b9,knowledge-update,Hybrid,0.0,1.072,251,1.0
+ba61f0b9,knowledge-update,Oracle,0.6666666666666666,0.742,137,1.0
+42ec0761,knowledge-update,No memory,0.4,0.561,0,0.0
+42ec0761,knowledge-update,BM25,0.0,2.148,251,0.0
+42ec0761,knowledge-update,Hybrid,0.0,2.245,251,0.0
+42ec0761,knowledge-update,Oracle,1.0,0.629,103,1.0
+5c40ec5b,knowledge-update,No memory,0.0,0.328,0,0.0
+5c40ec5b,knowledge-update,BM25,0.4,1.092,251,1.0
+5c40ec5b,knowledge-update,Hybrid,0.4,1.078,250,1.0
+5c40ec5b,knowledge-update,Oracle,0.4,0.587,80,1.0
+c6853660,knowledge-update,No memory,0.0,0.336,0,0.0
+c6853660,knowledge-update,BM25,0.0,1.243,251,0.0
+c6853660,knowledge-update,Hybrid,0.0,1.342,251,1.0
+c6853660,knowledge-update,Oracle,0.0,0.69,103,1.0
+26bdc477,knowledge-update,No memory,0.0,0.532,0,0.0
+26bdc477,knowledge-update,BM25,0.0,1.973,251,1.0
+26bdc477,knowledge-update,Hybrid,0.0,1.979,251,1.0
+26bdc477,knowledge-update,Oracle,1.0,0.634,113,1.0
+0977f2af,knowledge-update,No memory,0.0,0.441,0,0.0
+0977f2af,knowledge-update,BM25,0.0,1.16,251,0.0
+0977f2af,knowledge-update,Hybrid,0.0,1.305,251,1.0
+0977f2af,knowledge-update,Oracle,1.0,0.617,68,1.0
+89941a94,knowledge-update,No memory,0.2857142857142857,0.395,0,0.0
+89941a94,knowledge-update,BM25,0.2857142857142857,1.045,251,1.0
+89941a94,knowledge-update,Hybrid,0.2857142857142857,1.173,251,1.0
+89941a94,knowledge-update,Oracle,0.2857142857142857,0.757,135,1.0
+07741c45,knowledge-update,No memory,0.4444444444444444,0.525,0,0.0
+07741c45,knowledge-update,BM25,0.2222222222222222,1.26,251,1.0
+07741c45,knowledge-update,Hybrid,0.0,1.114,251,1.0
+07741c45,knowledge-update,Oracle,0.2222222222222222,0.664,103,1.0
+7161e7e2,single-session-assistant,No memory,0.1818181818181818,0.886,0,0.0
+7161e7e2,single-session-assistant,BM25,0.6666666666666666,1.51,244,1.0
+7161e7e2,single-session-assistant,Hybrid,0.6666666666666666,1.536,244,1.0
+7161e7e2,single-session-assistant,Oracle,0.6666666666666666,1.569,244,1.0
+c4f10528,single-session-assistant,No memory,0.0,0.655,0,0.0
+c4f10528,single-session-assistant,BM25,0.0,2.194,251,0.0
+c4f10528,single-session-assistant,Hybrid,0.0,2.102,251,0.0
+c4f10528,single-session-assistant,Oracle,1.0,1.188,191,1.0
+89527b6b,single-session-assistant,No memory,0.0,0.379,0,0.0
+89527b6b,single-session-assistant,BM25,0.0,1.103,251,1.0
+89527b6b,single-session-assistant,Hybrid,0.0,1.124,251,1.0
+89527b6b,single-session-assistant,Oracle,0.0,1.17,251,1.0
+e9327a54,single-session-assistant,No memory,0.0,0.56,0,0.0
+e9327a54,single-session-assistant,BM25,0.5714285714285715,1.248,251,1.0
+e9327a54,single-session-assistant,Hybrid,0.5714285714285715,1.117,251,1.0
+e9327a54,single-session-assistant,Oracle,0.5714285714285715,1.145,251,1.0
+4c36ccef,single-session-assistant,No memory,0.0,0.652,0,0.0
+4c36ccef,single-session-assistant,BM25,1.0,1.292,251,1.0
+4c36ccef,single-session-assistant,Hybrid,1.0,1.346,251,1.0
+4c36ccef,single-session-assistant,Oracle,1.0,0.686,59,1.0
+6ae235be,single-session-assistant,No memory,0.0,1.099,0,0.0
+6ae235be,single-session-assistant,BM25,0.4,1.486,251,1.0
+6ae235be,single-session-assistant,Hybrid,0.4,1.591,251,1.0
+6ae235be,single-session-assistant,Oracle,0.4,1.423,251,1.0
+7e00a6cb,single-session-assistant,No memory,0.4,0.544,0,0.0
+7e00a6cb,single-session-assistant,BM25,1.0,1.41,251,1.0
+7e00a6cb,single-session-assistant,Hybrid,1.0,1.432,251,1.0
+7e00a6cb,single-session-assistant,Oracle,1.0,1.017,167,1.0
+1903aded,single-session-assistant,No memory,0.0,0.469,0,0.0
+1903aded,single-session-assistant,BM25,0.0,2.491,251,0.0
+1903aded,single-session-assistant,Hybrid,1.0,1.205,251,1.0
+1903aded,single-session-assistant,Oracle,1.0,0.632,61,1.0
+ceb54acb,single-session-assistant,No memory,0.11764705882352942,1.447,0,0.0
+ceb54acb,single-session-assistant,BM25,0.3076923076923077,1.283,251,1.0
+ceb54acb,single-session-assistant,Hybrid,0.3076923076923077,1.277,251,1.0
+ceb54acb,single-session-assistant,Oracle,0.9,1.783,118,1.0
+f523d9fe,single-session-assistant,No memory,0.0,0.677,0,0.0
+f523d9fe,single-session-assistant,BM25,0.8,1.397,251,1.0
+f523d9fe,single-session-assistant,Hybrid,0.8,1.488,251,1.0
+f523d9fe,single-session-assistant,Oracle,0.8,0.828,66,1.0
+0e5e2d1a,single-session-assistant,No memory,0.0,0.636,0,0.0
+0e5e2d1a,single-session-assistant,BM25,0.6666666666666666,1.086,251,1.0
+0e5e2d1a,single-session-assistant,Hybrid,1.0,1.219,251,1.0
+0e5e2d1a,single-session-assistant,Oracle,0.6666666666666666,0.865,188,1.0
+fea54f57,single-session-assistant,No memory,0.0,0.615,0,0.0
+fea54f57,single-session-assistant,BM25,1.0,1.096,251,1.0
+fea54f57,single-session-assistant,Hybrid,1.0,1.163,251,1.0
+fea54f57,single-session-assistant,Oracle,1.0,1.06,206,1.0
+cc539528,single-session-assistant,No memory,0.23529411764705885,1.099,0,0.0
+cc539528,single-session-assistant,BM25,0.5333333333333333,1.519,251,1.0
+cc539528,single-session-assistant,Hybrid,0.15384615384615385,1.605,251,0.0
+cc539528,single-session-assistant,Oracle,0.5333333333333333,1.3,197,1.0
+dc439ea3,single-session-assistant,No memory,0.0,0.696,0,0.0
+dc439ea3,single-session-assistant,BM25,1.0,1.194,251,0.0
+dc439ea3,single-session-assistant,Hybrid,1.0,1.237,251,0.0
+dc439ea3,single-session-assistant,Oracle,0.0,0.782,27,1.0
+18dcd5a5,single-session-assistant,No memory,0.0,0.765,0,0.0
+18dcd5a5,single-session-assistant,BM25,1.0,1.145,251,1.0
+18dcd5a5,single-session-assistant,Hybrid,1.0,1.187,251,1.0
+18dcd5a5,single-session-assistant,Oracle,1.0,1.128,251,1.0
+488d3006,single-session-assistant,No memory,0.0,0.732,0,0.0
+488d3006,single-session-assistant,BM25,0.6666666666666666,1.394,251,1.0
+488d3006,single-session-assistant,Hybrid,0.6666666666666666,1.215,251,1.0
+488d3006,single-session-assistant,Oracle,0.6666666666666666,0.946,149,1.0
+58470ed2,single-session-assistant,No memory,0.32,0.951,0,0.0
+58470ed2,single-session-assistant,BM25,0.9142857142857143,2.707,251,1.0
+58470ed2,single-session-assistant,Hybrid,0.9142857142857143,2.412,251,1.0
+58470ed2,single-session-assistant,Oracle,0.9142857142857143,2.477,251,1.0
+8cf51dda,single-session-assistant,No memory,0.4864864864864865,1.52,0,0.0
+8cf51dda,single-session-assistant,BM25,0.6153846153846155,2.94,251,1.0
+8cf51dda,single-session-assistant,Hybrid,0.6153846153846155,3.06,251,1.0
+8cf51dda,single-session-assistant,Oracle,0.65,2.473,251,1.0
+1d4da289,single-session-assistant,No memory,0.34782608695652173,1.081,0,0.0
+1d4da289,single-session-assistant,BM25,0.6,1.843,251,1.0
+1d4da289,single-session-assistant,Hybrid,0.6,1.758,251,1.0
+1d4da289,single-session-assistant,Oracle,0.6,1.537,194,1.0
+8464fc84,single-session-assistant,No memory,0.0,0.939,0,0.0
+8464fc84,single-session-assistant,BM25,1.0,1.476,251,1.0
+8464fc84,single-session-assistant,Hybrid,1.0,1.436,251,1.0
+8464fc84,single-session-assistant,Oracle,1.0,0.851,96,1.0
+8aef76bc,single-session-assistant,No memory,0.0,0.637,0,0.0
+8aef76bc,single-session-assistant,BM25,0.5714285714285715,1.366,251,1.0
+8aef76bc,single-session-assistant,Hybrid,0.5714285714285715,1.297,251,1.0
+8aef76bc,single-session-assistant,Oracle,0.5714285714285715,1.114,212,1.0
+71a3fd6b,single-session-assistant,No memory,0.0,0.986,0,0.0
+71a3fd6b,single-session-assistant,BM25,1.0,1.938,251,1.0
+71a3fd6b,single-session-assistant,Hybrid,1.0,1.829,251,1.0
+71a3fd6b,single-session-assistant,Oracle,1.0,1.185,36,1.0
+2bf43736,single-session-assistant,No memory,0.1818181818181818,0.628,0,0.0
+2bf43736,single-session-assistant,BM25,0.7142857142857143,1.26,251,1.0
+2bf43736,single-session-assistant,Hybrid,0.7142857142857143,1.373,251,1.0
+2bf43736,single-session-assistant,Oracle,0.7142857142857143,0.923,103,1.0
+70b3e69b,single-session-assistant,No memory,0.0,0.974,0,0.0
+70b3e69b,single-session-assistant,BM25,0.4,1.7,251,1.0
+70b3e69b,single-session-assistant,Hybrid,0.4,1.564,251,1.0
+70b3e69b,single-session-assistant,Oracle,0.4,1.55,251,1.0
+8752c811,single-session-assistant,No memory,0.0,0.546,0,0.0
+8752c811,single-session-assistant,BM25,0.0,2.007,251,1.0
+8752c811,single-session-assistant,Hybrid,0.0,1.859,251,1.0
+8752c811,single-session-assistant,Oracle,0.33333333333333337,1.849,251,1.0
+3249768e,single-session-assistant,No memory,0.0,0.424,0,0.0
+3249768e,single-session-assistant,BM25,0.0,1.342,251,1.0
+3249768e,single-session-assistant,Hybrid,0.0,1.35,251,1.0
+3249768e,single-session-assistant,Oracle,1.0,1.184,217,1.0
+1b9b7252,single-session-assistant,No memory,0.0,0.664,0,0.0
+1b9b7252,single-session-assistant,BM25,1.0,1.285,251,1.0
+1b9b7252,single-session-assistant,Hybrid,1.0,1.499,251,1.0
+1b9b7252,single-session-assistant,Oracle,1.0,0.968,139,1.0
+1568498a,single-session-assistant,No memory,0.0,0.646,0,0.0
+1568498a,single-session-assistant,BM25,0.0,2.997,251,0.0
+1568498a,single-session-assistant,Hybrid,0.0,2.692,251,0.0
+1568498a,single-session-assistant,Oracle,1.0,0.57,7,1.0
+6222b6eb,single-session-assistant,No memory,0.25,0.479,0,0.0
+6222b6eb,single-session-assistant,BM25,0.25,1.263,251,0.0
+6222b6eb,single-session-assistant,Hybrid,0.25,1.297,251,0.0
+6222b6eb,single-session-assistant,Oracle,0.1111111111111111,2.171,231,1.0
+e8a79c70,single-session-assistant,No memory,0.5,0.44,0,0.0
+e8a79c70,single-session-assistant,BM25,0.0,1.723,251,0.0
+e8a79c70,single-session-assistant,Hybrid,0.0,1.763,251,0.0
+e8a79c70,single-session-assistant,Oracle,1.0,1.228,211,1.0
+d596882b,single-session-assistant,No memory,0.0,0.638,0,0.0
+d596882b,single-session-assistant,BM25,1.0,1.408,251,1.0
+d596882b,single-session-assistant,Hybrid,1.0,1.274,251,1.0
+d596882b,single-session-assistant,Oracle,1.0,0.978,172,1.0
+e3fc4d6e,single-session-assistant,No memory,0.15384615384615383,1.321,0,0.0
+e3fc4d6e,single-session-assistant,BM25,1.0,1.537,251,1.0
+e3fc4d6e,single-session-assistant,Hybrid,1.0,1.58,251,1.0
+e3fc4d6e,single-session-assistant,Oracle,1.0,1.297,181,1.0
+51b23612,single-session-assistant,No memory,0.0,0.691,0,0.0
+51b23612,single-session-assistant,BM25,0.0,1.565,251,1.0
+51b23612,single-session-assistant,Hybrid,0.0,1.504,251,1.0
+51b23612,single-session-assistant,Oracle,0.0,1.566,251,1.0
+3e321797,single-session-assistant,No memory,0.0,0.475,0,0.0
+3e321797,single-session-assistant,BM25,1.0,1.158,251,1.0
+3e321797,single-session-assistant,Hybrid,1.0,1.181,246,1.0
+3e321797,single-session-assistant,Oracle,1.0,1.085,233,1.0
+e982271f,single-session-assistant,No memory,0.0,0.454,0,0.0
+e982271f,single-session-assistant,BM25,1.0,1.102,251,1.0
+e982271f,single-session-assistant,Hybrid,1.0,1.158,251,1.0
+e982271f,single-session-assistant,Oracle,1.0,0.655,92,1.0
+352ab8bd,single-session-assistant,No memory,0.0,0.399,0,0.0
+352ab8bd,single-session-assistant,BM25,0.13333333333333333,1.228,251,1.0
+352ab8bd,single-session-assistant,Hybrid,0.0,1.348,251,0.0
+352ab8bd,single-session-assistant,Oracle,0.13333333333333333,0.84,157,1.0
+fca762bc,single-session-assistant,No memory,0.0,1.655,0,0.0
+fca762bc,single-session-assistant,BM25,1.0,1.287,251,1.0
+fca762bc,single-session-assistant,Hybrid,1.0,1.207,251,1.0
+fca762bc,single-session-assistant,Oracle,1.0,0.823,127,1.0
+7a8d0b71,single-session-assistant,No memory,0.0,0.365,0,0.0
+7a8d0b71,single-session-assistant,BM25,0.0,1.044,251,1.0
+7a8d0b71,single-session-assistant,Hybrid,0.0,1.021,251,1.0
+7a8d0b71,single-session-assistant,Oracle,0.0,0.982,251,1.0
+a40e080f,single-session-assistant,No memory,0.0,1.243,0,0.0
+a40e080f,single-session-assistant,BM25,1.0,1.379,251,1.0
+a40e080f,single-session-assistant,Hybrid,1.0,1.445,251,1.0
+a40e080f,single-session-assistant,Oracle,1.0,1.047,178,1.0
+8b9d4367,single-session-assistant,No memory,0.0,1.748,0,0.0
+8b9d4367,single-session-assistant,BM25,1.0,1.262,245,1.0
+8b9d4367,single-session-assistant,Hybrid,1.0,1.227,245,1.0
+8b9d4367,single-session-assistant,Oracle,1.0,1.253,245,1.0
+5809eb10,single-session-assistant,No memory,0.0,0.357,0,0.0
+5809eb10,single-session-assistant,BM25,1.0,0.929,251,1.0
+5809eb10,single-session-assistant,Hybrid,1.0,0.996,251,1.0
+5809eb10,single-session-assistant,Oracle,1.0,0.953,251,1.0
+41275add,single-session-assistant,No memory,0.19047619047619044,0.669,0,0.0
+41275add,single-session-assistant,BM25,0.7142857142857142,2.489,251,1.0
+41275add,single-session-assistant,Hybrid,0.7142857142857142,2.541,251,1.0
+41275add,single-session-assistant,Oracle,0.689655172413793,1.962,127,1.0
+4388e9dd,single-session-assistant,No memory,0.0,0.487,0,0.0
+4388e9dd,single-session-assistant,BM25,0.7272727272727273,1.482,251,1.0
+4388e9dd,single-session-assistant,Hybrid,0.7272727272727273,1.554,251,1.0
+4388e9dd,single-session-assistant,Oracle,0.7272727272727273,1.571,251,1.0
+4baee567,single-session-assistant,No memory,0.0,0.376,0,0.0
+4baee567,single-session-assistant,BM25,0.4,1.09,245,1.0
+4baee567,single-session-assistant,Hybrid,0.4,1.148,245,1.0
+4baee567,single-session-assistant,Oracle,0.2,0.598,75,1.0
+561fabcd,single-session-assistant,No memory,0.0,0.757,0,0.0
+561fabcd,single-session-assistant,BM25,0.0,1.598,251,0.0
+561fabcd,single-session-assistant,Hybrid,0.0,1.471,251,0.0
+561fabcd,single-session-assistant,Oracle,1.0,0.688,50,1.0
+b759caee,single-session-assistant,No memory,0.0,1.411,0,0.0
+b759caee,single-session-assistant,BM25,0.0,1.203,251,1.0
+b759caee,single-session-assistant,Hybrid,0.0,1.155,251,1.0
+b759caee,single-session-assistant,Oracle,0.0,1.137,251,1.0
+ac031881,single-session-assistant,No memory,0.0,0.643,0,0.0
+ac031881,single-session-assistant,BM25,0.2857142857142857,1.115,251,1.0
+ac031881,single-session-assistant,Hybrid,0.2857142857142857,1.18,251,1.0
+ac031881,single-session-assistant,Oracle,0.2,1.078,73,1.0
+28bcfaac,single-session-assistant,No memory,0.0,0.959,0,0.0
+28bcfaac,single-session-assistant,BM25,1.0,1.434,251,1.0
+28bcfaac,single-session-assistant,Hybrid,1.0,1.507,251,1.0
+28bcfaac,single-session-assistant,Oracle,1.0,1.088,164,1.0
+16c90bf4,single-session-assistant,No memory,0.16666666666666666,0.646,0,0.0
+16c90bf4,single-session-assistant,BM25,0.42857142857142855,1.831,251,1.0
+16c90bf4,single-session-assistant,Hybrid,0.42857142857142855,1.898,251,1.0
+16c90bf4,single-session-assistant,Oracle,0.42857142857142855,1.249,90,1.0
+c8f1aeed,single-session-assistant,No memory,1.0,0.398,0,0.0
+c8f1aeed,single-session-assistant,BM25,1.0,1.173,251,1.0
+c8f1aeed,single-session-assistant,Hybrid,1.0,1.122,251,1.0
+c8f1aeed,single-session-assistant,Oracle,1.0,1.156,251,1.0
+eaca4986,single-session-assistant,No memory,0.5882352941176471,1.081,0,0.0
+eaca4986,single-session-assistant,BM25,0.0,1.212,244,0.0
+eaca4986,single-session-assistant,Hybrid,0.631578947368421,1.329,251,0.0
+eaca4986,single-session-assistant,Oracle,1.0,1.564,251,1.0
+c7cf7dfd,single-session-assistant,No memory,0.0,0.805,0,0.0
+c7cf7dfd,single-session-assistant,BM25,1.0,1.293,251,1.0
+c7cf7dfd,single-session-assistant,Hybrid,1.0,1.361,251,1.0
+c7cf7dfd,single-session-assistant,Oracle,1.0,1.276,198,1.0
+e48988bc,single-session-assistant,No memory,0.0,1.102,0,0.0
+e48988bc,single-session-assistant,BM25,1.0,1.249,251,1.0
+e48988bc,single-session-assistant,Hybrid,1.0,1.161,251,1.0
+e48988bc,single-session-assistant,Oracle,1.0,0.998,206,1.0
+1de5cff2,single-session-assistant,No memory,0.0,1.005,0,0.0
+1de5cff2,single-session-assistant,BM25,1.0,1.187,251,1.0
+1de5cff2,single-session-assistant,Hybrid,1.0,1.327,251,1.0
+1de5cff2,single-session-assistant,Oracle,1.0,1.075,195,1.0
+65240037,single-session-assistant,No memory,0.11764705882352941,0.646,0,0.0
+65240037,single-session-assistant,BM25,0.125,1.232,251,0.0
+65240037,single-session-assistant,Hybrid,0.125,1.201,251,0.0
+65240037,single-session-assistant,Oracle,0.23529411764705882,0.972,217,1.0
+778164c6,single-session-assistant,No memory,0.0,0.686,0,0.0
+778164c6,single-session-assistant,BM25,1.0,1.813,251,1.0
+778164c6,single-session-assistant,Hybrid,1.0,1.718,251,1.0
+778164c6,single-session-assistant,Oracle,0.0,0.9,142,1.0

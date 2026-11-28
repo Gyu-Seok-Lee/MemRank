@@ -1,0 +1,6 @@
+dataset,questions,granularity,variant,subset,n,mean diff,ci_low,ci_high
+LoCoMo,categories 1-4 (adversarial excluded),turn,+ profile,all,1536,0.028248243921274018,0.02274139181033217,0.033824838999726305
+LoCoMo,all questions,turn,+ profile,all,1982,0.00010815404385367012,-0.0036425256419676468,0.0038328931094850967
+LoCoMo,all questions,mixed,+ profile,all,1982,0.004723772161764636,0.0019181767448230378,0.007481989143908596
+LoCoMo,categories 1-4 (adversarial excluded),turn,+ recency,all,1536,-0.0012247178619660777,-0.002508125235413336,-4.199166472986385e-05
+LoCoMo,adversarial only,turn,+ profile,all,446,-0.20165486887319264,-0.22748360262235207,-0.17623985879024573

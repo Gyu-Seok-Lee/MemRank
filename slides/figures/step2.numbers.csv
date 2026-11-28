@@ -1,0 +1,30 @@
+location,shown,source,key,column,format,script
+fig:step2,1,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,2,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,3,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,4,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,5,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 4, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,6,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""BM25"", 5, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,9,results/evidence_ranks_full.csv,"{""qid"": ""conv-47-q127"", ""method"": ""BM25"", ""uid"": ""D24:4""}",rank,int,scripts/full_rankings.py
+fig:step2,1,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,2,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,3,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,4,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,5,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 4, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,6,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""MiniLM"", 5, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,5,results/evidence_ranks_full.csv,"{""qid"": ""conv-47-q127"", ""method"": ""MiniLM"", ""uid"": ""D24:4""}",rank,int,scripts/full_rankings.py
+fig:step2,1,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 0, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,2,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 1, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,3,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 2, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,4,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 3, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,5,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 4, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,6,results/slide_examples.json,"[""conv-47-q127"", ""top6"", ""Hybrid"", 5, ""rank""]",,text,scripts/slide_numbers.py
+fig:step2,1,results/evidence_ranks_full.csv,"{""qid"": ""conv-47-q127"", ""method"": ""Hybrid"", ""uid"": ""D24:4""}",rank,int,scripts/full_rankings.py
+fig:step2,"1,982",results/slide_numbers.csv,"{""key"": ""comp_questions""}",value,int,scripts/slide_numbers.py
+fig:step2,10,design,top-10 cutoff of the complementarity count,,design,
+fig:step2,515,results/slide_numbers.csv,"{""key"": ""comp_bm25_only_hybrid""}",value,int,scripts/slide_numbers.py
+fig:step2,547,results/slide_numbers.csv,"{""key"": ""comp_bm25_only""}",value,int,scripts/slide_numbers.py
+fig:step2,100,results/slide_numbers.csv,"{""key"": ""comp_minilm_only_hybrid""}",value,int,scripts/slide_numbers.py
+fig:step2,193,results/slide_numbers.csv,"{""key"": ""comp_minilm_only""}",value,int,scripts/slide_numbers.py
+fig:step2,27,results/slide_numbers.csv,"{""key"": ""comp_neither_hybrid""}",value,int,scripts/slide_numbers.py
+fig:step2,423,results/slide_numbers.csv,"{""key"": ""comp_neither""}",value,int,scripts/slide_numbers.py

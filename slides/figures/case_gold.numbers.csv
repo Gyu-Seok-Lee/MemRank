@@ -1,0 +1,13 @@
+location,shown,source,key,column,format,script
+fig:case_gold,.67,results/slide_numbers.csv,"{""key"": ""q40_f1_gold""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,92,results/slide_numbers.csv,"{""key"": ""gold_multihop_n_flan-t5-large""}",value,int,scripts/slide_numbers.py
+fig:case_gold,.45,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_flan-t5-large""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,25%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_flan-t5-large""}",value,pct0,scripts/slide_numbers.py
+fig:case_gold,.41,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_Llama-3.2-1B-Instruct""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,29%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_Llama-3.2-1B-Instruct""}",value,pct0,scripts/slide_numbers.py
+fig:case_gold,.56,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_Llama-3.2-3B-Instruct""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,52%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_Llama-3.2-3B-Instruct""}",value,pct0,scripts/slide_numbers.py
+fig:case_gold,.56,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_Meta-Llama-3-8B-Instruct""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,53%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_Meta-Llama-3-8B-Instruct""}",value,pct0,scripts/slide_numbers.py
+fig:case_gold,.56,results/slide_numbers.csv,"{""key"": ""gold_multihop_f1_Qwen2.5-7B-Instruct""}",value,p2,scripts/slide_numbers.py
+fig:case_gold,52%,results/slide_numbers.csv,"{""key"": ""gold_multihop_judge_Qwen2.5-7B-Instruct""}",value,pct0,scripts/slide_numbers.py

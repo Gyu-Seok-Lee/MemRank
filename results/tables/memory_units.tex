@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lccccc c}
+\toprule
+ & \multicolumn{4}{c}{F1 by question type} & & \\
+\cmidrule(lr){2-5}
+Memory units & Multi-hop & Temporal & Open-dom. & Single-hop & All F1 & Words \\
+\midrule
+\textit{No memory} & \textcolor{gray}{0.099} & \textcolor{gray}{0.051} & \textcolor{gray}{0.210} & \textcolor{gray}{0.110} & \textcolor{gray}{0.102} & 0 \\
+\midrule
+Turns (top 5) & 0.250 & 0.225 & \underline{0.239} & 0.506 & 0.384 & 152 \\
+Facts & \textbf{0.312} & \underline{0.300} & 0.214 & 0.501 & 0.407 & 151 \\
+Session summaries & 0.182 & \textbf{0.315} & 0.228 & 0.313 & 0.284 & 152 \\
+Turns + facts & \underline{0.292} & 0.247 & 0.222 & \textbf{0.583} & \textbf{0.438}$^\dagger$ & 151 \\
+Turns + facts + summaries (ours) & 0.286 & 0.249 & 0.234 & \underline{0.577} & \underline{0.434}$^\dagger$ & 152 \\
+Turns + profile signal & 0.254 & 0.225 & \textbf{0.243} & 0.512 & 0.389 & 152 \\
+\midrule
+\textit{Gold evidence turns} & \textcolor{gray}{0.444} & \textcolor{gray}{0.288} & \textcolor{gray}{0.342} & \textcolor{gray}{0.698} & \textcolor{gray}{0.545} & 59 \\
+\bottomrule
+\end{tabular}
+\caption{Answer F1 (Flan-T5-large) when the index holds different memory units, all ranked by the hybrid and cut to the same word budget as the top-5 hybrid turns; 1{,}536 answerable LoCoMo questions. Best in bold, second underlined. $^\dagger$: better than turns, paired permutation test (10{,}000 sign flips), Holm over the five other rows, $p<0.05$. No sweep over budgets was run.}
+\label{tab:units}
+\end{table}

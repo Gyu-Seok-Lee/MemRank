@@ -1,0 +1,18 @@
+location,shown,source,key,column,format,script
+fig:cost,"1,536",results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Dense (glove)""}",queries,int,scripts/run_efficiency.py
+fig:cost,20,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Reader: Flan-T5-large, top-5 hybrid turns""}",queries,int,scripts/run_efficiency.py
+fig:cost,0.1,design,axis tick / design constant,,design,
+fig:cost,1,design,axis tick / design constant,,design,
+fig:cost,10,design,axis tick / design constant,,design,
+fig:cost,100,design,axis tick / design constant,,design,
+fig:cost,1000,design,axis tick / design constant,,design,
+fig:cost,0.05,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Dense (glove)""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,0.12,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""LSA""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,0.23,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""TF-IDF cosine""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,0.29,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""BM25""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,0.30,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""QL Dirichlet""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,1.04,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""BM25 + RM3""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,2.09,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Dense (minilm)""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,2.40,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Hybrid linear a=0.5 (BM25 + minilm)""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,2.46,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Hybrid RRF (BM25 + minilm)""}",ms / query,f2,scripts/run_efficiency.py
+fig:cost,"1,043",results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Reader: Flan-T5-large, top-5 hybrid turns""}",ms / query,int,scripts/run_efficiency.py

@@ -1,0 +1,74 @@
+location,shown,source,key,column,format,script
+fig:lambda_beta,0,design,axis tick / design constant,,design,
+fig:lambda_beta,0.05,design,axis tick / design constant,,design,
+fig:lambda_beta,0.1,design,axis tick / design constant,,design,
+fig:lambda_beta,0.2,design,axis tick / design constant,,design,
+fig:lambda_beta,0.3,design,axis tick / design constant,,design,
+fig:lambda_beta,0.5,design,axis tick / design constant,,design,
+fig:lambda_beta,0,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.009,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.018,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.026,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.028,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.026,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.0, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,0,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.009,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.015,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.023,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.026,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.023,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.05, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.005,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.005,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.012,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.020,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.022,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.019,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.1, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.018,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.008,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,0,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.009,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.011,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,+.008,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.2, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.034,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.024,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.016,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.008,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.007,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.008,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.3, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.081,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.0}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.072,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.05}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.065,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.1}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.059,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.2}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.057,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.3}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.057,results/tables/lambda_beta_turn_answerable.csv,"{""lam"": 0.5, ""beta"": 0.5}",delta_ndcg10,d3z,?
+fig:lambda_beta,−.08,design,axis tick / design constant,,design,
+fig:lambda_beta,−.04,design,axis tick / design constant,,design,
+fig:lambda_beta,+.03,design,axis tick / design constant,,design,
+fig:lambda_beta,.05,design,significance level,,design,
+fig:lambda_beta,95%,design,bootstrap interval level (scripts/signal_ci.py),,design,
+fig:lambda_beta,+.02,design,axis tick / design constant,,design,
+fig:lambda_beta,+.04,design,axis tick / design constant,,design,
+fig:lambda_beta,+.028,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",mean diff,d3,scripts/run_memory.py
+fig:lambda_beta,< .001,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py
+fig:lambda_beta,+.0227,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",ci_low,d4,scripts/signal_ci.py
+fig:lambda_beta,+.0338,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",ci_high,d4,scripts/signal_ci.py
+fig:lambda_beta,+.0001,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",mean diff,d4,scripts/run_memory.py
+fig:lambda_beta,.96,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py
+fig:lambda_beta,−.0036,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",ci_low,d4,scripts/signal_ci.py
+fig:lambda_beta,+.0038,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""all questions"", ""granularity"": ""turn"", ""variant"": ""+ profile""}",ci_high,d4,scripts/signal_ci.py
+fig:lambda_beta,+.005,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""mixed"", ""variant"": ""+ profile""}",mean diff,d3,scripts/run_memory.py
+fig:lambda_beta,.001,results/memory_significance.md,"{""questions"": ""all questions"", ""granularity"": ""mixed"", ""variant"": ""+ profile""}",p,pval,scripts/run_memory.py
+fig:lambda_beta,+.0019,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""all questions"", ""granularity"": ""mixed"", ""variant"": ""+ profile""}",ci_low,d4,scripts/signal_ci.py
+fig:lambda_beta,+.0075,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""all questions"", ""granularity"": ""mixed"", ""variant"": ""+ profile""}",ci_high,d4,scripts/signal_ci.py
+fig:lambda_beta,−.001,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ recency""}",mean diff,d3,scripts/run_memory.py
+fig:lambda_beta,.050,results/memory_significance.md,"{""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ recency""}",p,pval,scripts/run_memory.py
+fig:lambda_beta,−.0025,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ recency""}",ci_low,d4,scripts/signal_ci.py
+fig:lambda_beta,−.0000,results/signal_ci.csv,"{""dataset"": ""LoCoMo"", ""questions"": ""categories 1-4 (adversarial excluded)"", ""granularity"": ""turn"", ""variant"": ""+ recency""}",ci_high,d4,scripts/signal_ci.py
+fig:lambda_beta,+.001,results/longmemeval_signals.csv,"{""granularity"": ""turn"", ""metric"": ""NDCG@10"", ""signal"": ""recency""}",diff,d3,scripts/run_more_datasets.py
+fig:lambda_beta,.66,results/longmemeval_signals.csv,"{""granularity"": ""turn"", ""metric"": ""NDCG@10"", ""signal"": ""recency""}",p,pval,scripts/run_more_datasets.py
+fig:lambda_beta,+.007,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10"", ""signal"": ""recency""}",diff,d3,scripts/run_more_datasets.py
+fig:lambda_beta,.026,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10"", ""signal"": ""recency""}",p,pval,scripts/run_more_datasets.py
+fig:lambda_beta,+.019,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10 [temporal-reasoning, n=127]""}",diff,d3,scripts/run_more_datasets.py
+fig:lambda_beta,.010,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10 [temporal-reasoning, n=127]""}",p,pval,scripts/run_more_datasets.py
+fig:lambda_beta,−.0003,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10 [knowledge-update, n=72]""}",diff,d4,scripts/run_more_datasets.py
+fig:lambda_beta,1,results/longmemeval_signals.csv,"{""granularity"": ""session"", ""metric"": ""NDCG@10 [knowledge-update, n=72]""}",p,pval,scripts/run_more_datasets.py

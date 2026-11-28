@@ -1,0 +1,1026 @@
+uid,kind,owner,session,evidence,built_from_evidence,cos_to_question,cos_rank_all_units,x,y,text
+D1:1,turn,Maria,1,False,False,0.267,387,22.11635744607802,-4.446030079649848,Maria: Hey John! Long time no see! What's up?
+D1:2,turn,John,1,False,False,0.2271,540,9.490178374679312,-17.71013732721029,"John: Hey Maria! Good to see you. Just got back from a family road trip yesterday, it was fun! Anything exciting happeni"
+D1:3,turn,Maria,1,False,False,0.0139,1007,-28.57056003287179,-47.463662714156165,"Maria: Been busy volunteering at the homeless shelter and keeping fit. Just started doing aerial yoga, it's great. Have "
+D1:4,turn,John,1,False,False,0.2126,581,-17.317793886879226,20.683475725051878,"John: Woah, Maria, that sounds cool! I'm doing kickboxing and it's giving me so much energy."
+D1:5,turn,Maria,1,False,False,0.1178,846,-17.65051454521721,20.518912543587646,"Maria: Cool, John. Kickboxing is a perfect way to stay in shape and de-stress. Do you have any goals you're working towa"
+D1:6,turn,John,1,False,False,0.2318,518,-6.702102522452087,18.828512503401438,"John: Yeah Maria, I'm really hoping to get into local politics. I love helping the community and making it a better plac"
+D1:7,turn,Maria,1,False,False,0.2371,502,14.192451831813115,-19.031224997659287,"Maria: Woohoo, John! That's awesome! Any specific areas you want to tackle?"
+D1:8,turn,John,1,False,False,0.2432,482,14.922048474952758,47.14987306497838,John: I'm passionate about improving education and infrastructure in our community. Those are my main focuses.
+D1:9,turn,Maria,1,False,False,0.3037,259,15.075503704100768,-20.098387027789354,"Maria: Wow, John! It's great to hear that. Could you tell me what got you interested in those topics?"
+D1:10,turn,John,1,False,False,0.1747,700,17.799381478657832,52.01866235144885,"John: Growing up, I saw how lack of education and crumbling infrastructure affected my neighborhood. I don't want future"
+D1:11,turn,Maria,1,False,False,0.1369,792,7.7988332453863025,48.87860015557985,Maria: Looks good! How did the extra funding help with building the school?
+D1:12,turn,John,1,False,False,0.2063,605,20.792319305276155,49.32655783418574,"John: It enabled needed repairs and renovations, making the learning environment safer and more modern for students."
+D1:13,turn,Maria,1,False,False,0.1026,894,-19.357672181972656,24.45424451734112,"Maria: Wow John, it really made a difference for schools and students! It must have been great to be involved. What's yo"
+D1:14,turn,John,1,False,False,0.2469,466,15.554244478740875,40.3731113918109,"John: I'm gonna chat with local leaders and organizations, get support and gather ideas for my next move."
+D1:15,turn,Maria,1,False,False,0.1374,790,-6.565900638929873,19.483183802816477,"Maria: Sounds good, John. Let's get support and great ideas from local leaders and organizations. Keep me posted on how "
+D1:16,turn,John,1,False,False,0.283,325,16.64643350155189,2.4424556109533575,"John: Got it! Thanks, Maria. I definitely will."
+D2:1,turn,Maria,2,False,False,0.1286,822,-40.28481053872558,-14.10444322820152,"Maria: Hey John, been a few days since we chatted. In the meantime, I donated my old car to a homeless shelter I volunte"
+D2:2,turn,John,2,False,False,0.2411,489,8.718608063204762,-16.63606416810134,John: Hi Maria! It's been an interesting ride so far. I've been networking with some people to get their input.
+D2:3,turn,Maria,2,False,False,0.2531,443,17.493636612825195,-22.516995290774616,"Maria: That's awesome, John! Networking is great for gaining new perspectives and insights. Have you had any interesting"
+D2:4,turn,John,2,False,False,0.3224,187,14.135576405204098,46.26837098666387,John: I just talked to someone who shared some amazing stories. It really fired up my passion to make education better i
+D2:5,turn,Maria,2,False,False,0.1382,787,8.039389488593958,45.645294784103235,"Maria: Wow, John! Hearing that can really make an impact and get us fired up to make a difference. It's great to hear th"
+D2:6,turn,John,2,False,False,0.3244,179,30.075913222562804,1.7422676499956398,"John: Definitely, Maria. Investing in our future generations is key, giving them the right tools for success. It's the f"
+D2:7,turn,Maria,2,False,False,0.139,783,25.083425782022214,-10.607187758627273,"Maria: Yeah, John. It's amazing how even minor tweaks to the system can make a big difference for lots of people. I'm re"
+D2:8,turn,John,2,False,False,0.168,719,2.1409486548392684,2.5502257815702083,"John: Thanks, Maria. Your encouragement means a lot to me. It's true that with effort and support, we can make a real di"
+D2:9,turn,Maria,2,False,False,0.1645,731,3.565004513974154,-0.004032982090287651,"Maria: You got this, John! I believe in your power to make a positive difference. Your passion inspires me. Keep going -"
+D2:10,turn,John,2,False,False,0.3189,199,-15.464094066459065,1.1462499037329161,"John: Thanks a lot, Maria. Your help is really motivating and makes me more determined. Here's a pic of my family - they"
+D2:11,turn,Maria,2,False,False,0.2692,379,5.8756706893409385,-31.192388914547035,"Maria: Wow, John, that's a great pic! Your family looks so cheerful and loving. It's wonderful to have such a supportive"
+D2:12,turn,John,2,False,False,0.2533,441,4.33462304350006,0.7783357938119896,"John: Thanks, Maria. They really help me stay centered. They remind me why I'm so passionate about making a positive imp"
+D2:13,turn,Maria,2,False,False,0.169,717,-18.238728290664064,-19.760483967523864,Maria: Family's love really grounds us and gives us strength. Their support certainly boosts your motivation.
+D2:14,turn,John,2,False,False,0.3666,84,32.67013533483132,-10.480184133024892,"John: Yeah, they are my rock in tough times and always cheer me on. I'm really thankful for their love. Family time mean"
+D2:15,turn,Maria,2,False,False,0.228,533,-5.803379211956638,-40.54359829086082,"Maria: Wow, John, that playground looks cool! What kind of stuff do you and your family do there?"
+D2:16,turn,John,2,False,False,0.2186,562,-6.027244866727827,-40.515007437292496,"John: Thanks, Maria! We love climbing, sliding, and playing games. It's an awesome way to connect and have a blast. What"
+D2:17,turn,Maria,2,False,False,0.1114,865,-15.834939792283636,-23.982912268657916,"Maria: My fam's small, but I love spending time with the friends I have. We usually watch movies, hike, and have game ni"
+D2:18,turn,John,2,False,False,0.2925,295,6.614099841849511,-14.93989214637913,"John: Sounds nice, Maria! Spending time with loved ones is important."
+D2:19,turn,Maria,2,False,False,0.405,37,4.662327373562424,-9.720835112149786,"Maria: Definitely, John. They bring us joy, support, and a feeling of being part of something special. We should cherish"
+D2:20,turn,John,2,False,False,0.3284,174,4.6958278167936705,-18.15039754437421,"John: Yeah Maria, making memories with family is priceless! Life is so much more meaningful when we spend time together."
+D2:21,turn,Maria,2,False,False,0.2334,511,3.441384900605418,-17.71154971064343,"Maria: Woah, that's a nice pic, John! You all obviously had a blast at dinner. Nothing beats getting together with loved"
+D2:22,turn,John,2,False,False,0.2495,457,4.995575883798647,-15.8196221562174,"John: Thanks, Maria! Meal times are always fun. Good food, laughs, and chats help us stay close."
+D2:23,turn,Maria,2,False,False,0.2421,486,2.138107433701486,-17.254040945767038,"Maria: Yeah, John! It definitely builds a strong bond. Those shared meals really make life enjoyable and meaningful. Wha"
+D2:24,turn,John,2,False,False,0.1747,702,2.7931360627829096,-43.85442737170035,John: We made pizza! We had so much fun making them together. It was great picking out toppings and sharing a tasty meal
+D2:25,turn,Maria,2,False,False,0.1162,848,1.9188265006994967,-44.26082121522274,Maria: I can picture you all laughing and having a blast making your own pizzas - a great way to bond! I made some peach
+D2:26,turn,John,2,False,False,0.2701,375,8.378259314985595,-15.415615408366783,"John: Yeah Maria, it's awesome! We get our creative on and have a blast together."
+D2:27,turn,Maria,2,False,False,0.3516,120,5.802542156613163,-17.749089233281552,"Maria: Sure, John! It's those moments of creativity and laughter that bring us closer. Let's make happy memories with ou"
+D2:28,turn,John,2,False,False,0.2056,607,42.77596153512014,-2.13200144384308,"John:  Yep, let's keep making great memories with our loved ones and cherishing the time we have. I'm off to do some tae"
+D3:1,turn,John,3,False,False,0.2497,455,-5.188314636623213,-4.426410184376246,"John: Hey Maria, great to chat again! I joined a service-focused online group last week and it's been an emotional ride."
+D3:2,turn,Maria,3,False,False,0.2173,565,3.0552688603854596,13.088752344552878,"Maria: Wow, John! That's amazing news. It's great to see you finding such a supportive community that is making a differ"
+D3:3,turn,John,3,False,False,0.2146,570,-2.9429976436543503,-0.257912660062666,"John: Thanks, Maria! It's great to have a group of people with the same passion for serving. It's been really inspiring "
+D3:4,turn,Maria,3,False,False,0.104,886,11.986350013666042,-22.985257756692874,"Maria: That's great to hear! It's always inspiring to share thos things with like-minded individuals. By the way, have y"
+D3:5,turn,John,3,False,False,0.4008,46,7.321529943125617,31.99273537846768,John: We held some events and got to meet some people. We went to a homeless shelter to give out food and supplies. Seei
+D3:6,turn,Maria,3,False,False,0.1787,684,16.87237192672144,-17.614204184432847,"Maria: That sounds great, John. It's nice to see the difference you're making. Do you have any ideas for future projects"
+D3:7,turn,John,3,False,False,0.1857,665,19.972749229522673,43.42278320368905,"John: We're brainstorming some to help underserved communities get access to education, mentorship, job training, and re"
+D3:8,turn,Maria,3,False,False,0.2301,526,8.567697016089117,47.500550865527394,"Maria: That's great, John! Empowering individuals through education and mentorship is crucial for helping them reach the"
+D3:9,turn,John,3,False,False,0.2478,462,17.757820980447224,11.07853123344028,"John: Thanks, Maria! I'm really excited about them too. I believe that providing the right assistance and resources can "
+D3:10,turn,Maria,3,False,False,0.101,897,23.53595651432401,-9.848345224747451,"Maria: Yep John, a bit of support can make an amazing change. You're spot on about it, it really is powerful. Keep doing"
+D3:11,turn,John,3,False,False,0.1979,634,-4.964776026686788,25.45138849052746,"John: Thanks, Maria! I really appreciate your support, It means a lot to me. Especially after I failed the military apti"
+D3:12,turn,Maria,3,False,False,0.1817,677,12.261872592959596,-33.23091985954398,"Maria: No worries, John. I'm here for you and I got your back. Nature's beauty reminds me to slow down and enjoy the sma"
+D3:13,turn,John,3,False,False,0.3103,231,13.664526364255698,-40.64780278528487,John: That's a chill pic! Where did you find it?
+D3:14,turn,Maria,3,False,False,0.0731,956,-10.972559331398827,-32.86568448646122,"Maria: I took it at the beach last month. Watching the sunset was so peaceful, it made me feel connected to nature and a"
+D3:15,turn,John,3,False,False,0.254,437,6.679919442023479,-38.04890037446727,"John: Wow, nature can be so beautiful! It reminds me of the film camera I had as a kid, I took plenty of beach pics. Tha"
+D3:16,turn,Maria,3,False,False,0.2061,606,7.264247378561885,-25.566946400957807,"Maria: Glad you enjoyed it, John! It's amazing how beautiful it can be."
+D3:17,turn,John,3,False,False,0.2265,543,24.860075379079028,21.579407430310024,"John: Yeah, it does. It helps us remember the small joys, especially when life gets busy. [shares image: a photo of a gr"
+D4:1,turn,Maria,4,False,False,0.1963,642,-3.73918669700897,-4.351214775827626,"Maria: Hey John, great news - I'm now friends with one of my fellow volunteers! We both love helping others. How have yo"
+D4:2,turn,John,4,False,False,0.2335,510,32.422342031338395,13.548123332692882,"John: Hey Maria, I've been busy with work and family, but last week I had an unexpected incident on my way home. It remi"
+D4:3,turn,Maria,4,False,False,0.1727,705,24.497849619085482,7.988214806415477,"Maria: Oh John, that sounds tough. I'm glad you're alright. Life does throw us some surprises, doesn't it?
+
+ [shares ima"
+D4:4,turn,John,4,False,False,0.2704,372,21.796127638560495,9.048399441816555,"John: Thanks, Maria. This is a reminder to stay strong during tough times."
+D4:5,turn,Maria,4,False,False,0.1109,870,22.46595879653767,-25.047080178812113,"Maria: Yeah John, when stuff like that happens, it's good to tap into our own inner strength. How did you handle it?"
+D4:6,turn,John,4,False,False,0.3222,189,30.424515786670888,12.600518847989363,"John: I tried to stay calm and asked for assistance, which helped me handle the situation and make it back safely."
+D4:7,turn,Maria,4,False,False,0.1504,762,21.12275080206411,-24.780825006592373,"Maria: Hey, John that's awesome! You really showed your resilience and resourcefulness. How did you feel afterwards?"
+D4:8,turn,John,4,False,False,0.3002,272,22.93887533201683,10.366579970999064,John: I felt relieved and grateful to make it through without incident.
+D4:9,turn,Maria,4,False,False,0.0522,983,24.368957197373298,-16.11498034806125,"Maria: Yeah, it's tough. Appreciate what you've got. You got through it - stay strong. Are there any things you like to "
+D4:10,turn,John,4,False,False,0.262,409,12.836424685766374,-34.63762412688719,"John: Thanks, Maria! I like to just take a look at the sunset- it reminds me to enjoy the small things in life."
+D4:11,turn,Maria,4,False,False,0.0387,996,10.144294265473635,-42.3085720394061,"Maria: It's great to hear that you appreciate the beauty of sunsets! By the way, have there been any developments regard"
+D4:12,turn,John,4,False,False,0.2236,549,15.036568720701494,42.028237251713826,"John: I've been keeping busy since we last talked! I've been looking into local politics, talking to community leaders, "
+D4:13,turn,Maria,4,False,False,0.1854,667,-7.445730466904542,18.210269047708397,"Maria: Wow, John! Your dedication to our community is amazing. Keep up the great work! I've been taking some notes about"
+D4:14,turn,John,4,False,False,0.2517,450,6.559919652196792,10.974948792847385,"John: Thanks, Maria! You're super helpful. That gives me some new ideas and plans for our community!"
+D4:15,turn,Maria,4,False,False,0.2563,432,12.906758891431691,-0.6893093311904126,"Maria: Glad I could help, John. What's up next for you?"
+D4:16,turn,John,4,False,False,0.1957,643,18.051076153876704,48.74882266916319,"John: Next week I have a community meeting coming up, we'll be discussing education and infrastructure upgrades."
+D4:17,turn,Maria,4,False,False,0.1182,841,17.39337523639593,-19.31934264742755,"Maria: Good luck on that! Hope your ideas and concerns get heard. [shares image: a photo of a microphone, a charger, and"
+D4:18,turn,John,4,False,False,0.2255,544,5.803295134110293,11.013344318604648,"John: Thanks, Maria! I'm hoping so. I'll definitely stick up for our community. Discussing it is important."
+D4:19,turn,Maria,4,False,False,0.2312,521,0.9052139316464455,7.023710893361914,"Maria: Definitely, John! Talking and working together will make a great difference. You're really doing our community a "
+D4:20,turn,John,4,False,False,0.1833,672,8.10106436459731,9.369710852741758,"John: Maria, thank you! Your support means a lot. Let's make some change in our community! [shares image: a photo of a g"
+D4:21,turn,Maria,4,False,False,0.2086,597,-1.6280643793737928,15.394067382337287,"Maria: Yeah, let's do it, John! Working together, we can bring positive changes to the neighborhood as a team."
+D4:22,turn,John,4,False,False,0.2675,383,19.223382428695,-7.685483041103648,"John: Yeah, Maria! We can achieve great things if we join forces together. [shares image: a photography of a man and a w"
+D4:23,turn,Maria,4,False,False,0.1886,659,-1.9530477920241789,11.811936268175877,"Maria: Agreed, John! Uniting is essential for making a difference. if we stand together we can tackle any problems and b"
+D4:24,turn,John,4,False,False,0.3166,210,5.225246729584045,-5.012517282411399,"John: Yeah, Maria! I couldn't agree more. Thanks for being an awesome friend."
+D4:25,turn,Maria,4,False,False,0.2445,473,11.414966219994154,8.850285863233287,"Maria: No worries, John. It's really nice to help. We make a great team."
+D4:26,turn,John,4,False,False,0.2215,553,10.573558560714392,11.146551376961174,"John: Yup, we rock as a team! Glad to have you."
+D5:1,turn,John,5,False,False,0.09,920,19.694700519105574,51.271870830264106,"John: Hey Maria, since we last spoke I went to that community mtg. It was really interesting hearing everyone's worries "
+D5:2,turn,Maria,5,False,False,0.1314,811,18.41563479404721,55.70060965568993,"Maria: Hey John, cool that you made it. You're right, it's really sad to see the state of education. We should fight for"
+D5:3,turn,John,5,False,False,0.1762,694,18.654838717174577,55.0564875423115,"John: Yup, education is essential for a successful society. I totally agree that we should fight for more money and reso"
+D5:4,turn,Maria,5,False,False,0.4401,16,31.18540677389888,0.2747678774454764,"Maria: Yeah, John. Our kids are our future; they should have the best. It kills me to think about all the kids without t"
+D5:5,turn,John,5,False,False,0.4289,22,31.384440764751833,-0.5806646289756028,"John: It's definitely isn't, Maria. My kids have so much and others don't. We really need to do something about it."
+D5:6,turn,Maria,5,False,False,0.1362,795,-39.517778436570936,-17.376375592437213,"Maria: Sure, it's not right that some kids get all they need while others have nothing to help them succeed. We gotta do"
+D5:7,turn,John,5,False,False,0.2814,329,15.815613198750714,-24.110939521762134,"John: Wow, Maria! That's really making a big impact. What made you decide to get involved with that?"
+D5:8,turn,Maria,5,False,False,0.0922,914,-32.65426868782333,-8.656330743818115,"Maria: I started volunteering to help make a difference. My aunt believed in volunteering, and used to help my family ou"
+D5:9,turn,John,5,False,False,0.2339,508,8.764547608976514,-22.01980355566675,"John: Wow, Maria. That's amazing! I can imagine it's incredibly rewarding. Is there a particular moment that stands out "
+D5:10,turn,Maria,5,False,False,0.1845,669,-29.947341149695966,40.235396476428924,"Maria: For me, it was when I noticed a little girl around 8 sitting all alone. She seemed so sad. So, I sat with her and"
+D5:11,turn,John,5,False,False,0.2647,394,-29.47071717558494,-20.750038451451392,"John: Wow, what a touching moment, Maria. I'm glad you were there for her when she needed someone. I'm sure it made a bi"
+D5:12,turn,Maria,5,False,False,0.2928,292,9.347330562181309,-31.956958492062128,"Maria: That's nice of you, John. What's the photo about?"
+D5:13,turn,John,5,False,False,0.3325,160,-56.28706674732479,4.986508178403871,John: It reminds me of something from my childhood. I had a little doll like this and it always made me feel better. It 
+D5:14,turn,Maria,5,False,False,0.0654,967,20.571240270604047,13.425012349291235,"Maria: That's sweet. Spreading kindness and support can really make a difference, especially when someone is feeling dow"
+D5:15,turn,John,5,False,False,0.2769,351,18.607194077360482,21.255284109448898,"John: No problem, Maria. It's important to support each other when we're feeling down. You never know the difference a k"
+D5:16,turn,Maria,5,False,False,0.0781,947,-4.753433108119652,4.004057221435816,"Maria: Yep, kindness is key and a little compassion can really turn someone's day around. So glad we're on the same page"
+D6:1,turn,Maria,6,False,False,0.2641,398,-4.598643295186572,-2.1639016622876874,Maria: Hey John! Long time no talk. I just wanted to let you know I challenged myself last Friday and did a charity even
+D6:2,turn,John,6,False,False,0.1816,678,-7.774356793808628,-2.5147405001041796,"John: Wow, Maria! Truly inspiring! It's so cool to see how our community can make a difference. How did it feel to be pa"
+D6:3,turn,Maria,6,False,False,0.1856,666,-10.081077156946185,7.745242334902939,"Maria: Thanks, John! It was such a rewarding experience. Just the act of serving meals and seeing the gratitude on their"
+D6:4,turn,John,6,False,False,0.1297,817,-12.418797832879859,-2.7534307174173978,John: I feel a strong urge to serve my country and community. Running for office was my chance to make an impact. But an
+D6:5,turn,Maria,6,False,False,0.2163,567,-38.449206564912544,17.863197001872418,"Maria: Yeah, at the event, I had a conversation with someone named David. Hearing his story of hardship and how he ended"
+D6:6,turn,John,6,False,False,0.4365,17,26.655687955642655,13.012653393537667,"John: Wow, that's powerful. It just shows that everyone has their own story and deserves understanding. Do you know any "
+D6:7,turn,Maria,6,False,False,0.1518,756,-41.22742377288375,-11.40448041073687,"Maria: Yeah, I did. I talked to him afterwards and linked him up with a nearby organization that offers housing and supp"
+D6:8,turn,John,6,False,False,0.2651,392,0.36514365579039326,-1.5128384640516728,"John: Nice job, Maria! You really made an impact. It's important to help people find what they need. Have you ever been "
+D6:9,turn,Maria,6,False,False,0.228,532,-32.61660272682734,-5.7581582733979,"Maria: Thanks, John. When I was younger, we had some money problems and had to rely on outside help from out auntie. It "
+D6:10,turn,John,6,False,False,0.2862,317,-27.04066645447303,24.1406167730649,"John: Yeah, Maria, we learn a lot from our own struggles. I just started helping out with a food drive for folks who los"
+D6:11,turn,Maria,6,False,False,0.2094,593,14.891089925068483,-23.864053740829494,"Maria: Wow, John, that's incredible! What inspired you to get involved with something like this?"
+D6:12,turn,John,6,False,False,0.1787,683,-26.968783062165084,26.15626051963654,John: Seeing the effect unemployment has on our neighbors made me decide to act. I wanted to help out in these tough tim
+D6:13,turn,Maria,6,False,False,0.0183,1004,15.299718244998736,-25.380805991293474,Maria: That's really great of you. What sparked your decision to start this initiative?
+D6:14,turn,John,6,False,False,0.306,249,-3.270953521347953,7.0787950666937745,"John: Thanks, Maria. Unemployment in our community was the reason behind it. [shares image: a photo of a large group of "
+D6:15,turn,Maria,6,False,False,0.0451,992,-2.232567536214984,-31.94591346770178,Maria: You did awesome! How's the response been to that?
+D6:16,turn,John,6,False,False,0.3019,268,-8.88375551228238,-2.630281978486369,"John: Thanks, Maria! We've been overwhelmed by the response and the volunteers. Here's a photo of them at a recent event"
+D6:17,turn,Maria,6,False,False,0.078,948,-13.008596667551343,11.581932382032337,Maria: Seeing so many people support the community is awesome. I'd love to lend a hand with networking or helping out at
+D6:18,turn,John,6,False,False,0.2875,313,19.66726578484334,0.06753599833337504,"John: That'd be great, Maria! Thanks for offering to help. Your assistance would be really appreciated. [shares image: a"
+D6:19,turn,Maria,6,False,False,0.3287,172,18.792449655190588,-0.3929106324190296,"Maria: No worries, John. Whenever you need help, just let me know. [shares image: a photo of a group of people standing "
+D6:20,turn,John,6,False,False,0.2301,525,9.347087896531939,5.146114475146565,"John: Yep, definitely. Your support really means a lot, Maria. Thanks for always being there for me."
+D6:21,turn,Maria,6,False,False,0.2695,377,6.108125350412859,-4.207977197384991,"Maria: Of course, John. You're a great friend to me. I'll always be there for you."
+D6:22,turn,John,6,False,False,0.2775,347,-21.262013156931623,5.682308325037397,"John: Thanks, Maria. Friendship means a lot to me. I'm glad we have each other's backs and can work towards a shared goa"
+D7:1,turn,Maria,7,False,False,0.2282,531,24.805470057266856,-5.48681824365761,"Maria: Hey John, how's it going? Just wanted to give you the heads up on what's been happening lately- I took a creative"
+D7:2,turn,John,7,False,False,0.1767,691,27.550158262649212,32.388160487460446,"John: Hey Maria! Wanted to let you know that I'm running for office again. It's been a wild ride, but I'm more excited t"
+D7:3,turn,Maria,7,False,False,0.1288,821,-14.46732462018187,-4.842748780044638,"Maria: Congrats, John! What made you decide to run again? As for me, I've been volunteering at a homeless shelter and it"
+D7:4,turn,John,7,False,False,0.1902,658,-6.2477887511297965,17.635451394726516,"John: Thanks, Maria! After my last run, I saw the impact I could make in the community through politics. It's rewarding "
+D7:5,turn,Maria,7,False,False,0.1385,785,-21.111058751794385,-3.447946792338945,"Maria: Wow John, your enthusiasm for making a better future is inspiring. Making a positive impact is so rewarding! Whil"
+D7:6,turn,John,7,False,False,0.3815,67,-26.235744803943824,13.368666060936574,"John: Wow, Maria! How did she end up in such a situation, and how did she remain positive throughout?"
+D7:7,turn,Maria,7,False,False,0.2002,626,-23.3229273520917,-16.490123186532404,"Maria: She had a tough time, going through a divorce, losing her job, and ending up homeless. Yet, she still values the "
+D7:8,turn,John,7,False,False,0.2587,424,26.627095568746018,24.4773038081242,John: It's really inspiring to see someone staying optimistic even when things get tough.
+D7:9,turn,Maria,7,False,False,0.0922,913,-25.446806963979423,-19.0855199903062,"Maria: Yeah, sure is. It's a reminder that, no matter what, we can still find joy and hope."
+D7:10,turn,John,7,False,False,0.1692,715,-8.340962908164798,-6.18728660363301,"John: Keep up the great work, Maria! It's important to stay positive and thankful, even when life's tough. A little kind"
+D7:11,turn,Maria,7,False,False,0.2099,591,3.0586167832624773,4.8420374891484235,"Maria: Thanks, John! Your words mean a lot. It's incredible how much positivity and optimism can impact someone."
+D7:12,turn,John,7,False,False,0.3129,222,25.986776888445682,23.552599899141942,John: Yep. It's moments like these that remind me of how important it is to be kind and optimistic.
+D7:13,turn,Maria,7,False,False,0.2126,582,-1.4332265911759665,8.51622420409522,"Maria: Sure thing, John. Those things can really make a difference. Let's keep spreading positivity and making an impact"
+D7:14,turn,John,7,False,False,0.3084,238,-0.08545922320227886,9.137682047792365,"John: I totally agree, Maria! Let's keep helping each other and make the world a better place.
+
+ [shares image: a photo "
+D7:15,turn,Maria,7,False,False,0.1577,742,12.067488843490727,-17.656644023207352,"Maria: Sounds cool, John! Let's make some positive change and brighten up that place. Do you have anything fun coming up"
+D7:16,turn,John,7,False,False,0.111,869,-32.71903786781583,-47.01553065358793,"John: Let's do it, Maria! Together, we can make a real difference and bring a brighter future. And nothing too soon, but"
+D7:17,turn,Maria,7,False,False,0.0362,999,11.935102427598757,-17.0298895622399,"Maria: Sounds fun! I hope you have a good time. In the meantime, let's work together to make things better for our commu"
+D8:1,turn,Maria,8,False,False,0.1752,699,28.839317825257705,-13.039593195385605,"Maria: Hey John, I haven't talked to you in a while. Last week, my grandma passed away and it's been really hard. I'm tr"
+D8:2,turn,John,8,False,False,0.3365,151,23.157689966674095,6.153077819178003,"John: So sorry to hear about your loss, Maria. I'm here for you if you need anything. I'm doing well, I just had a picni"
+D8:3,turn,Maria,8,False,False,0.4148,31,5.038621271694633,-30.446991970508826,"Maria: Thanks for your support, John. How's your family doing? That baby in the pic is adorable! What's their name?"
+D8:4,turn,John,8,True,True,0.4042,40,34.7179545232116,-5.707862100098251,"John: Thanks, Maria! They're doing great. Our one-year-old is so cute, his name is Kyle!"
+D8:5,turn,Maria,8,False,False,0.1245,830,-49.22628946479474,-18.62504046044301,Maria: Sounds like parenting has been a wonderful experience for you - what has it been like? [shares image: a photo of 
+D8:6,turn,John,8,False,False,0.3114,229,7.258515136402427,25.48970501477814,"John: It's definitely been a wild ride! It's full of ups and downs, but the love and happiness outweigh it all. [shares "
+D8:7,turn,Maria,8,False,False,0.229,527,-49.214069946427664,-18.616815806430623,Maria: Parenting can be tough but rewarding. Do you take your kid to the park often?
+D8:8,turn,John,8,False,False,0.2932,289,5.65056728007166,24.891201898480624,"John: Yeah, we go a few times a week. It's great for family bonding and letting the kids run around. We had a great time"
+D8:9,turn,Maria,8,False,False,0.039,995,-3.2481798226608376,-32.38587177028777,Maria: Looks like a blast! Did everyone get a chance to try it? Glad you're all having a great time!
+D8:10,turn,John,8,False,False,0.2905,303,5.13520742031534,25.07286794140202,"John: Yeah, everyone got a chance to swing. It's always fun coming up with activities for my family to enjoy."
+D8:11,turn,Maria,8,False,False,0.2798,337,15.470801816586048,-21.29329536753663,"Maria: Wow, John, that's amazing! How do you come up with these ideas?"
+D8:12,turn,John,8,False,False,0.2769,352,38.592159797746966,2.8574296587629653,"John: I just try to find things that we'll have fun with, like a walk or picnic in the park, or finding events in our to"
+D8:13,turn,Maria,8,False,False,0.2926,294,5.121015256373253,-20.23829969917493,"Maria: Wow, John, that's great! Making memories together is so valuable. I loved doing something similar with my sibling"
+D8:14,turn,John,8,False,False,0.2867,316,14.033439914852135,-39.23899847847259,John: That pic is so cool! It looks like something from a storybook. What gave you the idea for this?
+D8:15,turn,Maria,8,False,False,0.2631,404,5.752984469534583,-28.46301664166505,"Maria: Thanks, John! I got the idea from that trip to England a few years ago - I was mesmerized by the castles. I wante"
+D8:16,turn,John,8,False,False,0.3193,196,15.036115456854175,-41.265627847157596,"John: Wow, that looks great! Where in England was it?"
+D8:17,turn,Maria,8,False,False,0.1263,827,2.6365264510697166,-31.060810179724704,Maria: It was in London. The architecture there was so captivating that I wanted to recreate some of that charm in my ow
+D8:18,turn,John,8,False,False,0.2271,538,1.6452440719609087,-25.97810176299942,"John: Wow, having symbols of travel memories in our homes is so cool! Last week I retook the aptitude test with some gre"
+D8:19,turn,Maria,8,False,False,0.0697,959,12.665575612704767,-21.574571443647525,"Maria: Wow, that's really cool! Have you discussed it with anyone yet?"
+D8:20,turn,John,8,False,False,0.2155,568,12.019586568748815,33.877844937790336,"John: Yeah, I chatted with my family and friends about it. They've been supportive and understand why I want to voluntee"
+D8:21,turn,Maria,8,False,False,0.1935,647,-7.432297552154011,1.5494159372743102,"Maria: Glad you have a good support system, John. It's been great having people behind me while volunteering at the home"
+D8:22,turn,John,8,False,False,0.2306,522,-12.267938368154221,4.357149887072629,"John: Cool, Maria! You've built some awesome connections and you're making a big impact at the homeless shelter - nice w"
+D8:23,turn,Maria,8,False,False,0.2194,560,38.50076455425416,19.47222430165975,"Maria: Thanks, John! It took time and effort, but I slowly formed connections by listening and showing compassion. It's "
+D8:24,turn,John,8,False,False,0.3453,134,8.89745011003497,-6.563345102399916,"John: Wow, Maria! I see, so that's the key to making a difference."
+D8:25,turn,Maria,8,False,False,0.0619,970,39.41100630561628,19.86744841885758,"Maria: Yeah, building those real connections and getting people to trust us is key. It's usually the little things, like"
+D8:26,turn,John,8,False,False,0.1709,708,-6.814684051533696,-1.5101605136985052,"John: Yeah, Maria, I agree. That can really make a difference. It's important to make people feel noticed and listened t"
+D9:1,turn,Maria,9,False,False,0.1972,637,24.73768418330707,-6.50066172219777,"Maria: Hey John, long time no see! I've been taking a poetry class lately to help me put my feelings into words. It's be"
+D9:2,turn,John,9,False,False,0.1245,829,26.812075810308254,-28.318779476036802,"John: Hey Maria! Awesome to hear from you. Sounds like a great way to delve into your feelings. Since we spoke last, I'v"
+D9:3,turn,Maria,9,False,False,0.0666,963,27.064607801216503,-29.232066852037423,"Maria: Congrats on finishing your degree, John! It must have been quite the adventure. How did it feel when you achieved"
+D9:4,turn,John,9,False,False,0.2432,483,26.805343944595574,-27.95564736324321,"John: Thanks, Maria! It was quite a journey, but definitely worth it. I graduated last week!"
+D9:5,turn,Maria,9,False,False,0.0935,910,14.383641201558692,-16.682399837549777,Maria: I bet! What are your plans for the future?
+D9:6,turn,John,9,False,False,0.0619,971,22.966388888923476,39.21054920246964,John: Thanks! I'm considering going into policymaking because of my degree and my passion for making a positive impact. 
+D9:7,turn,Maria,9,False,False,0.212,586,14.862409925178678,-18.71416052370472,"Maria: Sounds great, John! That seems perfect for you with your passion and dedication. Are there any specific areas you"
+D9:8,turn,John,9,False,False,0.2136,575,13.797536228194076,47.770197734404036,"John: Thanks, Maria! Improving education and infrastructure is particularly interesting to me. It's important for our co"
+D9:9,turn,Maria,9,False,False,0.0966,901,-17.419286618999188,-7.035364448720527,"Maria: Yeah, I remember you mentioning those areas. How have your experiences in the community meeting and involvement s"
+D9:10,turn,John,9,False,False,0.1814,679,16.090709238397523,48.59423031213399,John: Going to community meetings and getting involved in my community has given me a better understanding of the challe
+D9:11,turn,Maria,9,False,False,0.1129,859,19.721378090257396,-15.1033458536558,"Maria: Way to go, John! You're really showing dedication and commitment. Gaining first-hand experience and working to fi"
+D9:12,turn,John,9,False,False,0.2641,397,8.673366691410108,0.992191767385656,"John: Thanks Maria! It's important to me to put my words into action and find solutions. Even though it can be hard, it'"
+D9:13,turn,Maria,9,False,False,0.119,839,21.908620822530143,-15.645955469468053,"Maria: Agreed, John! Yeah, it can be tough, but it's really satisfying and worthwhile. Keep it up!"
+D9:14,turn,John,9,False,False,0.1849,668,9.443324850977184,7.401269171253313,"John: Maria, thanks a lot! Your support is really encouraging - I appreciate having you in my corner!"
+D9:15,turn,Maria,9,False,False,0.2525,445,12.054122580174376,1.1994988747254296,"Maria: No problem, John. Let me know if you need any help. We work well together!"
+D9:16,turn,John,9,False,False,0.2564,431,11.518121554861626,0.6481664413998846,"John: Thanks, Maria! Will do. Working together would be great!"
+D9:17,turn,Maria,9,False,False,0.1786,686,-8.714283268353729,3.887718457117919,"Maria: Yes, John, let's keep supporting each other and finding ways to improve the lives of others. Remember when we vol"
+D9:18,turn,John,9,False,False,0.2385,500,19.713705560717962,17.291324301712713,"John: Yeah, I remember that! It was cool to see how our actions can make a big impact. Let's keep helping out and making"
+D10:1,turn,John,10,False,False,-0.0362,1019,-31.574260580339505,-48.08150643749079,"John: Hey Maria, I'm so excited to tell you I started a weekend yoga class with a colleague - it's awesome! I feel great"
+D10:2,turn,Maria,10,False,False,0.1051,883,-35.36366315987184,-44.205543281367504,"Maria: Wow, John, glad to hear that! It's amazing how something like stretching and breathing can have such a positive e"
+D10:3,turn,John,10,False,False,0.0607,972,-32.893279860734104,-51.08170378398887,John: They're awesome - they make sure we do the poses properly and encourage us to listen to our bodies. They create a 
+D10:4,turn,Maria,10,False,False,-0.0105,1015,-29.917061890446856,-50.6400177912477,"Maria: Wow, that looks great! What kind of yoga is it?"
+D10:5,turn,John,10,False,False,0.081,939,-32.619592135161625,-48.9479608442679,"John: It's a beginner yoga class, focusing on fundamentals like poses and breathing. I find it helps me relax and increa"
+D10:6,turn,Maria,10,False,False,0.1495,763,21.672470623898015,-7.823364801105989,"Maria: Nice one, John! Glad you're finding some chill with that. How are you feeling afterwards?"
+D10:7,turn,John,10,False,False,0.1965,640,29.66518598840254,6.843602583702167,John: I feel great. It really helps me relax and feel more connected. It's been a great way to improve my mind and body.
+D10:8,turn,Maria,10,False,False,0.0835,935,-35.687615596641756,-44.46893339294011,Maria: Awesome John! Glad it's chillin' and connecting you. Stretching and breathing are such powerful tools for wellbei
+D10:9,turn,John,10,False,False,0.0854,928,30.37067090395672,6.125796181237204,"John: Thanks, Maria! I'm gonna keep it up. Not only for the physical benefits, but also for the peace of mind and mindfu"
+D10:10,turn,Maria,10,False,False,0.0559,978,-12.446255550943725,-4.696547650521385,Maria: Last weekend I did something new that had an impact on me. I participated in a 5K charity run for a homeless shel
+D10:11,turn,John,10,False,False,0.2534,440,-12.908388863211915,-9.867143421861476,"John: Wow, Maria! It sounds awesome. I bet you felt so pumped running with everyone for the same cause. Events like thes"
+D10:12,turn,Maria,10,False,False,0.1038,888,-13.11737217271587,-10.837090234879929,"Maria: Here's a pic from the event! The energy was great, it was inspiring seeing everyone come together for a shared ca"
+D10:13,turn,John,10,False,False,0.292,297,8.678093841037182,35.962001480751944,John: What a photo! Seeing everyone come together for a shared cause must have been inspiring. Last weekend I had an exp
+D10:14,turn,Maria,10,False,False,0.3664,85,-47.174393969848786,3.421859263628973,"Maria: Wow, John, what an amazing experience! It's so sad how a lack of resources can make such a difference in these ki"
+D10:15,turn,John,10,False,False,0.3802,68,24.362689737514074,17.76282129275777,"John: The sign says, ""Always look on the bright side of life"". It reminds us that kids can reach their dreams with the r"
+D10:16,turn,Maria,10,False,False,0.1821,676,4.174140520305708,18.277063905726205,Maria: That's really cool. It's inspiring to see how these kids can do great things with support. You're doing awesome w
+D10:17,turn,John,10,False,False,0.275,359,5.618872339252588,8.776400365431433,"John: Thanks, Maria! It means a lot. I'm gonna keep pushing for them. We need folks in the community, doing good for the"
+D10:18,turn,Maria,10,False,False,0.3124,225,4.092938638342089,17.967561463844696,"Maria: Yeah John, let's keep pushing for those kids! We can make a difference and help lots of people. Keep up the good "
+D11:1,turn,John,11,False,False,0.1965,641,6.4915597457926255,-1.7599178773308992,"John: Hey Maria, haven't talked for a few days. Had a wild week, my car broke down last Fri on my way to work. Trying to"
+D11:2,turn,Maria,11,False,False,0.1315,810,23.39447123462709,-15.294641448854794,"Maria: Aww John, bummer about that. No doubt it's been tough, but I'm impressed by how positive you're being. Keep it up"
+D11:3,turn,John,11,False,False,0.2043,613,1.7791811602470078,5.079122314878509,"John: Thanks, Maria. Your kind words mean a lot. Yeah, it's been tough with car trouble and money problems, but I stay p"
+D11:4,turn,Maria,11,False,False,0.1014,895,3.5841739138888546,-32.775127117306404,"Maria: Wow, great pic! Where did you go on that road trip?"
+D11:5,turn,John,11,False,False,0.2029,618,-0.7364774138619438,-23.656155657306737,John: Thanks! We explored the coast up in the Pacific Northwest and hit some cool national parks. The beauty of nature w
+D11:6,turn,Maria,11,False,False,0.0546,980,-11.050864259913,-28.843240350086873,"Maria: Wow, that must've been great! It's so nice to appreciate nature and find peace. Lucky you got to experience that."
+D11:7,turn,John,11,False,False,0.2662,388,3.586160994951482,-36.355495036234906,"John: Wow, it was amazing. The stunning views really make you think."
+D11:8,turn,Maria,11,False,False,0.0948,906,-12.651160750809003,-28.76535240127053,Maria: Nature helps put things in perspective and reminds us of the beauty even during tough times. Hold onto those mome
+D11:9,turn,John,11,False,False,0.3383,148,3.306844109889885,-8.372892683593818,"John: Yeah, Maria. That peace and beauty are so needed, especially during tough times. They give us the power and inspir"
+D11:10,turn,Maria,11,False,False,0.0937,909,-11.061654977047922,-5.694929120091537,Maria: I recently gave a few talks at the homeless shelter I volunteer at. It was really fulfilling and I received lots 
+D11:11,turn,John,11,False,False,0.2091,594,1.3778511951182373,0.496494004284396,"John: Way to go, Maria! You're making a real difference. It's awesome how connecting with and helping others brings you "
+D11:12,turn,Maria,11,False,False,0.2855,319,-1.457815695780562,-6.971468229429436,"Maria: Thanks, John! It's so great to make a real difference. Seeing the impact and hearing the gratitude fills me with "
+D11:13,turn,John,11,False,False,0.2629,406,0.12545927777231014,0.952739502969422,"John: Wow, Maria, what you're doing is truly amazing. Your kindness ripples and creates such incredible relationships!"
+D11:14,turn,Maria,11,False,False,0.22,557,-5.577104524496035,1.2638318943844782,"Maria: Thanks, John. Building relationships and seeing kindness really does make a difference. Here's a pic from last we"
+D11:15,turn,John,11,False,False,0.2893,306,9.764188119870743,15.101539499632814,"John: Wow, that's amazing how everyone came together. You must have had some great ideas! What do you do there?"
+D11:16,turn,Maria,11,False,False,0.1658,724,-17.716175559764817,-10.296019908979137,Maria: We organized a meal for the shelter residents and I helped with getting everything ready. It was cool to see ever
+D11:17,turn,John,11,False,False,0.1932,649,11.493296942124825,-11.426226673421608,"John: Wow, Maria, that's awesome! You made everyone so comfortable and it must have been so rewarding. You're really mak"
+D11:18,turn,Maria,11,False,False,0.114,853,-16.9084903519446,-9.669801481545871,"Maria: Yeah, it was really nice to help bring people together and create a sense of comfort and community. It's somethin"
+D11:19,turn,John,11,False,False,0.3225,186,4.235364788313698,-9.048149218174274,"John: Definitely, Maria. That's great. It gives us hope and reminds us we're not alone. Thank you for being a positive f"
+D11:20,turn,Maria,11,False,False,0.2211,554,4.880136901459941,6.882879496205152,"Maria: No problem, John! It's great to feel this sense of community. Thanks for the kind words, they mean a lot."
+D11:21,turn,John,11,False,False,0.2674,384,14.076117187697852,0.055972535405225884,"John: Glad I could help, Maria. Talk to you soon. Stay safe!"
+D12:1,turn,John,12,False,False,0.0946,907,13.874745617467399,51.014484714844215,"John: Hey Maria, hope you're doing okay. Since we chatted last, I've been blogging about politics and the government. It"
+D12:2,turn,Maria,12,False,False,0.0596,974,13.888374461782703,51.90657937579184,"Maria: Hey John, glad to hear you're fired up about something! Blogging can really make a difference. I agree that educa"
+D12:3,turn,John,12,False,False,0.1508,760,10.645881670159765,53.74296957030036,"John: Thanks, Maria! It's been great to talk to someone who understands the importance of these issues. Digging deeper i"
+D12:4,turn,Maria,12,False,False,0.1138,856,9.971261687939435,54.28348040791872,"Maria: Wow, John! Your hard work will definitely start conversations and create positive change. What policies have you "
+D12:5,turn,John,12,False,False,0.1569,748,14.855634442751024,49.30809145608695,"John: Recently, education reform and infrastructure development. Good access to quality education and updated infrastruc"
+D12:6,turn,Maria,12,False,False,0.1645,730,13.171221934372289,-9.529141653552767,"Maria: Wow, John! Your passion and dedication is inspiring. It's great to see you taking the lead and making a differenc"
+D12:7,turn,John,12,False,False,0.2203,556,3.156076078930226,8.136810786624737,"John: Thanks, Maria! Really appreciate your support and encouragement, it means a lot to me. I've gotten some good feedb"
+D12:8,turn,Maria,12,False,False,0.2164,566,26.964177651073715,-20.17669723968988,Maria: It seems like your post is having an effect. Who are they? They're having fun!
+D12:9,turn,John,12,False,False,0.1033,891,5.193653669176456,40.695410915850076,John: My colleagues and I went to a convention together last month. We're all passionate about using tech for good in ou
+D12:10,turn,Maria,12,False,False,0.0555,979,18.194762817680093,-26.6853634856755,"Maria: Wow, that must have been awesome! Being around people who share your passion is truly inspiring. How did it feel "
+D12:11,turn,John,12,False,False,0.2288,528,5.044411345878697,39.49322039240546,John: Talking with the group of people who were as stoked as me on tech for change was awesome! It made me think we real
+D12:12,turn,Maria,12,False,False,0.3141,216,10.740216989234279,-20.352006956166836,"Maria: No way, John! That's really cool. What was the most exciting part of it?"
+D12:13,turn,John,12,False,False,0.2529,444,4.203710401944481,35.82859292572846,"John: The best part was the energy in the room - so infectious! We all had great ideas, brainstormed together, and staye"
+D12:14,turn,Maria,12,False,False,0.0699,958,19.409729701537202,-25.833735599995176,Maria: That sounds amazing! How did being in that environment with such motivated people affect you?
+D12:15,turn,John,12,False,False,0.2327,514,23.239295718529316,31.51031801061532,John: The motivated people around me gave me renewed energy and a purpose. It really inspired me to make a bigger differ
+D12:16,turn,Maria,12,False,False,0.2023,620,11.452715733565995,-19.69657737074944,"Maria: Cool, John! It's inspiring to be around people like that. Anything exciting on the horizon?"
+D12:17,turn,John,12,False,False,0.2132,578,1.1802039674405935,-21.76591472293683,John: I'm planning a trip to the East Coast. How about you? Anything cool going on recently?
+D12:18,turn,Maria,12,False,False,0.1066,878,-35.70002850596568,-13.169212385554747,Maria: I'm still volunteering at the homeless shelter. It's fulfilling to lend a hand.
+D12:19,turn,John,12,False,False,0.2421,487,-0.1168739909986751,-2.224394658411304,"John: Wow, Maria! You're so dedicated to helping people. How's it been going?"
+D12:20,turn,Maria,12,False,False,0.1291,820,-19.53246903279532,-20.383194484339622,"Maria: It's been rewarding and tough. It's fulfilling, but the growing need for help can be overwhelming."
+D12:21,turn,John,12,False,False,0.2471,465,-0.9253047056561441,1.5766689404484668,"John: It's tough sometimes, but every act of kindness matters. You're so dedicated and inspiring, Maria. Keep going!"
+D12:22,turn,Maria,12,False,False,0.1951,645,0.1947118052924742,4.113420918545792,"Maria: Thanks, John. Your kind words mean a lot. Little acts of kindness can have a big effect. We can all do something "
+D12:23,turn,John,12,False,False,0.173,703,19.415897495886263,17.1639321377865,"John: You're right, every small act can make a big impact. Let's keep doing our part for the world!"
+D13:1,turn,John,13,False,False,0.3193,195,20.500553533226114,-3.932587551146728,John: Hey Maria! Long time no see! Tons has gone down since then!
+D13:2,turn,Maria,13,False,False,0.2234,550,21.830791280743906,-6.130849589858638,Maria: Hey John! Nice to hear from you. What's new with you?
+D13:3,turn,John,13,False,False,0.1385,784,-1.8870785840120283,30.241121911542216,John: I just started going to boot camps with my fam last month. It's good for bonding and getting fit.
+D13:4,turn,Maria,13,False,False,0.1916,653,-18.654670391229597,-40.33281096605646,"Maria: Sounds awesome, John! Working out together is a great way of bonding as a family. Have you noticed any changes in"
+D13:5,turn,John,13,False,False,0.2279,534,-19.8647839834067,-40.00243963560924,John: Yeah Maria! We've had lots more energy and noticed some gains in strength and endurance. We're pushing ourselves a
+D13:6,turn,Maria,13,False,False,0.2065,604,-17.436575123635336,-41.234882471467515,Maria: Great news John! It's important to teach them good habits early. How often do you all workout together? [shares i
+D13:7,turn,John,13,False,False,0.299,274,13.901695649779246,-4.544547961292567,"John: Thanks, Maria! Three times a week; it keeps us on track."
+D13:8,turn,Maria,13,False,False,0.1638,733,-17.384582309714517,-40.2657055367113,"Maria: Wow, John! You and your family are awesome for staying consistent and motivated to create healthy habits. Seeing "
+D13:9,turn,John,13,False,False,0.2672,386,11.990441957041778,14.67686094669595,"John: I will! It hasn't been easy, but we're all in it together."
+D13:10,turn,Maria,13,False,False,0.0373,997,14.482197033828204,-10.448992304538784,Maria: You're really inspiring with your commitment. Keep motivating each other!
+D13:11,turn,John,13,False,False,0.2436,479,13.42138903143306,16.346263770652204,"John: Yeah, for sure! We'll keep pushing each other and staying motivated. It's great to be on this journey together."
+D13:12,turn,Maria,13,False,False,0.2751,358,-15.78695497898179,-1.1523498340452856,"Maria: Yep, John! Having a support system is key to staying motivated and reaching our goals. It's great that you have y"
+D13:13,turn,John,13,False,False,0.3951,53,2.670861214426971,-12.367501078567905,"John: Yeah, Maria! Family is the most important thing for me. They're my biggest support. We have each other's back thro"
+D13:14,turn,Maria,13,False,False,0.2435,481,0.5865250395155259,-3.8570289042557677,"Maria: Wow, John! It's great to know that they're there for you. How have they been helping you out lately?"
+D13:15,turn,John,13,False,False,0.2108,588,-0.6322504921986283,31.705646960520664,John: We've all been helping and supporting each other during boot camp - cheering each other on during workouts and pro
+D13:16,turn,Maria,13,False,False,0.2349,505,3.0549361371733452,-16.516727296009506,"Maria: Wow, John! It's great when you have that kind of support. My mom and I made some dinner together last night! [sha"
+D13:17,turn,John,13,False,False,0.1649,728,-43.35103494067909,-3.0265404241303067,"John: Thanks, Maria. Having good support is key. Appreciate you being there for me. What do you have in this spread? Loo"
+D13:18,turn,Maria,13,False,False,0.1841,671,-42.56195879121162,-3.194860599717445,"Maria: Thanks, John! It had lots of great things like salads, sandwiches, and homemade desserts. My favorite is the amaz"
+D13:19,turn,John,13,False,False,0.221,555,23.58744480361184,2.617863122612202,"John: Mm, yum! A bit of joy is definitely important. How do you find balance in your life?"
+D13:20,turn,Maria,13,False,False,0.134,802,-22.39602758064766,-18.676324578913135,"Maria: Taking care of myself physically, emotionally, and mentally helps me. That includes things like exercise, music, "
+D13:21,turn,John,13,False,False,0.3073,242,22.8379096781881,1.958045789430257,"John: Awesome, Maria! Taking care of ourselves and looking out for our well-being is key. Finding balance like you menti"
+D13:22,turn,Maria,13,False,False,0.1564,750,-27.408768294579094,-27.334235198224633,"Maria: Yeah John, it's super important. Taking care of yourself helps us be strong for life's tough times - I learned th"
+D13:23,turn,John,13,False,False,0.3955,52,14.591974828517648,-39.54167956564371,John: That looks interesting. What's the story behind the picture?
+D13:24,turn,Maria,13,False,False,0.1054,881,-5.830888293500053,-35.78355350088275,Maria: Last year I took a solo trip and took this pic in Spain. It reminded me that life is hard but there's still hope 
+D13:25,turn,John,13,False,False,0.1703,710,-5.386439991386096,-35.750775885702765,"John: That's a great pic, Maria. Yeah, life can be tough but finding beauty in the world can really make a difference. I"
+D13:26,turn,Maria,13,False,False,0.0916,917,-7.281987477711925,-35.954590562036614,"Maria: Yeah, it was great. It helped me grow and made me appreciate life more. Taking a step back can really show us the"
+D13:27,turn,John,13,False,False,0.2577,428,3.319531024554741,-25.305858663694636,"John: Wow, Maria, that's a really nice picture! Did you learn anything meaningful during your trip?"
+D13:28,turn,Maria,13,False,False,0.0689,961,-27.14484130970927,-27.960238381114962,"Maria: Yeah, I realized that it's important to value different perspectives and the power of solitude. Plus, it reminded"
+D13:29,turn,John,13,False,False,0.2476,463,3.982699462141227,-26.530221829372266,John: The pic takes me back. Did you try anything new on your vacation?
+D13:30,turn,Maria,13,False,False,0.0252,1002,-18.90246715200052,-31.325214458704423,"Maria: Yeah, I did! I tried my hand at surfing for the first time- it was so exciting! Even though I kept falling off, i"
+D13:31,turn,John,13,False,False,0.2488,459,8.08163353563541,-27.950487842678825,"John: Wow Maria, that's awesome! Trying new things takes guts and it can be so rewarding. Keep up the courage! [shares i"
+D13:32,turn,Maria,13,False,False,0.1373,791,18.71070894037038,-13.587833155924736,"Maria: Thanks, John! It can be rewarding to try new things. It's good to challenge ourselves."
+D13:33,turn,John,13,False,False,0.3208,191,7.40718795309937,-8.838547011353759,"John: Yeah, Maria! We gotta push ourselves out of our comfort zones to experience new things and learn!"
+D13:34,turn,Maria,13,False,False,0.404,41,7.738145503500759,-7.073718962840116,"Maria: Yeah, John! That's so important."
+D13:35,turn,John,13,False,False,0.2627,407,-5.643980174137044,8.598637298402387,"John: Sure, Maria! It helps us grow and learn more about ourselves. It's great to push the limits and see what we can do"
+D13:36,turn,Maria,13,False,False,0.0151,1005,-24.594833579611738,-6.102197767730574,"Maria: Yeah, pushing boundaries is how we grow and find out what we're really capable of. It's a journey of self-explora"
+D13:37,turn,John,13,False,False,0.2673,385,-5.692235378235093,8.04219849619936,"John: Yeah, Maria! It's like a never-ending journey of learning and growth. We've got the right attitude to take on the "
+D14:1,turn,John,14,False,False,0.1343,800,26.96277128185711,33.53779493380758,"John: Hey Maria, great to chat again! A lot has happened since we last spoke. Last week, I decided to run for office aga"
+D14:2,turn,Maria,14,False,False,0.0146,1006,17.297984000570672,-6.372863404371543,"Maria: Way to go, John! You're doing great. I'm so proud of you for sticking with it. You're always dreaming up ways to "
+D14:3,turn,John,14,False,False,0.1513,758,6.972491539460699,5.512336867441932,"John: Maria, your support really means a lot! It's tough, but your kind words give me the motivation to keep going. I've"
+D14:4,turn,Maria,14,False,False,0.141,779,17.48837842279253,-4.855794025651328,"Maria: John, I believe in you! Even small steps will make a difference. Keep going and stay true to yourself. You got th"
+D14:5,turn,John,14,False,False,0.203,617,3.0080526223845334,3.681213159321717,"John: Thanks, Maria! Your words really mean something. Sometimes it feels like it's too much, but your encouragement giv"
+D14:6,turn,Maria,14,False,False,0.1453,772,-3.364343742029087,50.43943091485383,"Maria: Hey John, it's okay to feel overwhelmed from time to time. Just remember to pause, reflect, and take care of your"
+D14:7,turn,John,14,False,False,0.2028,619,8.519759631955578,6.342194630112832,"John: Thanks, Maria. Got it. It's easy to get lost and forget that. Appreciate your support. How's that going for you?"
+D14:8,turn,Maria,14,False,False,0.169,716,-5.6428709999137086,-8.789957945680413,"Maria: Hey John, I've been doing great lately. I've been involved in some charity work and it's been really rewarding. I"
+D14:9,turn,John,14,False,False,0.2045,610,-4.413039435067316,-10.403495681449948,"John: Wow, Maria! Glad you found something that brings you so much joy. What kind of work have you been doing?"
+D14:10,turn,Maria,14,False,False,0.0851,931,-8.397746598373384,-12.262021092341369,Maria: Just yesterday I joined a nearby church. I wanted to feel closer to a community and my faith. So far it's been re
+D14:11,turn,John,14,False,False,0.1706,709,-7.159922142512313,-10.762209971392801,"John: That's great, Maria! Joining a church can be really encouraging. I'm thrilled for you. How's everything been going"
+D14:12,turn,Maria,14,False,False,0.0821,938,-23.98278915924431,-22.08214154041314,Maria: Life's been a bit rough lately but I'm doing alright. I'm taking the time to reflect and find some balance. How a
+D14:13,turn,John,14,False,False,0.092,916,26.10596530335074,48.68796695836823,"John: I had a similar experience. Last week, there was a power cut in our area, and it made me realize the importance of"
+D14:14,turn,Maria,14,False,False,0.2446,472,23.699518867695662,-3.0863406058817007,"Maria: Wow, John, that's rough. Anything else around here that needs to be fixed so it doesn't happen again?"
+D14:15,turn,John,14,False,False,0.2458,468,45.30440881408484,26.65629557215474,"John: Yep, Maria. Mainly the roadways. They're full of potholes and can be dangerous for drivers and damaging to cars. S"
+D14:16,turn,Maria,14,False,False,0.1279,824,45.55859831203224,26.13979429167093,"Maria: Yeah, I remember you mentioning the roads. They can be quite dangerous, huh? Is there anything I can do to help i"
+D14:17,turn,John,14,False,False,0.1365,793,12.168962053775978,44.33874627604779,"John: Thanks for the offer, Maria. I'm thinking about starting a community project regarding infrastructure, so maybe we"
+D14:18,turn,Maria,14,False,False,0.2142,573,-5.87105230042169,14.28826443896199,"Maria: Sounds like a plan, John! Let's work together to get the community involved and make a difference. [shares image:"
+D14:19,turn,John,14,False,False,0.2135,576,-0.22285977669768334,17.888424699571406,John: That pic makes me think of how important it is to fight for better housing and living conditions in our neighborho
+D14:20,turn,Maria,14,False,False,0.1448,776,0.18360395916694267,17.018106120776334,"Maria: Definitely, John! It's important that everyone has access to affordable housing. Let's get the community on board"
+D14:21,turn,John,14,False,False,0.2608,417,-1.634338687679203,16.088970462881623,"John: Sure, Maria! Let's work together to make a real difference. Our neighborhood deserves it! I want to work on improv"
+D14:22,turn,Maria,14,False,False,0.1469,770,0.9863237415253069,15.843945842937252,"Maria: Yep, John! We should all join forces to create a safe and bustling environment for our community, and others too."
+D14:23,turn,John,14,False,False,0.2661,389,-2.5240828533078177,14.684147370978156,"John: Yeah, Maria, let's keep working together to make our neighborhood something to be proud of! We'll keep going and n"
+D15:1,turn,John,15,False,False,0.1406,780,-10.838498627030518,31.64051305767825,"John: Hey Maria, how's it going? Been real busy tackling a project to support military veterans. Trying to get a petitio"
+D15:2,turn,Maria,15,False,False,0.1955,644,19.823771896486914,-18.09155893085796,"Maria: Hey John, I'm good. Sorry to hear it's been rough. How did you decide to take on that project?"
+D15:3,turn,John,15,False,False,0.1341,801,-10.747681902673621,34.54373522000756,"John: Hi Maria, thanks for asking. I've always been passionate about veterans and their rights. Last week, I realized ag"
+D15:4,turn,Maria,15,False,False,0.2591,422,10.16634199190039,-7.869700432703787,"Maria: Wow, John! What a kind gesture. It's really cool seeing you making a difference."
+D15:5,turn,John,15,False,False,0.3057,251,18.856797719675306,9.855438069614642,"John: Thanks, Maria. It sure has taken a lot of work, but I think it's worth it. Just want to let them know their hard w"
+D15:6,turn,Maria,15,False,False,0.2851,321,16.520323291181697,-17.074260063480196,"Maria: Wow, John, that's awesome! Your project is going to be great for them!"
+D15:7,turn,John,15,False,False,0.3622,98,17.16939342936894,14.940804943364492,"John: Yeah, I hope so. They've given so much and deserve our backing. I want to help make their lives better."
+D15:8,turn,Maria,15,False,False,0.2332,512,11.431708379195765,-9.157041460054707,"Maria: That's great, John! It's awesome that you're doing that."
+D15:9,turn,John,15,False,False,0.1766,692,-12.119862380610048,33.79559889935282,"John: I'm really passionate about making sure veterans are supported and valued in our community, so let's make it happe"
+D15:10,turn,Maria,15,False,False,0.3339,158,8.436662511730704,-4.672274381532654,"Maria: Count me in, John! I'm in to help out with that. Let's make a difference together."
+D15:11,turn,John,15,False,False,0.17,712,-13.470890990778734,32.87705778098055,"John: Awesome, Maria! I knew you'd be on board. With your help, we can make a real impact. Thank you so much! Here's a p"
+D15:12,turn,Maria,15,False,False,0.2806,333,10.247399208064966,-28.551721673806906,"Maria: Wow, John, that looks great! What did you do to make them so happy?"
+D15:13,turn,John,15,False,False,0.2757,356,-14.551221715837693,34.63783340751499,"John: Thanks, Maria! We had a great time throwing a small party and inviting some veterans to share their stories. It wa"
+D15:14,turn,Maria,15,False,False,0.313,221,8.1425472904314,-10.092731539309577,"Maria: Wow, John, that's really heartwarming! Stories and connections can truly make a difference."
+D15:15,turn,John,15,False,False,0.3315,164,-11.03161615080649,24.10704499223762,"John: Yeah, Maria. It reminded me of that sense of community and togetherness. It made me realize how important it is to"
+D15:16,turn,Maria,15,False,False,0.0659,965,5.091424695703933,14.897137994679788,Maria: Yeah John! It's great to see how your project is making a difference for them. The sense of community and support
+D15:17,turn,John,15,False,False,0.1968,639,-12.093166337943707,32.8637528902439,"John: Thanks, Maria! Your support means a lot. Together, we can make a difference for our veterans!"
+D15:18,turn,Maria,15,False,False,0.239,499,-1.891375108691991,21.89487521727132,"Maria: Yep, John! Keep going and we'll make a difference! I'm currently planning a ring-toss tournament for the homeless"
+D15:19,turn,John,15,False,False,0.3055,252,13.121190314373818,13.52112347024398,"John: Wow, sounds fun! I can't wait to hear more about it. Talk to you soon!"
+D16:1,turn,John,16,False,False,0.1861,663,-12.428049223291582,-0.5237737187254572,"John: Hey Maria, I've been busy doing the petition I started - it's tricky but it's been cool getting back in touch with"
+D16:2,turn,Maria,16,False,False,0.1323,806,-41.783745179355115,-14.582896037830672,Maria: Hey John! Cool that it's going well - you and your friends look like a great team! I'm busy at the shelter gettin
+D16:3,turn,John,16,False,False,0.2097,592,-32.54077943753409,18.774684996710754,"John: Wow, Maria! Raising money is crucial for those in need. Is there any way I can help out with your fundraiser? [sha"
+D16:4,turn,Maria,16,False,False,0.1814,680,-31.53750633425788,19.652082749223432,"Maria: Thanks, John! Appreciate your help. We need to get the word out about the chili cook-off at the fundraiser. Here'"
+D16:5,turn,John,16,False,False,0.2642,395,16.48960542504329,8.005331652868744,"John: Wow, it looks awesome! I'll make sure to spread the word about it. Is there anything else I can do to assist?"
+D16:6,turn,Maria,16,False,False,0.2113,587,-36.977872059827696,-4.0228163925776075,"Maria: Thanks, John! Your help is really appreciated. If you know anyone who might be interested in volunteering for the"
+D16:7,turn,John,16,False,False,0.3322,162,14.010752839974524,4.825893705328027,"John: Yep, Maria! I'll ask around to see if anyone I know wants to help. We'll find some awesome people for the cause. L"
+D16:8,turn,Maria,16,False,False,0.248,461,13.330666099894978,4.20742960638013,"Maria: Way to go, John! Let's help those in need. Thanks for your support!"
+D16:9,turn,John,16,False,False,0.2399,490,11.099641714959569,-1.4225182714045368,"John: No problem, Maria! Working together with passionate people like you is awesome! Let's make a difference."
+D16:10,turn,Maria,16,False,False,0.0511,985,16.492409971313403,-13.200126718893914,"Maria: Yeah, working with passionate people like you is really motivating."
+D16:11,turn,John,16,False,False,0.2789,339,9.832953802056643,-36.3448616368068,"John: Yeah, Maria! We're making a difference and we'll keep it up! Here's a pic of my fam at the beach. [shares image: a"
+D16:12,turn,Maria,16,False,False,0.2398,492,8.479318616078373,-30.406536881448954,"Maria: Wow, John, that pic is gorgeous! It really gives me hope to appreciate the little moments."
+D16:13,turn,John,16,False,False,0.2883,310,20.163146617132238,7.159466839469992,"John: Thanks, Maria! It's moments like these that give me hope too."
+D16:14,turn,Maria,16,False,False,0.3341,157,3.8861576659421844,-7.565435574859961,"Maria: Yeah, John! They give me peace and make me appreciate life."
+D16:15,turn,John,16,False,False,0.3034,260,9.07063328333053,-30.28282485987443,"John: Glad the photo made you feel that way, Maria. Cherish those little moments!"
+D16:16,turn,Maria,16,False,False,0.2301,524,15.720018768099179,1.4407937282897723,"Maria: Thanks, John. I definitely will!"
+D16:17,turn,John,16,False,False,0.3005,271,20.014206194326118,7.448911295649438,"John: Thanks for letting me help, Maria. It's moments like these that make life worth living."
+D16:18,turn,Maria,16,False,False,0.2799,336,6.519398532223537,0.4218754695705694,"Maria: Yep, John. These reminders help us stay motivated to make a positive impact. Well, talk to you soon!"
+D16:19,turn,John,16,False,False,0.2788,341,6.267997025410324,1.5231272600723582,"John: Yeah, Maria! We're really making progress towards making a positive impact. I believe in us! See ya!"
+D17:1,turn,John,17,False,False,0.3685,81,36.91091803945768,-18.39054088849009,"John: Hey Maria, long time no talk! Life's been pretty wild lately. The toughest thing to deal with is that we had to sa"
+D17:2,turn,Maria,17,False,False,0.2247,547,39.58864120391955,-20.037510317968902,"Maria: John, I'm sorry to hear about Max. It can be tough to lose a pet - they're like family. How have you been coping?"
+D17:3,turn,John,17,False,False,0.3223,188,22.487604645018962,7.246616610393297,"John: Hey Maria, thanks for the kind words. We're all still sad about it, but have been comforted by the good times we h"
+D17:4,turn,Maria,17,False,False,0.1492,765,40.27058733902291,-19.032104019849296,Maria: Good to hear that you're finding comfort in the good times you had with Max. Pets really have a way of touching o
+D17:5,turn,John,17,False,False,0.3591,102,40.72814178041146,-13.205791009279462,John: Let's make sure we make progress in the coming weeks to ensure that we honor the memories of our loved ones. Here'
+D17:6,turn,Maria,17,False,False,0.2088,595,33.11835995026276,-22.416116948077367,"Maria: Max looks so peaceful in that photo, just chilling in the backyard. It's nice to remember him like that. It's a g"
+D17:7,turn,John,17,False,False,0.4534,14,29.747190244956442,22.680192358269032,"John: Yeah, that's how we'll think of him - peaceful and happy. He brought us so much joy. It's heartbreaking that he's "
+D17:8,turn,Maria,17,False,False,0.1979,635,32.846311300772,-22.464362990002957,Maria: Max was truly awesome. Let's cherish the lessons he taught.
+D17:9,turn,John,17,False,False,0.5045,5,31.064170315576924,23.39510976886152,John: He really taught us the importance of unconditional love and loyalty. I want my kids to learn that too. Our bond w
+D17:10,turn,Maria,17,False,False,0.3455,133,40.96128662127046,-21.473216787527903,"Maria: That's a great lesson to pass on to your kids, John. Both are really important for strong relationships. Any plan"
+D17:11,turn,John,17,False,False,0.3013,269,46.25610919705225,-16.621626122746047,John: We're considering adopting a rescue dog - for love and to teach our kids responsibility and compassion.
+D17:12,turn,Maria,17,False,False,0.1301,816,47.422716746086415,-18.709450074141817,"Maria: John, that's such a great idea! It gives the pup a loving home and teaches your kids important values. If you nee"
+D17:13,turn,John,17,False,False,0.2773,350,18.018366893706162,3.3681353921407817,"John: Thanks for the offer, Maria! It's so awesome to have friends like you. If we need help, we'll let you know. Apprec"
+D17:14,turn,Maria,17,False,False,0.2943,288,13.88251572399545,2.621549732718431,"Maria: Sure thing, John. Let me know if you need any help."
+D17:15,turn,John,17,False,False,0.2634,401,12.056194299870304,5.767265556626422,"John: Sure thing, Maria. Thanks for the support! It means a lot to me."
+D17:16,turn,Maria,17,False,False,0.2243,548,14.00186570488172,1.4502271188234068,"Maria: No worries, John. I'm here for you. Take care!"
+D18:1,turn,Maria,18,False,False,0.1694,714,-7.402373355795639,-19.98126015976583,"Maria: Hey John, how're you doing? I'm sorry about Max. Losing a pet is tough. Some friends from church and I went campi"
+D18:2,turn,John,18,False,False,0.1403,781,-6.246328664561315,-23.588591328758085,"John: Hey Maria, thanks for your kind words. It's still tough, but I'm finding some comfort in the good memories. Wow, y"
+D18:3,turn,Maria,18,False,False,0.1999,628,-5.7083931758840425,-25.030568495906955,"Maria: Glad you're finding comfort, John. That mountaineering trip sounds amazing. Did you reach the summit? When I was "
+D18:4,turn,John,18,False,False,0.2397,494,2.854026162876896,-34.71975323089863,"John: Thanks, Maria! Yeah, we made it to the top and the view was stunning. It was tough but awesome. Your family trip m"
+D18:5,turn,Maria,18,False,False,0.0846,932,0.18866624823630967,-36.92380397087239,Maria: Hiking to the top and seeing this was awesome! Breath-taking. [shares image: a photo of a waterfall with a bridge
+D18:6,turn,John,18,False,False,0.2423,484,1.9222046521885634,-36.0007425513688,"John: Wow, Maria! That waterfall and bridge look amazing! What a view. How was it being there?"
+D18:7,turn,Maria,18,False,False,0.1505,761,-1.6431811288768963,-38.219483539574675,Maria: I felt like I was in a fairy tale! The water sounded so calming and the surroundings were beautiful. It was truly
+D18:8,turn,John,18,False,False,0.2605,418,28.78916973482202,18.203207002876137,"John: Wow, Maria, that sounds awesome! It seems like nature has a way of calming us down, huh?"
+D18:9,turn,Maria,18,False,False,0.0852,929,-12.384092298999809,-19.93171793415269,"Maria: Yeah, it's like a natural soul-soother when things get tough."
+D18:10,turn,John,18,False,False,0.2011,625,-2.380397015417872,-16.713177812659175,"John: Yeah, for sure. It's like a reset button, you know? Have you ever gone camping or mountain climbing before?"
+D18:11,turn,Maria,18,False,False,0.0295,1001,-8.053328607572329,-24.38074674514248,Maria: I've gone camping a few times but never tried mountain climbing. Sounds thrilling though! Have you been camping b
+D18:12,turn,John,18,False,False,0.2531,442,-3.364955148781775,-16.07392035075377,"John: Yeah, plenty of times. It's an awesome way to get away from it all and be at one with nature. I love how uncomplic"
+D18:13,turn,Maria,18,False,False,0.1723,706,29.260004581169476,17.153039492721774,"Maria: Yeah John, I get it. Being in nature helps us take a break from life's craziness and recognize what truly matters"
+D18:14,turn,John,18,False,False,0.2571,430,2.3954500801909697,-7.32824759090579,"John: Yeah, Maria. It's important to appreciate the small things and find moments of peace amidst chaos. Nature really h"
+D18:15,turn,Maria,18,False,False,0.0117,1009,-28.77709404619061,-45.02040029794691,Maria: Finding my Zen is a mix of things - a moment to myself plus favorite tunes is usually enough. I also enjoy aerial
+D18:16,turn,John,18,False,False,0.093,911,-29.960463600710888,-49.34945000985657,"John: Cool, Maria! Glad you found something that gives you some peace. Do you have a favorite yoga pose?"
+D18:17,turn,Maria,18,False,False,0.2267,542,-27.25838079717287,-52.479428157402616,"Maria: Thanks, John! It's tough to pick just one, but I really enjoy the upside-down poses. They make me feel free and l"
+D18:18,turn,John,18,False,False,0.2653,391,5.548785916639693,-13.344297589142853,"John: Wow, Maria, that sounds awesome! I can imagine that must be challenging, but it's great to see you embracing them."
+D18:19,turn,Maria,18,False,False,-0.0124,1016,-30.01247182287056,-48.15632826056937,"Maria: Thanks, John! It can be tough, but aerial yoga is totally worth it. I love the freedom and connection it brings. "
+D18:20,turn,John,18,False,False,0.2632,403,-0.5262004363384202,-9.216741297662177,"John: Yes, Maria! I'm here for you. Glad you found something that makes you happy. This is what makes me smile. Keep shi"
+D18:21,turn,Maria,18,False,False,0.1192,838,-3.4634617355133956,-30.91642842063835,Maria: Wow! Looks like you had fun - what happened there?
+D18:22,turn,John,18,False,False,0.3891,56,6.46867345688085,27.43060661099304,"John: It was an awesome day at the park with my family. The kids had a lot of fun on the playground, and we had some rea"
+D18:23,turn,Maria,18,False,False,0.3842,61,7.282815985308084,-11.056071938892574,"Maria: Wow, that's great to hear, John! Cherish those family time moments!"
+D19:1,turn,Maria,19,False,False,0.1576,743,-4.317693634141753,-6.521397916837946,"Maria: Hey John, been good since we talked? I got some great news to share - I joined a gym last week! It's been super p"
+D19:2,turn,John,19,False,False,0.1296,818,-18.777687558441844,-39.051178753070005,"John: Congrats, Maria! Sounds like it's been a great experience. Having a positive environment and supportive people can"
+D19:3,turn,Maria,19,False,False,-0.0265,1018,-26.744594643603968,-48.81282532014047,"Maria: Thanks, John! Yeah, it's been awesome. I want to get stronger and improve my endurance, and I'm trying kundalini "
+D19:4,turn,John,19,False,False,0.0835,934,-18.30774915366614,-37.19754864296916,"John: Nice one, Maria! Staying in shape is important to me too. I'm trying out different workout regimes lately. Rock cl"
+D19:5,turn,Maria,19,False,False,0.0064,1012,-25.224869426695275,-35.161903580800136,"Maria: No, I haven't tried it yet. But it sounds like a great way to push yourself. Let me know how it goes if you give "
+D19:6,turn,John,19,False,False,0.2521,447,10.735173287030785,17.735143509273335,"John: Yeah, sure thing. I'll let you know. Oh, also...something massive happened since we last spoke. I got promoted at "
+D19:7,turn,Maria,19,False,False,0.1449,775,-0.831857974409071,36.54164622887602,Maria: Wow John! Congrats on the promotion! Must have taken a lot of work. How did you feel when you found out?
+D19:8,turn,John,19,False,False,0.1912,656,8.180456223639176,19.650575191898817,"John: Thanks, Maria! I was really excited. It feels like all the hard work I've put in has paid off now that I'm an assi"
+D19:9,turn,Maria,19,False,False,0.2784,343,-20.882111669239446,14.610817065268556,"Maria: Wow, John! Congrats on the promotion! What's the backstory on that trophy?"
+D19:10,turn,John,19,False,False,0.271,370,13.876881556466259,-6.6667698595709295,"John: Thanks, Maria! It commemorates my journey. It's a symbol of all the obstacles I had to overcome to get here."
+D19:11,turn,Maria,19,False,False,0.1275,825,21.838962089505948,-19.98348093840865,"Maria: Cool, so you have a reminder of all that. It's good to acknowledge what you've been through and appreciate where "
+D19:12,turn,John,19,False,False,0.2279,535,-0.09572584438646221,39.04980908911999,"John: Yeah, I faced all kinds of hurdles - tech stuff, workplace stuff... but the worst was self-doubt. There were momen"
+D19:13,turn,Maria,19,False,False,0.1119,864,18.830544762754553,-10.920172782304148,"Maria: Wow, John, it's incredible to see how far you've come! Your perseverance and determination is so inspiring. I can"
+D19:14,turn,John,19,False,False,0.2717,365,17.555333408155636,-9.34990253607095,"John: Thanks, Maria! It wasn't easy, but I'm proud of what I achieved. It can be tricky, but having support and believin"
+D19:15,turn,Maria,19,False,False,0.2192,561,26.593486803980202,0.7152307867393872,"Maria: Yeah John, having belief in yourself matters. Plus it helps a lot when you've got loved ones supporting you. What"
+D19:16,turn,John,19,False,False,0.3703,72,2.23570235874433,-12.542481053470565,"John: Definitely, Maria. Support from loved ones is vital. With their trust, we can do anything! I'm really lucky to hav"
+D19:17,turn,Maria,19,False,False,0.0527,982,29.13248675321559,-37.99077825787207,Maria: Nice workspace! When do you usually work?
+D19:18,turn,John,19,False,False,0.1656,725,29.136295326820683,-37.98811719378649,"John: Thanks, Maria! I usually work during regular work hours, but sometimes I bring work home too. [shares image: a pho"
+D19:19,turn,Maria,19,False,False,0.1878,661,23.417595892127284,0.26830288693162796,"Maria: That work setup looks nice, John. How do you manage to balance everything?"
+D19:20,turn,John,19,False,False,0.2611,416,22.391692706429456,1.9720990650504644,"John: Thanks, Maria! It can be challenging, so I try to organize my time and make sure I'm there for the important thing"
+D19:21,turn,Maria,19,False,False,0.1062,880,-26.786305934282897,-26.549504381444265,Maria: Finding balance is crucial. Taking time for ourselves and the important people in our lives is vital.  [shares im
+D19:22,turn,John,19,False,False,0.2619,410,8.897030468152261,-35.85607222987972,"John: Yeah, Maria. Taking time off for ourselves and our fam is so important. It helps us stay connected and appreciate "
+D19:23,turn,Maria,19,False,False,0.2641,396,8.478852927898856,-34.12589132605437,"Maria: Yeah, John! I have a picture from a vacation in Florida. The colors were amazing, and I had a feeling of gratitud"
+D19:24,turn,John,19,False,False,0.3697,75,6.9261044805771155,-34.311374015767946,"John: Wow, Maria! That photo is so stunning. The colors there are so vivid - it must have been amazing! Trips like these"
+D19:25,turn,Maria,19,False,False,0.3459,131,6.680791034927188,-33.70134030969834,"Maria: Thanks, John. That picture is so cute! The kids look so happy splashing in the waves. It must have been such a jo"
+D19:26,turn,John,19,False,False,0.2924,296,5.4298755297939225,28.129082831021055,"John: Yep, it was amazing. Enjoying these special family times is why life is great. Talk to you soon! [shares image: a "
+D20:1,turn,Maria,20,False,False,0.2253,545,7.34405913392369,-1.7853202320059665,"Maria: Hey John, long time no talk! A lot has happened since then. I've been struggling, but I'm focusing on the positiv"
+D20:2,turn,John,20,False,False,0.1672,722,-0.6091695470363827,-4.69770619159034,"John: Hey Maria, sorry to hear that. That's rough, but it's great that you're focusing on the positive. Having support f"
+D20:3,turn,Maria,20,False,False,0.2741,361,0.45034030511354023,-5.550041022741614,"Maria: Hey John, thanks. My family has been there for me all the way. They've been my rock, giving me words of encourage"
+D20:4,turn,John,20,False,False,0.3383,147,4.689567611647437,-11.60086741438659,"John: That's great, Maria! It's such a blessing to have family who always supports us and reminds us that we're not alon"
+D20:5,turn,Maria,20,False,False,0.2968,278,6.714565705112351,-19.868043346419412,"Maria: Wow, John! The energy from the crowd must have unreal! So glad you and your family got to experience that lively "
+D20:6,turn,John,20,False,False,0.1574,745,25.162207401236145,-22.89325716956435,"John: Thanks, Maria! It was definitely an amazing experience. Moments like these remind me to appreciate the ones I love"
+D20:7,turn,Maria,20,False,False,0.1182,842,-34.19227724836383,-12.94292353878864,"Maria: Volunteering at the shelter made me feel great to help, even if just for a bit."
+D20:8,turn,John,20,False,False,0.3121,228,7.43072862623984,-20.77842439369783,"John: Wow, Maria! That's really amazing. It must have felt great to help out. Do you have any special memories from your"
+D20:9,turn,Maria,20,False,False,0.2521,446,-29.826706534139053,40.77077719017142,"Maria: There are so many, but one that stands out was when I met someone special at the shelter. They'd been sad for mon"
+D20:10,turn,John,20,False,False,0.3691,77,5.8728483707260875,-20.967615474659112,"John: That's a really nice memory, Maria! It's amazing how just playing with kids can bring such joy and happiness. It s"
+D20:11,turn,Maria,20,False,False,0.236,503,9.936716620350467,-11.107360519018684,"Maria: No problem, John! It was really nice. Being able to make a difference brings me joy."
+D20:12,turn,John,20,False,False,0.2784,345,23.042418610525306,19.298076773655698,John: It's great knowing that our actions can brighten someone else's life. Keep it up!
+D20:13,turn,Maria,20,False,False,0.2055,609,-0.28333350602631535,2.399236983664184,"Maria: Thanks, John! Gonna continue doing it - it's my way of spreading kindness and positivity."
+D20:14,turn,John,20,False,False,0.1771,689,-0.9328400428565263,3.3764828484909026,"John: Maria, that's great! Your way of passing on kindness and positivity is making a big impact on the world. You're re"
+D20:15,turn,Maria,20,False,False,0.2075,601,4.129860280914625,3.7031100036310103,"Maria: Thanks, John! Your words really mean a lot. It's always nice to know that what I'm doing is making an impact."
+D20:16,turn,John,20,False,False,0.2133,577,12.68701705642253,11.99251537940761,John: You definitely are. Keep going with it!
+D20:17,turn,Maria,20,False,False,0.1981,632,15.476969427344516,1.0217507588494454,"Maria: Thanks, John! I definitely will. Speak to you soon!"
+D20:18,turn,John,20,False,False,0.2078,600,9.427905579019859,-1.5852978534593187,"John: That's awesome, Maria! Keep that positivity going and keep making a difference. Take care!"
+D21:1,turn,Maria,21,False,False,0.4266,24,-32.81482884933336,-23.57541601714036,"Maria: Hey John, long time no see! Sorry I didn't get back to you sooner... So much has happened! Check out these kids I"
+D21:2,turn,John,21,False,False,0.3518,119,35.259706286468344,-6.743909915570928,"John: Hey Maria! Good to hear from you. Those little ones are adorable, any updates on them? How have you been?"
+D21:3,turn,Maria,21,False,False,0.342,141,10.316104409774088,-26.623088928579552,"Maria: Hey John! They were great, their smiles warmed my heart. But something not so great happened yesterday... [shares"
+D21:4,turn,John,21,False,False,0.3044,256,27.27588267480633,11.664703702953927,John: That's so sad. Can I do anything to help? What happened?
+D21:5,turn,Maria,21,False,False,0.1354,798,-14.953563792014867,-16.260251502539205,"Maria: A car ran a red light and hit us, but thankfully everyone is okay. Besides that, my cousin just had a tough time "
+D21:6,turn,John,21,False,False,0.3237,181,-50.18575109400076,-2.324884826382465,John: That's really nice of you. It's important to help family during hard times. How is she doing now?
+D21:7,turn,Maria,21,False,False,0.133,804,-21.03708418734049,-22.53930446941126,"Maria: Things have been tough for her lately. She had to leave and find a new place in a hurry, which has been really st"
+D21:8,turn,John,21,False,False,0.3243,180,22.313156585789123,-32.275644979786314,"John: The houses look real nice. Hopefully, she finds a cozy spot soon."
+D21:9,turn,Maria,21,False,False,0.1449,773,-22.835334816671264,-27.365382154238684,"Maria: Yeah, that's important. A safe home is key."
+D21:10,turn,John,21,False,False,0.2597,419,-50.250083680765194,-2.1420695288270752,"John: Definitely, it's essential for wellbeing. It's great that you're supporting her. Is there anything specific she ne"
+D21:11,turn,Maria,21,False,False,0.176,696,-15.823091751157566,6.902135656993738,Maria: Any resources or organizations you know of that could help her out? Thanks!
+D21:12,turn,John,21,False,False,0.4132,32,16.21890338139291,6.239941329015811,John:  I'll see if I can find any that might be able to assist. Let me know if there's anything else I can do to help!
+D21:13,turn,Maria,21,False,False,0.3027,266,16.338227443092507,4.338617044973529,"Maria: Thanks, John! Really appreciate your offer. Anything you can find would be great."
+D21:14,turn,John,21,False,False,0.3441,136,15.353103210191469,5.618084876075213,"John: Sure, Maria! I'll do my best to find some resources. Helping those in need is important to me too."
+D21:15,turn,Maria,21,False,False,0.0691,960,-26.089664335135858,-16.75231703514975,Maria: I appreciate your kindness and care. It's a wonderful quality to have. [shares image: a photo of a lot of white p
+D21:16,turn,John,21,False,False,0.2931,290,14.719096193031385,8.853637547160725,"John: Thanks for the compliment, I really appreciate it!"
+D21:17,turn,Maria,21,False,False,0.2634,400,-3.6422949429875184,4.5022286917394965,"Maria: No worries, John. Nice moments like these remind me how much kindness and compassion matter. Life can be challeng"
+D21:18,turn,John,21,False,False,0.3548,112,16.22941220904984,-30.058294995900933,"John: Wow, that's awesome! What inspired it?"
+D21:19,turn,Maria,21,False,False,0.1652,727,-38.645750507019635,-23.59819580237527,"Maria: One of the shelter residents, Laura, wrote us a letter expressing their gratitude. The impact we made on their li"
+D21:20,turn,John,21,False,False,0.2688,381,22.548207766734652,19.87187982047475,"John: Wow, that's really amazing to hear. It feels so good to make a positive impact on someone's life."
+D21:21,turn,Maria,21,False,False,0.0241,1003,-33.23977806311421,-10.73784742089883,"Maria: Yeah, that's why I love volunteering! It makes me feel like I'm making a difference, even if it's a small one."
+D21:22,turn,John,21,False,False,0.1511,759,-9.695092557482214,33.51823735441451,"John: Yeah, Maria, keep it up! Even small things can mean a lot. I just participated in a marching event for veterans' r"
+D21:23,turn,Maria,21,False,False,0.2978,277,14.43753016859652,-24.024906690300885,"Maria: Wow, John! What inspired you to join it?"
+D21:24,turn,John,21,False,False,0.2197,558,-7.199531535410295,30.469510384051844,John: I've always had a great respect for our military and wanted to show my support. I think it's important to stand up
+D21:25,turn,Maria,21,False,False,0.2128,580,10.332255782882603,-4.1799891771429705,"Maria: Wow, John! It's great to see you standing up for your beliefs."
+D21:26,turn,John,21,False,False,0.2288,530,-9.041855756779839,8.68819302183166,"John: Thanks Maria, it was amazing being around others who shared the same values and passion as me. It reminded me how "
+D21:27,turn,Maria,21,False,False,0.163,735,15.525534428209449,-11.84339182925558,"Maria: That's awesome, John! Surrounding yourself with determined people striving for the same goals can be really motiv"
+D21:28,turn,John,21,False,False,0.2536,439,13.977467021037992,9.453678898892612,"John: Thanks, Maria! It really is. Striving for progress is crucial."
+D21:29,turn,Maria,21,False,False,0.1776,688,10.318328893151016,-0.3988963804453606,"Maria: Yep John, Let's keep up the good work and make a difference. Talk to you soon!"
+D22:1,turn,John,22,False,False,0.1324,805,16.299110377742892,50.33811106280881,"John: Since the last chat, I've been thinking about how education and infrastructure shape communities. It's so sad how "
+D22:2,turn,Maria,22,False,False,-0.0207,1017,-17.774497016434136,-4.37302492941505,Maria: I totally agree. They play a crucial role in shaping communities. It's unfortunate to witness the negative effect
+D22:3,turn,John,22,False,False,0.2304,523,6.989879757817522,7.047460259283857,"John: Your support means a lot. Feeling like it's an uphill battle is tough, but it's great to know there are people out"
+D22:4,turn,Maria,22,False,False,0.0568,977,-4.930375076592929,11.45656516679747,"Maria: John, you got this! It's great to have a support system while tackling tough stuff. I'm here to lend an ear or he"
+D22:5,turn,John,22,False,False,0.227,541,-16.03210752655899,2.0467926740671363,"John: I appreciate it. It's really uplifting hearing from you. I sometimes doubt if I'm making a difference, but knowing"
+D22:6,turn,Maria,22,False,False,0.1376,789,5.192266440105742,-32.3306138213417,Maria: That picture is awesome! Your family looks so stoked - your trip must have been incredible! They obviously motiva
+D22:7,turn,John,22,True,True,0.2764,354,7.064812860668485,-31.801980291138182,"John: Thanks, Maria! That picture was from a trip we took last year for my daughter Sara's birthday - so much fun and go"
+D22:8,turn,Maria,22,False,False,0.0859,925,16.673041720884495,-11.680144747610699,"Maria: Yeah, memories and motivators definitely help us stay on track and keep us going."
+D22:9,turn,John,22,False,False,0.2045,611,-16.526103101609657,2.6493416956798055,"John: Yeah, for sure! When times get hard, I look at it and remember why I'm doing what I'm doing. My family is my motiv"
+D22:10,turn,Maria,22,False,False,0.0454,991,-21.405175452212294,-8.173962411229274,"Maria: I'm inspired by chatting to people, volunteering, and listening to music. Anything else that keeps you inspired?"
+D22:11,turn,John,22,False,False,0.368,82,17.134839651459274,27.48122902098892,"John: My family, exercise, and spending time with friends, for sure."
+D22:12,turn,Maria,22,False,False,0.244,476,13.536235625278971,-13.050565374102407,"Maria: That's great, John! It's true, we all have our own special sources of inspiration that keep us going."
+D22:13,turn,John,22,False,False,0.3168,207,14.174191257023539,-12.998987181507502,"John: Definitely, Maria! Finding those special sources is key for staying motivated and tackling challenges. It's great "
+D22:14,turn,Maria,22,False,False,0.2225,552,14.394588630381902,-14.153088670479333,"Maria: Yeah, John, those little things can spark our enthusiasm and motivate us. It's incredible how something as simple"
+D22:15,turn,John,22,False,False,0.2945,287,11.652122501731727,-34.40172784492685,"John: Yeah, Maria. Little things like this can make a big impact in how we think. Oh, and here's a pic I got from my wal"
+D22:16,turn,Maria,22,False,False,0.079,942,-10.228396639836815,-34.44532608059997,Maria: That picture is amazing! The colors are so vibrant - really shows the calmness of the ocean. How often do you get
+D22:17,turn,John,22,False,False,0.2913,299,14.813369893845167,-4.953239651511093,"John: Thanks, Maria! I see them at least once a week. It's a good way to disconnect, think, and find peace in this crazy"
+D22:18,turn,Maria,22,False,False,0.2012,623,-44.638683107936046,-27.42727970532603,"Maria: That's great practice, John. Taking time to detach and find peace is important in this crazy world. I've been tak"
+D22:19,turn,John,22,False,False,0.2395,496,15.589635661229364,-0.13668505507538098,"John: Thanks, Maria. Appreciate it. Great talking to you. Gotta go. Stay safe and chat soon!"
+D22:20,turn,Maria,22,False,False,0.2278,536,16.31564401677364,-0.6202395208945477,"Maria: Hey John, stay safe. Chat soon!"
+D22:21,turn,John,22,False,False,0.3616,99,17.1552560388796,-1.6085366646836794,"John: Take care, Maria. Catch you soon!"
+D23:1,turn,John,23,False,False,0.244,477,12.909353931524983,21.929943719109147,"John: Maria, since we talked, it's been tough. My old area was hit by a nasty flood last week. The infrastructure wasn't"
+D23:2,turn,Maria,23,False,False,0.2615,414,27.212487666379587,10.976431929074176,"Maria: Sorry to hear about what happened in your area, John. That must have been tough for you and everyone there. Is th"
+D23:3,turn,John,23,False,False,0.2106,589,19.12922366497773,3.484789818519903,"John: Thanks a lot, Maria. Your offer means a lot to me. I'm getting people together to chat about this and discuss pote"
+D23:4,turn,Maria,23,False,False,0.1999,629,1.8335095119807259,12.468648813334804,"Maria: Hey John, I'm down to join the meeting and contribute to making our community better. Let's do this!"
+D23:5,turn,John,23,False,False,0.3034,261,10.451363434212691,-5.941001920497403,"John: Nice work, Maria! Your determination never ceases to amaze me. Let's get to work!"
+D23:6,turn,Maria,23,False,False,0.1832,673,-1.9148070731733822,0.26145192413515206,"Maria: Definitely, John! Your commitment to helping others is inspiring. It's great to have a friend like you who shares"
+D23:7,turn,John,23,False,False,0.2324,516,7.4470848113797725,4.013546713348462,"John: That means a lot, Maria. Your support and friendship mean everything. Together, we can really make a difference an"
+D23:8,turn,Maria,23,False,False,0.1763,693,-1.6683881998120154,12.962267843108544,"Maria: John, let's keep working together to make a difference in our community. Our actions, no matter how small, can ha"
+D23:9,turn,John,23,False,False,0.2762,355,14.786042915248112,17.184668686637274,"John: Definitely, little steps count! We can really make a difference together - let's do it!"
+D23:10,turn,Maria,23,False,False,0.0125,1008,-6.460702502824412,5.14888516048979,"Maria: Yep, let's create a positivity ripple! Little acts of kindness and helping hands can really transform lives. Let'"
+D23:11,turn,John,23,False,False,0.2677,382,16.22798200999583,15.819464362794845,"John: Yeah, let's work hard to help those around us. We can make a difference!"
+D23:12,turn,Maria,23,False,False,0.2195,559,12.002223845533429,-6.196067528889456,"Maria: Yeah, John! Change starts small, so with hard work, we can really make something great. I'm glad to have you here"
+D23:13,turn,John,23,False,False,0.1825,675,8.37222673680354,8.143734589067297,"John: Thanks, Maria. Your support means a lot and it's awesome to have you by my side in our community work. Let's keep "
+D23:14,turn,Maria,23,False,False,0.0466,989,-19.392453831566133,-42.93450872564259,"Maria: For sure! We can keep doing great stuff and making a difference. Well, I'm off to have dinner with some friends f"
+D24:1,turn,John,24,False,False,0.3155,213,-13.017401510200688,24.1531199930812,"John: Hey Maria, last week was really eye-opening. I visited a veteran's hospital and met some amazing people. It made m"
+D24:2,turn,Maria,24,False,False,0.2384,501,3.394267080249022,-24.80117543922057,"Maria: Wow, John! That sounds awesome. It's so important to appreciate and support those who served in the military. Did"
+D24:3,turn,John,24,False,False,0.263,405,-17.605005073759916,35.694459397629565,"John: I heard some cool stories from an elderly veteran named Samuel. It was inspiring and heartbreaking, but seeing the"
+D24:4,turn,Maria,24,False,False,0.0845,933,-37.3783018219383,-7.853123522939816,Maria: It's inspiring to see the resilience of the veterans in your group. Their stories are both inspiring and heartbre
+D24:5,turn,John,24,False,False,0.2835,324,4.062897787880357,10.345839883115817,"John: Thanks, Maria! It's great to be part of this organization and work with such passionate people. We're like a famil"
+D24:6,turn,Maria,24,False,False,0.1102,872,-7.519834497746845,-29.51541139070355,"Maria: Yeah, last weekend I had a picnic with some friends from church. We chilled under the trees, played games, and at"
+D24:7,turn,John,24,False,False,0.2883,311,18.132073111137625,-30.704677172282526,John: Looks fun! What games did you all play?
+D24:8,turn,Maria,24,False,False,0.1947,646,-4.589176887518332,-29.841779931234978,Maria: Some fun ones like charades and a scavenger hunt. We all had a good laugh!
+D24:9,turn,John,24,False,False,0.239,498,9.266894563379678,24.091918862680185,John: Sounds like a blast! It's always great to have fun and bring out everyone's creative and silly sides with games li
+D24:10,turn,Maria,24,False,False,0.0956,904,-3.8496608087244466,-30.67635275642337,Maria: This looks like fun! Where did you see that?
+D24:11,turn,John,24,False,False,0.3417,143,10.995485250843577,29.209308119322202,John: There were arts and crafts at a community event last month. There were fun activities and games for families and e
+D24:12,turn,Maria,24,False,False,0.092,915,-2.059539188993365,-27.681188036998407,"Maria: Wow, great idea! Connecting with others and discovering fun activities is always awesome. It's really cool how yo"
+D24:13,turn,John,24,False,False,0.2808,332,15.782902971627923,-3.1469939331498695,"John: Thanks, Maria! I couldn't agree more. Life's too short, let's have some fun!"
+D24:14,turn,Maria,24,False,False,0.2562,433,-0.9169969997182509,-12.40829974499975,"Maria: Sure, John! I'm glad we both understand the importance of making connections and enjoying life's simpler moments."
+D24:15,turn,John,24,False,False,0.2968,281,-1.9068627916101817,6.757527364378468,"John: Yep, Maria! That's why it's important to keep spreading positivity and making a difference."
+D24:16,turn,Maria,24,False,False,0.2991,273,-2.39422741528042,3.5554838412515197,"Maria: Definitely, John! Doing good and helping others brings joy. Even little acts of kindness can have a big effect. L"
+D24:17,turn,John,24,False,False,0.2702,373,-2.358158803222291,4.888386598518136,"John: Yep, Maria! Those things really matter. Little acts of kindness can really brighten someone's day. Let's keep spre"
+D25:1,turn,John,25,False,False,0.1684,718,-4.148396197003096,-5.847079739640836,John: Hi Maria! It's so good to talk again. A lot has changed since last time. I'm really enjoying my new job. My team h
+D25:2,turn,Maria,25,False,False,0.1474,769,-11.35450200978086,-24.679062288269783,"Maria: Hey John, glad work is going well! Having a good team is so important. I had a great experience last weekend hiki"
+D25:3,turn,John,25,False,False,0.2055,608,-4.935602850622842,-23.37779002219466,John: Sounds like you had a great time! What inspired you to go on the hike?
+D25:4,turn,Maria,25,False,False,0.1323,807,-11.579384249811074,-27.37178045673903,"Maria: I wanted to make connections, laugh together and take in nature's beauty. Uplifting!"
+D25:5,turn,John,25,False,False,0.1582,740,-5.1134745458161515,-23.543548227293492,"John: Wow Maria, it sounds like you had a great time! Connecting with good people and taking in the beautiful views real"
+D25:6,turn,Maria,25,False,False,0.2316,520,2.3504206960946226,-9.942811583342042,"Maria: Thanks, John! Reaching the top was amazing - the view was breathtaking! Seeing how huge the world is made me feel"
+D25:7,turn,John,25,False,False,0.1696,713,27.797208178790623,-2.579879164110854,"John: Wow, Maria, that sounds incredible! It's amazing how nature can make us feel so small and yet so connected to some"
+D25:8,turn,Maria,25,False,False,0.1205,835,-34.57677193713771,-18.5601863292192,Maria: Gonna explore more and volunteer at shelters next month. Can't wait!
+D25:9,turn,John,25,False,False,0.208,598,9.975303949694732,-15.0783529634799,"John: Woohoo, Maria! Super pumped for your next adventure and for putting your positivity out there. Keep up the awesome"
+D25:10,turn,Maria,25,False,False,0.0598,973,-30.815164390277133,-51.13103931246359,"Maria: Thanks, John! Is it a martial arts place or a yoga studio? It looks awesome!"
+D25:11,turn,John,25,False,False,0.0486,986,-32.089345945885746,-50.07627949687066,"John: Yup, it's a yoga studio I go to often. The vibe is really chill and the instructors are awesome."
+D25:12,turn,Maria,25,False,False,0.2231,551,-24.554641068991856,-42.6466982278065,"Maria: Cool, John! That definitely makes the workout experience more enjoyable. Do they offer a variety of classes?"
+D25:13,turn,John,25,False,False,0.1913,655,-35.07223286606334,-51.29318902889735,"John: Yeah, they offer a a bunch, like yoga, kickboxing, and circuit training. It keeps things interesting!"
+D25:14,turn,Maria,25,False,False,0.0851,930,-24.521463447234822,-41.847429030006246,"Maria: Cool, John! Trying new classes sounds like a fun way to switch up your exercise routine - I should give it a go!"
+D25:15,turn,John,25,False,False,0.0778,949,-31.027657707026545,-46.83007619038241,"John: Yeah, Maria! Trying new stuff is a great way to push yourself and mix things up. Let me know if you need any sugge"
+D25:16,turn,Maria,25,False,False,0.1111,868,-24.253979730712413,-40.55712428579644,Maria: Looks fun! What other classes have you done?
+D25:17,turn,John,25,False,False,0.1035,889,-30.7958326162351,-41.74590937796393,"John: I've done weight training so far too. It was challenging but peaceful, kinda like yoga."
+D25:18,turn,Maria,25,False,False,0.1044,885,-30.55150737232374,-46.383466569355654,"Maria: Wow, John! That's great. Yoga is a great way to relax and concentrate, and joining a new class might be a good op"
+D25:19,turn,John,25,False,False,0.2316,519,13.966654102254774,13.497610776159519,"John: Yeah, it's been great for me. Let me know if you need any advice to get started."
+D25:20,turn,Maria,25,False,False,0.1841,670,-9.154896708297377,12.584075552762872,"Maria: Cheers, John! I'll let you know. I'm off to bake some cakes. Talk to you soon!"
+D26:1,turn,Maria,26,False,False,0.157,747,-2.4149889371452207,-2.86059864384115,"Maria: Hey John, I'm doing ok - hope you are too. Some interesting stuff has been going on; last week I dropped off that"
+D26:2,turn,John,26,False,False,0.1178,844,-12.110696627502653,4.012247752995595,"John: Hey Maria, that's awesome! I'm really inspired by your drive to make a difference. You mentioned your work at the "
+D26:3,turn,Maria,26,False,False,0.2103,590,-11.732307816902003,17.146421373817226,"Maria: Wow John, joining the fire brigade? That's great! How's it been so far?"
+D26:4,turn,John,26,False,False,0.1281,823,-37.877470648115775,2.8193837556595476,"John: Thanks, Maria! It's been tough, but really rewarding. The training was intense and taxing, but it changed my view "
+D26:5,turn,Maria,26,False,False,0.3378,150,21.056414854326942,-12.487220970044802,"Maria: Wow, John! What was it like being part of that rescue mission?"
+D26:6,turn,John,26,False,False,0.3231,184,32.417400015961285,34.43858260831062,"John: It was chaotic when we arrived, but we pulled together. I got a surge of energy and purpose, and we were able to s"
+D26:7,turn,Maria,26,False,False,0.2328,513,9.924802804619691,-9.373700792794102,"Maria: Wow John, that's intense! Helping out like that takes guts - it's inspiring to hear about the difference you made"
+D26:8,turn,John,26,False,False,0.4021,43,26.079951050045857,4.9814671456336,"John: Thanks, Maria! It was an adrenaline rush, and I couldn't have done it without them. We trust and rely on one anoth"
+D26:9,turn,Maria,26,False,False,0.2457,469,11.884977443603885,8.526464839120543,"Maria: Sounds great, John! It must feel incredible to have a supportive team like that."
+D26:10,turn,John,26,False,False,0.2354,504,-8.837206821106651,26.87652819287295,"John: Yeah, it really does feel helpful, Maria. We have different skills and talents, but they all contribute to serving"
+D26:11,turn,Maria,26,False,False,0.0681,962,-19.204520954176154,7.658242277311419,Maria: Glad you've found that same strong bond. Having friends you can rely on makes a huge difference.
+D26:12,turn,John,26,False,False,0.2397,493,4.570046960463495,11.995457382089791,"John: Yeah, Maria! It's nice to know we're all in this together, striving to keep our community safe. I find it fulfilli"
+D26:13,turn,Maria,26,False,False,0.1035,890,-8.394013033002167,-0.5236663015030533,"Maria: Yeah John! It feels great to help people, and you're so awesome for it! Here's a shot I got when I volunteered. R"
+D26:14,turn,John,26,False,False,0.2709,371,9.120701909053599,-30.813743414155628,"John: That's a cool photo, Maria! Small acts like that can really make a difference. Keep it up!"
+D26:15,turn,Maria,26,False,False,0.202,622,11.793707648560018,-3.338905110451071,"Maria: Thanks, John! I totally agree, so I'm gonna keep it up."
+D26:16,turn,John,26,False,False,0.2338,509,9.069255765419841,-0.7038324532411255,"John: Way to go, Maria! Keep on being positive and making a difference. You're doing great!"
+D26:17,turn,Maria,26,False,False,0.1592,737,9.799455045808712,3.656267527448479,Maria: Thanks John! Your support means a lot to me. I'll definitely keep on going. Talk to you soon!
+D27:1,turn,John,27,False,False,0.1574,744,-11.932135536148595,31.718020806534216,"John: Hey Maria, hope you're doing OK. I had to share something cool with you - I asked family and friends to join the v"
+D27:2,turn,Maria,27,False,False,0.2035,614,-37.03208608415687,-11.02198199640054,"Maria: Wow, John! Way to go helping veterans! I'm doing my part too, volunteering at a homeless shelter. It's so rewardi"
+D27:3,turn,John,27,False,False,0.3098,234,7.067486839448586,-29.745840524896586,"John: Maria, that's great! That picture shows a lot of joy. What got you started at that place?"
+D27:4,turn,Maria,27,False,False,0.0783,945,-36.80845389886773,-13.514085654716384,Maria: I started volunteering here about a year ago after witnessing a family struggling on the streets. It made me want
+D27:5,turn,John,27,False,False,0.2551,436,11.042334846774313,-7.714541140658781,"John: Wow, Maria! You really made an impact – it's awesome! I seriously admire what you do."
+D27:6,turn,Maria,27,False,False,0.2248,546,3.321974379508846,2.135814104059512,Maria: Thanks John. That really means a lot. It's been tough but knowing I can make a difference keeps me motivated. [sh
+D27:7,turn,John,27,False,False,0.3023,267,-16.87684327901352,11.573596139229416,"John: Maria, what's the deal with that note? Who wrote it and what does it say?"
+D27:8,turn,Maria,27,False,False,0.124,831,-38.6650881013034,-24.59882876384983,"Maria: One of the residents at the shelter, Cindy, wrote it. It's a heartfelt expression of gratitude and shows the impa"
+D27:9,turn,John,27,False,False,0.1562,751,-12.66714924464118,28.857759175229585,"John: Wow, Maria, that's so cool that you're making a difference like that! You're so inspiring. Last week, we had a mea"
+D27:10,turn,Maria,27,False,False,0.0981,900,-28.274204916116688,-6.078622369018903,Maria: That's so moving! How did they react when they saw it?
+D27:11,turn,John,27,False,False,0.4264,26,32.65010580645131,28.75528510026717,John: They were awestruck and humbled.
+D27:12,turn,Maria,27,False,False,0.0757,951,-15.939594265446894,27.84885449641875,Maria: Imagining visiting a military memorial makes me feel humble too. It's important for younger generations to rememb
+D27:13,turn,John,27,False,False,0.2624,408,-8.348782976979034,28.536216155244208,"John: Yeah, totally! Showing them how to respect and appreciate those who served our country is important. It was a movi"
+D27:14,turn,Maria,27,False,False,0.1758,697,-15.149997026667622,30.62801708358669,"Maria: Yeah John, it's super important to teach kids about veterans and what they did for us. You're doing a great thing"
+D27:15,turn,John,27,False,False,0.1934,648,10.307993193183988,9.151989733388897,"John: Thanks, Maria. Appreciate your support. It's amazing what teamwork can accomplish!"
+D27:16,turn,Maria,27,False,False,0.0666,964,11.59292371016802,-15.424083853002472,"Maria: Yeah, we can really get amazing stuff done together. We can do this!"
+D28:1,turn,John,28,False,False,0.2346,506,36.50333414035515,10.89840435212377,"John: Hey Maria, great chatting with you again! Crazy thing happened since we last talked. I lost my job at the mechanic"
+D28:2,turn,Maria,28,False,False,0.2012,624,23.641846967821063,-14.439853367600506,"Maria: Sorry to hear about your job, John. I can only imagine how tough it must be. How are you holding up?"
+D28:3,turn,John,28,False,False,0.118,843,40.68207244264628,13.45393311036741,"John: Thanks for your care, Maria. It's been tough but I'm trying to stay up. I've been looking into some opportunities "
+D28:4,turn,Maria,28,False,False,0.2473,464,18.217243730013877,-16.64359238379716,"Maria: Hey John, glad you're looking into other avenues. Any promising leads come up?"
+D28:5,turn,John,28,False,False,0.0863,924,40.02980764187008,12.16477596505517,John: Thanks Maria! I may have found a job at a tech company I like that needs my mechanical skills for their hardware t
+D28:6,turn,Maria,28,False,False,0.1332,803,-18.97058122148936,-0.15892423183718613,"Maria: Wow, John, that sounds like the perfect job for you! You're so adaptable, I'm sure you'll do great. Good luck!"
+D28:7,turn,John,28,False,False,0.2481,460,10.050501565598907,5.961644291385724,"John: Thanks, Maria! I appreciate your support, it really means a lot."
+D28:8,turn,Maria,28,False,False,0.1449,774,-6.698384792308061,-8.707732682160382,"Maria: Hey John, I'm here for you! Staying positive makes a big difference, even in tough times. Yesterday, I took up so"
+D28:9,turn,John,28,False,False,0.2715,366,11.343348460061847,-10.726017102289116,"John: Wow, Maria! That's great. Glad it was rewarding for you."
+D28:10,turn,Maria,28,False,False,0.1997,630,-10.057091222586429,-5.718293650539568,"Maria: Thanks, John! These moments remind me of how important kindness and compassion are. Have you had any volunteer ex"
+D28:11,turn,John,28,False,False,0.1614,736,11.455644841605844,33.17754006048053,"John: I haven't been able to volunteer much lately, but I definitely care about it. Last year, I helped renovate a rundo"
+D28:12,turn,Maria,28,False,False,0.2877,312,8.400254001828523,-11.190820894763789,"Maria: John, that's great! Must be really satisfying to witness the positive effect it's having on your hometown."
+D28:13,turn,John,28,False,False,0.2856,318,11.07297267878124,14.94063336938568,John: Yeah! It was really cool to see everyone come together and help out - it's been amazing to see it so busy!
+D28:14,turn,Maria,28,False,False,0.1881,660,12.179521623075336,-7.898520239909542,"Maria: Wow, John, awesome job! Keep doing what you're doing - you're making a real difference!"
+D28:15,turn,John,28,False,False,0.2514,451,14.89176973863119,11.861320735392948,John: It's really encouraging to hear that. I'll keep pushing forward and doing my best.
+D28:16,turn,Maria,28,False,False,0.0445,993,14.449272081108157,-9.23092855746368,Maria: You got this! You're inspiring and keep making a difference.
+D28:17,turn,John,28,False,False,0.2511,452,15.054753312224602,10.8969614957611,John: I appreciate it! Your words are really motivating.
+D28:18,turn,Maria,28,False,False,0.2613,415,11.512836355983028,3.6511327978868477,"Maria: No worries, John. I'm here to support you. If there's anything else I can do, just let me know."
+D28:19,turn,John,28,False,False,0.2966,283,10.612869705433024,4.913757937564318,"John: Thanks, Maria. Your support means a lot to me. If I need anything, I'll be sure to reach out."
+D29:1,turn,Maria,29,False,False,0.1557,752,-38.370781320824264,-10.745019555238342,"Maria: Hey John, what's been going on? I just wanted to check in. Last week was wild - I volunteered at the homeless she"
+D29:2,turn,John,29,False,False,0.154,753,-10.989827299163753,0.16408935369818953,John: Hey Maria! Congrats on the recognition! It's really touching to see how much you're doing to help out. Last weeken
+D29:3,turn,Maria,29,False,False,0.2582,426,-11.766899430194318,-10.628166133880923,"Maria: John, that sounds inspiring! Community events like that are always amazing. This pic is heartwarming, that little"
+D29:4,turn,John,29,False,False,0.2905,302,-4.883844199159828,40.57121253433134,John: I set up a 5K charity run in our neighborhood. It was all for a good cause - to help out veterans and their famili
+D29:5,turn,Maria,29,False,False,0.1783,687,-13.003156705871039,-8.536839384310957,"Maria: John, that's awesome! That is such an important cause. It's an honor to know someone like you who takes initiativ"
+D29:6,turn,John,29,False,False,0.2121,585,-10.171292771947808,23.16538401270227,"John: Thanks, Maria! It means a lot to me. It was hard work - getting sponsors, coordinating with the city, and spreadin"
+D29:7,turn,Maria,29,False,False,0.2122,584,21.792507733738937,-20.885822481200293,"Maria: Wow, John, that sounds like a lot of effort! Your dedication definitely paid off. Were there any challenges along"
+D29:8,turn,John,29,False,False,0.2394,497,-35.04701104538719,15.952030944205584,"John: Definitely, Maria! Getting sponsors was difficult. I had to reach out to several businesses through different mean"
+D29:9,turn,Maria,29,False,False,0.1921,650,21.673566461035115,-21.29320303114927,"Maria: Wow, John! You really overcame those challenges. Have you done events for any other causes?"
+D29:10,turn,John,29,False,False,0.2691,380,-13.698754833391353,41.21032724805431,"John: Yep, we worked with a local organization that helps victims of domestic abuse. We raised awareness and funds at th"
+D29:11,turn,Maria,29,False,False,0.1968,638,-14.32155049005071,41.98717901349164,"Maria: Oof, John, that's really sad. Domestic abuse is horrible. You did great raising awareness and funds. It's importa"
+D29:12,turn,John,29,False,False,0.2491,458,7.911073275600869,12.54243065664881,"John: Thanks, Maria. It's a tough issue, but we've gotta do what we can. It's really wonderful to see people come togeth"
+D29:13,turn,Maria,29,False,False,-0.0014,1014,2.366138884362959,14.914867986678573,"Maria: Agree, John! It's great to see community power in action. Let's keep spreading awareness and supporting causes li"
+D29:14,turn,John,29,False,False,0.2177,564,1.2326797501272546,10.041718476595719,"John: Yeah Maria! I totally agree! Together, we can do so much. Let's keep spreading the good vibes and making our commu"
+D29:15,turn,Maria,29,False,False,0.0539,981,15.494664185878083,-8.050706024164048,Maria: You rock! Let's keep spreading positivity and making a difference. We got this!
+D29:16,turn,John,29,False,False,0.3318,163,17.473997766762487,5.876216809862088,"John: Yeah, we got this. Thanks for your help!"
+D29:17,turn,Maria,29,False,False,0.1639,732,3.583718693612528,-3.5915864506202806,"Maria: Yeah, John! It's really cool to have a friend like you who's just as passionate and motivated. Let's talk again s"
+D29:18,turn,John,29,False,False,0.3062,248,5.038782056914388,-4.181452084496843,John: Yeah Maria! Friends like you make a big difference. Talk to you later!
+D30:1,turn,Maria,30,False,False,0.2446,471,42.876434552387124,-26.4359960491134,Maria: Hey John! Long time no talk! Guess what - I got a puppy two weeks ago! Her name's Coco and she's adorable. [share
+D30:2,turn,John,30,False,False,0.1861,664,42.11319802332501,-27.492120666720812,"John: Wow, Maria! Coco looks so adorable! She seems so happy in that photo. How's it been having her around?"
+D30:3,turn,Maria,30,False,False,0.2456,470,-0.7675458288330299,-8.125352634607578,"Maria: Thanks, John! It really brings joy to my life; she's always there to greet me when I come home. It's definitely b"
+D30:4,turn,John,30,False,False,0.2841,322,40.047191639653725,-17.512548261436955,John: That's great! Pets are the best for lifting our spirits. I'm always still thinking about Max- here's a pic of him.
+D30:5,turn,Maria,30,False,False,0.1755,698,29.905873244783628,-24.442070103549945,"Maria: Aww, he looks so cute in that pic! He obviously brought you lots of joy. What's your best memory with him?"
+D30:6,turn,John,30,False,False,0.2719,364,-6.721796436791382,-19.45071371575218,"John: Thanks, Maria! Max and I had a blast on our camping trip last summer. We hiked, swam, and made great memories. It "
+D30:7,turn,Maria,30,False,False,0.1659,723,-7.559492173362868,-19.00680124533723,"Maria: Wow, John, sounds like you and Max had a great time! Camping with pets can be so soul-nourishing, right?"
+D30:8,turn,John,30,False,False,0.2905,301,0.4245427976729397,-32.77681461224488,"John: Definitely, Maria! It was so chill. Being out in nature, away from all the noise and taking some quality time was "
+D30:9,turn,Maria,30,False,False,0.3044,255,7.6038193472373035,-12.771210007994409,"Maria: Wow, John! Sounds awesome! I can imagine that it felt good to tune out and get lost in nature!"
+D30:10,turn,John,30,False,False,0.2288,529,15.123684060830419,-33.53877664304571,"John: Yeah, it was like restarting my mind and spirit. It's amazing how peaceful and pretty it can be. It made me rememb"
+D30:11,turn,Maria,30,False,False,0.0589,976,-12.286710174137848,-31.19965465288437,"Maria: Yeah, nature is amazing like that. It's like a reset for our souls and your photos capture it."
+D30:12,turn,John,30,False,False,0.2396,495,10.887662596060451,-30.386548548872838,"John: Thanks, Maria! I'm glad my photos can capture that feeling. They help me take a step back and appreciate the littl"
+D30:13,turn,Maria,30,False,False,0.251,453,22.625063184203416,-3.817234876892257,"Maria: Sorry to hear that, John. Is there anything on your mind lately?"
+D30:14,turn,John,30,False,False,0.3571,109,22.484882851766624,27.762632946331145,"John: Lately, I've been stumped about something. Don't feel like I'm making much of an impact here, which has me questio"
+D30:15,turn,Maria,30,False,False,0.1787,685,-13.072546540072322,48.564703241263935,"Maria: Hey John, I understand how you feel. It's tough when you start questioning that. But remember, even small things "
+D30:16,turn,John,30,False,False,0.1989,631,24.635771864092863,28.129803397058115,"John: Thanks for understanding. I just want to positively affect people and the world, but it feels like I'm stuck. I ne"
+D30:17,turn,Maria,30,False,False,0.0025,1013,25.569272711613028,-16.789023229244382,"Maria: Yeah, it can be tough. Taking small steps can help. Have you thought about any ideas for how to channel your ener"
+D30:18,turn,John,30,False,False,0.3201,193,13.890670356967231,37.754007313669135,John: Lately I've been exploring options. One idea I had was to join local organizations or volunteering programs. Maybe
+D30:19,turn,Maria,30,False,False,0.112,863,-13.412329656426891,9.335198491154003,"Maria: Sounds like a great plan, John! That could definitely help you make a difference. You can meet like-minded people"
+D30:20,turn,John,30,False,False,0.3733,71,-4.078158126701011,-46.419350223054956,"John: Yeah, Maria, that's a good idea. I'll make a list of the ones that suit what I believe in and reach out for more i"
+D30:21,turn,Maria,30,False,False,0.2573,429,13.144535829200484,2.3314899094540125,"Maria: No worries, John. I'm happy to help. Let me know if you need anything else. Keep going, you can do it!"
+D30:22,turn,John,30,False,False,0.2775,348,5.566444644148963,3.4584804518282746,"John: Thanks for your kind words, Maria! I'll let you know if I need anything else. Keep being positive and kind, you're"
+D30:23,turn,Maria,30,False,False,0.1979,636,4.168728257826354,4.768167872983718,"Maria: Thanks, John. Your words mean a lot. I'll definitely keep spreading positivity. Take care!"
+D31:1,turn,John,31,False,False,0.3304,169,11.121606936838079,37.26039922299855,"John: Hi Maria, since we last chatted, I'm volunteering as a mentor for a local school. It's really rewarding to see how"
+D31:2,turn,Maria,31,False,False,0.2648,393,47.615290225694274,-20.14215217046926,"Maria: Wow, John! You're doing great things. Kudos for helping kids learn. On another note, I just adopted this cute pup"
+D31:3,turn,John,31,False,False,0.4227,28,42.33296222032459,-23.119248255417624,"John: Wow, Maria, how cute! What's her name? Do she and your other dog get along?"
+D31:4,turn,Maria,31,False,False,0.2415,488,43.90667784556021,-23.756082609714344,Maria: Her name is Shadow! She's full of energy and always puts a smile on my face. She's been a great addition to my li
+D31:5,turn,John,31,False,False,0.2886,308,42.52448970153365,-14.465709104944604,"John: Aww, that sounds adorable! Animals really bring a lot of joy and love, don't they? Did you have any pets growing u"
+D31:6,turn,Maria,31,False,False,0.0937,908,38.28509917653727,-28.968456000762565,"Maria: No, I didn't. But having a furry pal definitely brightens my days."
+D31:7,turn,John,31,False,False,0.2617,412,47.982014249039096,-16.691614589135966,"John: They sure do!  I'll have to look into shelters near me soon, it would be great to have a new pup in the house."
+D31:8,turn,Maria,31,False,False,0.2422,485,48.99643317401737,-22.039823314125194,"Maria: Yeah, John! Pets are great at making you feel loved. It's awesome having them around, they bring so much joy! How"
+D31:9,turn,John,31,False,False,0.3646,90,47.9009233317481,-20.901573402249895,John: They're doing great - there's been a real improvement in their confidence and skills. It was so amazing to see one
+D31:10,turn,Maria,31,False,False,0.2966,282,48.1533198187133,-23.791993954030524,"Maria: Awesome, John! Sounds like it's really making a difference. The little one is doing great - learning commands and"
+D31:11,turn,John,31,False,False,0.3422,140,32.85148501564963,-5.782461057187583,"John: Wow, cool Maria! Your little one is so smart and keen to learn, must be awesome!"
+D31:12,turn,Maria,31,False,False,0.1829,674,-4.176485785944392,-28.059281175142594,Maria: She's an amazing learner - so much fun to work with and watch her grow. She's brought me so much joy!
+D31:13,turn,John,31,False,False,0.348,125,42.283377295354036,-13.588739116968036,John: Animals are amazing— They can be incredible companions.
+D31:14,turn,Maria,31,False,False,0.1648,729,-13.288074289905577,-19.49834833036865,"Maria: Yeah, they can really comfort us and make us feel understood in ways others can't. It's amazing how they bring us"
+D31:15,turn,John,31,False,False,0.2658,390,42.56333619553175,-13.046045035340121,"John: Yeah, animals bring us peace and understanding, plus we can always count on them. That's so priceless."
+D31:16,turn,Maria,31,False,False,0.3974,50,6.249662656444722,-7.454794988216804,"Maria: Absolutely, John. They're always there for us."
+D31:17,turn,John,31,False,False,0.4006,47,32.956379224352474,-10.631079428104387,"John: Yeah, my family is awesome - me, the missus, and the kids. Even when times are hard, they always have my back. Bes"
+D31:18,turn,Maria,31,False,False,0.1112,867,-0.9930111779150111,-29.176111567472727,Maria: That picture is so cute! What activities do you all enjoy doing together?
+D31:19,turn,John,31,False,False,0.3584,105,8.78063021981083,25.81651660676362,"John: Thanks, Maria! We love being outdoors - going for hikes, hanging out at the park, having picnics - plus playing bo"
+D31:20,turn,Maria,31,False,False,0.316,212,7.166514962624605,-13.812212347489895,"Maria: Sounds like a blast, John! Spending time with family is so important, and that all sounds perfect. Have a great t"
+D31:21,turn,John,31,False,False,0.3572,108,14.397552161482587,-2.268941759230787,"John: Thanks, Maria! I'm off to spend some time with them now. Have a good day!"
+D31:22,turn,Maria,31,False,False,0.3033,262,13.651081989518138,-2.8213940765663774,"Maria: Enjoy your family time, John! Have a great day!"
+D31:23,turn,John,31,False,False,0.2496,456,14.899003068390757,-0.9168214340160936,"John: Thanks, Maria! You too! Stay safe!"
+D32:1,turn,John,32,False,False,0.2874,314,-11.71902725717187,16.845236133216172,John: Hey Maria! Guess what? I'm now part of the fire-fighting brigade. I'm super excited to be involved and help out my
+D32:2,turn,Maria,32,False,False,0.1493,764,23.828017393141184,-10.719731181409422,"Maria: Wow John, that's impressive! You're really enthusiastic about making a change. How's your experience been so far?"
+D32:3,turn,John,32,False,False,0.4667,11,33.016159285275556,28.51941302375931,John:  I was impressed with their dedication and how well they worked together. Just being around them was so inspiring!
+D32:4,turn,Maria,32,False,False,0.1124,860,-13.685220060276716,-11.846647611528773,Maria: That's amazing. Must have been awesome to see all those people working together. [shares image: a photo of a grou
+D32:5,turn,John,32,False,False,0.2153,569,4.28654462557001,35.71900471373383,John: It definitely was! Everyone was so into it. It's amazing how a group can succeed at something so important. It onl
+D32:6,turn,Maria,32,False,False,0.2125,583,-10.835429715788877,0.8655139326162025,"Maria: Wow, John! It looks like everyone was working hard. Did you raise any donations? "
+D32:7,turn,John,32,False,False,0.2587,423,-4.289589542162033,44.46816648918532,"John: Yup, we raised a ton! We got stuff like canned food, toiletries, and clothes to help out. Feels great to be part o"
+D32:8,turn,Maria,32,False,False,0.0738,955,-12.150867836461869,15.796219403681055,Maria: I bet! It's great to see the community coming together to support the local fire station. 
+D32:9,turn,John,32,False,False,0.2033,616,7.550083701670752,13.42840766899349,"John: You're right, Maria. It's great to help out and see everyone coming together for this cause. It gives me a sense o"
+D32:10,turn,Maria,32,False,False,0.2145,572,9.428904899521289,-13.671784593156467,"Maria: Awesome, John! Loving your newfound passion. You're doing great things - keep it up! It's wonderful to see everyo"
+D32:11,turn,John,32,False,False,0.148,768,-11.516562430702443,2.1451889953376373,"John: Thanks, Maria! Your support means a lot to me. It's amazing how finding my passion has made such a big impact. I'l"
+D32:12,turn,Maria,32,False,False,0.0785,944,1.9223904704881192,47.84189929500431,"Maria: Look at that - we all donated for it, and it looks awesome!"
+D32:13,turn,John,32,False,False,0.2774,349,10.758871316468912,6.135924654604531,"John: Thanks for being a part of this with me, Maria. I appreciate your support."
+D32:14,turn,Maria,32,False,False,0.1903,657,-7.685806357034641,0.44622987134036707,"Maria: Hey John, I'm here for you. Last Friday, I spent some time at the shelter volunteering at the front desk. Seeing "
+D32:15,turn,John,32,False,False,0.1865,662,-3.141040841434031,2.1565894130079255,"John: Maria, I'm glad you're finding fulfillment there. It's amazing how a little kindness can have such a big impact on"
+D32:16,turn,Maria,32,False,False,0.2439,478,-1.9747905118757505,2.54701725738097,"Maria: Yeah, John! Let's keep spreading kindness. It's awesome to know we can bring joy and comfort to those who need it"
+D32:17,turn,John,32,False,False,0.2824,327,-1.7132689223576272,10.012537182912448,"John: Yeah, Maria, let's keep each other and everyone else motivated to make a difference! Together, our impact will sur"
+F1:1,fact,Maria,1,False,False,0.052,984,-27.851260654388735,-46.843327181186226,Maria volunteers at a homeless shelter and recently started aerial yoga.
+F1:2,fact,John,1,False,False,0.4234,27,16.638743850511673,25.228697419477815,John just got back from a family road trip.
+F1:3,fact,John,1,False,False,0.2963,284,-16.765117641151726,20.99426669003219,John is currently doing kickboxing as a workout.
+F1:4,fact,John,1,False,False,0.2986,275,17.14219480596293,42.77881775851722,John aspires to get into local politics to help improve the community.
+F1:5,fact,John,1,False,False,0.3053,253,16.943662447270334,46.273005739590594,John's passion in politics revolves around improving education and infrastructure in the community.
+F1:6,fact,John,1,False,False,0.3219,190,17.843061163958918,50.58976425983512,John is focused on funding schools and improving infrastructure due to past experiences of lack of education and infrast
+F1:7,fact,John,1,False,False,0.3113,230,16.665704905746015,40.97667225958445,John's next move in politics involves chatting with local leaders and organizations to gather support and ideas.
+F2:1,fact,Maria,2,False,False,0.1133,857,-38.77821940452398,-14.708595817225783,Maria donated her old car to a homeless shelter where she volunteers.
+F2:2,fact,Maria,2,False,False,0.0483,987,26.66631858692187,-10.550469831134272,Maria believes that even minor tweaks to the system can make a big difference for many people.
+F2:3,fact,Maria,2,False,False,0.0782,946,-16.0313035573053,-24.57835215798782,"Maria enjoys spending time with friends watching movies, hiking, and having game nights at her place."
+F2:4,fact,Maria,2,False,False,0.1382,788,1.2076132311346628,-44.771089426629615,Maria made peach cobbler recently.
+F2:5,fact,John,2,False,False,0.2806,334,18.843796409822637,46.406915530640745,John has been networking to gather input for a campaign to make improvements to the community's education system.
+F2:6,fact,John,2,False,False,0.3588,104,16.66693621574395,45.377143019444354,John is motivated to make education better in their area to invest in future generations.
+F2:7,fact,John,2,False,False,0.5019,6,18.890528350011646,26.622371625414416,John's family serves as a source of strength and motivation for him.
+F2:8,fact,John,2,False,False,0.4004,48,10.402933040384259,26.600045416670977,"John and his family enjoy spending time at a playground together, climbing, sliding, and playing games."
+F2:9,fact,John,2,False,False,0.347,128,12.363583880663525,26.074017046408613,John's family loves to make and enjoy pizzas together.
+F2:10,fact,John,2,False,False,0.2442,475,42.80037496937164,-2.126626466182229,John practices taekwondo.
+F3:1,fact,John,3,False,False,0.3278,176,16.755761084696406,33.40349321171007,John joined a service-focused online group last week and finds it emotionally rewarding.
+F3:2,fact,John,3,False,False,0.431,18,7.378951143481319,32.01702714598434,John participated in activities with the online group such as giving out food at a homeless shelter and organizing a toy
+F3:3,fact,John,3,False,False,0.3101,233,19.895975162497017,43.022298744056386,"John is involved in brainstorming projects to help underserved communities with education, mentorship, job training, and"
+F3:4,fact,John,3,False,False,0.3082,240,-4.432775663328531,25.774630199331735,John recently failed the military aptitude test and has been feeling stressed out.
+F3:5,fact,John,3,False,False,0.3832,63,6.983833099257621,-38.5671001419802,John used to have a film camera as a kid and took plenty of beach pictures.
+F3:6,fact,Maria,3,False,False,0.0984,899,-13.5656426972317,-28.545110826836815,Maria appreciates nature's beauty and finds it a source of relaxation and a reminder to enjoy the small things in life.
+F3:7,fact,Maria,3,False,False,0.0915,918,-11.371972747791023,-32.95725221106543,Maria took a peaceful sunset picture at the beach last month that made her feel connected to nature and appreciate life'
+F4:1,fact,Maria,4,False,False,0.1537,754,-20.97500836365912,8.870281105064604,Maria recently became friends with a fellow volunteer who shares a passion for helping others.
+F4:2,fact,Maria,4,False,False,0.1215,833,-18.901279884253082,-16.235997714887095,Maria appreciates the importance of staying strong during tough times.
+F4:3,fact,Maria,4,False,False,0.1143,852,-19.886576766325998,-15.943698256314622,Maria values appreciating what one has and staying strong during challenges.
+F4:4,fact,Maria,4,False,False,0.1107,871,-30.86271880882031,-0.6085332866150488,Maria takes notes about local politics in her notebook.
+F4:5,fact,Maria,4,False,False,0.3649,89,-27.60455357768684,6.984085062033812,Maria supports John's community work and helps him with new ideas and plans.
+F4:6,fact,Maria,4,False,False,0.1154,850,-26.214368124175962,0.09346581988100115,Maria believes in working together to bring positive changes and discussions to the community.
+F4:7,fact,Maria,4,False,False,0.1251,828,-25.27129875263937,-1.2035380638573219,Maria emphasizes the importance of unity and teamwork for addressing community problems.
+F4:8,fact,John,4,False,False,0.3834,62,32.107829829172616,13.453131265332724,"John experienced an unexpected incident last week on his way home, which reminded him of life's unexpected troubles."
+F4:9,fact,John,4,False,False,0.3629,96,30.755211020010307,12.765650564540827,"John handled the unexpected incident by staying calm, asking for assistance, and returning safely."
+F4:10,fact,John,4,False,False,0.2928,293,13.51045024457919,-34.96759907998708,John appreciates the beauty of sunsets as a way to enjoy the small things in life.
+F4:11,fact,John,4,False,False,0.2953,285,15.95689188559072,42.06028560546284,"John has been delving into local politics, talking to community leaders, understanding neighborhood needs, and feeling o"
+F4:12,fact,John,4,False,False,0.2616,413,18.646644748085354,47.99230675826061,John is preparing for a community meeting next week to discuss education and infrastructure upgrades.
+F4:13,fact,John,4,False,False,0.2784,344,18.56251755908607,40.27749885728674,John believes in sticking up for the community and finds discussing community matters important.
+F4:14,fact,John,4,False,False,0.3761,70,-23.27158540175733,8.600335305877037,John is grateful for Maria's support and considers her an awesome friend.
+F5:1,fact,John,5,False,False,0.3465,129,19.634597331284027,49.07669397498574,"John attended a community meeting focused on the state of education and the need for upgrades, especially for kids."
+F5:2,fact,John,5,False,False,0.3842,60,20.72507025515399,53.64908133569927,John expressed concern about the lack of proper resources for kids in education and the need to make things better.
+F5:3,fact,John,5,False,False,0.5275,1,21.363322308946994,53.84033662777797,"John mentioned his kids having a lot while others lack resources, indicating a sense of empathy and awareness."
+F5:4,fact,John,5,False,False,0.4292,21,-56.28842639446471,4.987373926844214,"John shared that he had a doll in his childhood that made him feel better, reminding him to look out for others when the"
+F5:5,fact,John,5,False,False,0.3534,114,18.832307249707988,21.640431447894596,"John emphasizes the importance of supporting each other, especially when feeling down."
+F5:6,fact,Maria,5,False,False,0.2066,603,17.853814958557486,57.323689960281214,Maria expressed sadness about the state of education and the lack of proper resources for kids.
+F5:7,fact,Maria,5,False,False,0.2068,602,-37.9246493795673,-16.619728699668244,"Maria mentioned volunteering at a shelter during an event for kids, showing a commitment to helping those in need."
+F5:8,fact,Maria,5,False,False,0.1311,813,-32.71653051020162,-8.022652964828803,Maria volunteered to help make a difference and shared that her aunt's involvement in volunteering inspired her.
+F5:9,fact,Maria,5,False,False,0.1655,726,-30.323651188612352,-19.675301456546286,"Maria had a touching moment with a lonely girl at the shelter, providing comfort and company, which made an impact on he"
+F5:10,fact,Maria,5,False,False,0.1033,892,-22.616756610116106,-14.213839295724156,"Maria values spreading kindness and support to make a difference, especially for those feeling down."
+F6:1,fact,Maria,6,False,False,0.1033,893,-29.325130199082746,-11.844577185329644,Maria participated in a charity event last Friday and found it rewarding and heartwarming.
+F6:2,fact,Maria,6,False,False,0.2443,474,-38.33207360945544,17.349399587898265,"Maria had a conversation with someone named David at the charity event, who shared a story of hardship, leading Maria to"
+F6:3,fact,Maria,6,False,False,0.2789,340,-32.5906507693346,-6.0063423892031444,"When Maria was younger, her family had money problems and had to rely on help from their auntie, teaching her the import"
+F6:4,fact,Maria,6,False,False,0.3008,270,-28.875920550555175,17.881402071916238,Maria offered to help John with his community food drive initiative by networking or volunteering at future events.
+F6:5,fact,Maria,6,False,False,0.3179,203,-28.23560525984285,10.815008220894686,Maria expressed her willingness to always be there to help John whenever he needs it.
+F6:6,fact,Maria,6,False,False,0.4023,42,-23.445826479679898,7.446165995475478,Maria reassured John that she would always be there for him because he is a great friend to her.
+F6:7,fact,John,6,False,False,0.3307,168,21.810011647199474,36.19148550687252,John got into politics due to a strong urge to serve his country and community.
+F6:8,fact,John,6,False,False,0.3533,115,-26.363774803525168,24.83850026967403,John started helping out with a food drive for people who lost their jobs.
+F6:9,fact,John,6,False,False,0.305,254,-26.677273136775604,25.887263532622637,John initiated a community food drive due to the impact of unemployment in the community.
+F6:10,fact,John,6,False,False,0.2779,346,-25.363657707356474,24.753555277748454,John has been overwhelmed by the response and volunteers at the food drive events.
+F6:11,fact,John,6,False,False,0.2695,378,-28.788708122283765,17.823990998172224,John appreciated Maria's offer to help with networking or volunteering at future events for the food drive.
+F6:12,fact,John,6,False,False,0.3699,74,-22.24012455224492,6.177771769064952,John expressed that friendship means a lot to him and that he values having each other's backs with Maria.
+F7:1,fact,Maria,7,False,False,0.1264,826,27.47324462459006,-5.816007820776586,Maria recently took a creative writing class.
+F7:2,fact,Maria,7,False,False,0.1052,882,-34.90222151978474,-14.971433219852612,"Maria has been volunteering at a homeless shelter, finding it rewarding."
+F7:3,fact,Maria,7,False,False,0.1579,741,-21.345659399357732,-3.5048117459040404,"During her volunteering, Maria met a woman named Jean who showed her the importance of gratitude and connection."
+F7:4,fact,Maria,7,False,False,0.1321,809,-20.90157824385591,-16.233337029158598,"Maria values positivity and optimism, even in tough situations."
+F7:5,fact,John,7,False,False,0.3039,258,24.340661220474622,35.73758363034107,John is running for office again.
+F7:6,fact,John,7,False,False,0.2538,438,21.866959501637805,37.04725461294352,John believes in making positive changes through politics for a better future.
+F7:7,fact,John,7,False,False,0.2519,449,26.64658832401615,24.90214218024608,John sees staying optimistic during tough times as inspiring.
+F7:8,fact,John,7,False,False,0.3232,183,25.168992321249462,24.65223959823779,John believes in the impact of kindness and optimism.
+F7:9,fact,John,7,False,False,0.2327,515,-33.799471565422024,-47.45580300063235,John's colleague invited him to a beginner's yoga class.
+F8:1,fact,Maria,8,False,False,0.213,579,-22.538039035217025,-24.741946260857297,"Maria's grandma passed away last week, causing her to go through a tough time."
+F8:2,fact,Maria,8,False,False,0.1487,766,-35.23624694668839,-16.496576406623376,Maria volunteers at a homeless shelter.
+F8:3,fact,John,8,False,False,0.4494,15,8.388367319870648,28.765402647053797,John had a picnic with his wife and kids recently.
+F8:4,fact,John,8,False,True,0.5222,2,35.17248047457324,-4.703203104006527,John's one-year-old son is named Kyle.
+F8:5,fact,John,8,False,False,0.3598,101,8.114283797124598,27.594349009945482,John takes his family to the park a few times a week for bonding and fun.
+F8:6,fact,John,8,False,False,0.3197,194,38.52199658267471,3.075001136483626,John found a violin concert last week that the whole family enjoyed.
+F8:7,fact,John,8,False,False,0.2901,305,14.18723929363265,33.88981743844464,John is considering volunteering to serve his country.
+F8:8,fact,John,8,False,False,0.3475,126,12.897096111089153,34.498530467610756,"John discussed the volunteering opportunity with family and friends, who have been supportive."
+F9:1,fact,Maria,9,False,False,0.116,849,-22.922795741015495,18.287731233445626,Maria has been taking a poetry class to help express her feelings.
+F9:2,fact,Maria,9,False,False,0.2711,367,28.01684072279262,-29.533859089042476,Maria congratulated John on finishing his degree.
+F9:3,fact,Maria,9,False,False,0.2596,420,-26.396746183852315,6.4545312798387995,Maria is supportive of John's plans for the future in policymaking.
+F9:4,fact,Maria,9,False,False,0.3444,135,11.875272279711583,48.30307626422708,Maria remembers John mentioning his interest in education and infrastructure improvements.
+F9:5,fact,Maria,9,False,False,0.3361,153,-29.40035536687563,7.019457470631736,Maria praised John for his dedication and commitment to finding solutions for community issues.
+F9:6,fact,Maria,9,False,False,0.0657,966,-26.375525664597887,-2.8514434989325648,Maria finds it satisfying and worthwhile to work on community issues.
+F9:7,fact,John,9,False,False,0.3644,91,28.995593754903297,-29.737402885470114,John has recently graduated.
+F9:8,fact,John,9,False,False,0.2271,539,22.41509587205774,38.38084027015406,John is considering going into policymaking to make a positive impact.
+F9:9,fact,John,9,False,False,0.3073,243,16.190651230827203,47.05444253518016,John is particularly interested in improving education and infrastructure.
+F9:10,fact,John,9,False,False,0.2701,374,17.220133974384556,47.86641169225548,John's experiences in community meetings have shaped his views on education and infrastructure challenges.
+F9:11,fact,John,9,False,False,0.2812,330,16.961619965407014,35.13117150883107,John finds it rewarding to make a difference in the community.
+F9:12,fact,John,9,False,False,0.3128,223,-26.531713396789513,7.678198832602892,John values Maria's support and finds it encouraging.
+F9:13,fact,John,9,False,False,0.3131,220,-35.03663679200598,7.661888846694698,John reminisced about volunteering with Maria last year and found it fulfilling.
+F10:1,fact,John,10,False,False,0.172,707,-33.69849853192117,-48.25440801604938,John started a weekend yoga class with a colleague and finds it awesome for his mental and physical wellbeing.
+F10:2,fact,John,10,False,False,0.1981,633,-34.60486355786337,-49.04876029072261,"John's yoga instructor focuses on proper poses, listening to one's body, and creates a relaxed and welcoming environment"
+F10:3,fact,John,10,False,False,0.2595,421,-34.829974820500425,-47.889034755180866,John is in a beginner yoga class that helps him relax and increase flexibility.
+F10:4,fact,John,10,False,False,0.2504,454,-35.6074530367844,-48.323577492582906,"Yoga has helped John feel more connected, relaxed, and improved his mind and body."
+F10:5,fact,John,10,False,False,0.2632,402,-36.4120006147366,-45.613188227290806,John considers stretching and breathing as powerful tools for wellbeing and has incorporated it into his daily routine.
+F10:6,fact,John,10,False,False,0.3588,103,9.550361048965444,36.12016336641945,John volunteered at a career fair at a local school and found it rewarding to help kids with dreams affected by lack of 
+F10:7,fact,John,10,False,False,0.1074,877,24.539358666258394,17.271903836455728,"The sign at the career fair said, ""Always look on the bright side of life"", highlighting the importance of support in ac"
+F10:8,fact,Maria,10,False,False,0.1077,876,-30.96548262576936,-15.444944659454086,Maria recently participated in a 5K charity run for a homeless shelter and found it rewarding to be surrounded by people
+F10:9,fact,Maria,10,False,False,0.0959,903,-29.184559250911988,-13.373434655543845,Maria finds events like charity runs energizing and a reminder that individuals can make a difference.
+F10:10,fact,Maria,10,False,False,0.1453,771,46.50160133090016,3.303021514085813,Maria was inspired by the energy and sense of unity at the charity run.
+F10:11,fact,Maria,10,False,False,0.2146,571,17.65611247569266,57.836374587872115,Maria believes it's sad how lack of resources can impact kids' dreams and finds helping them rewarding.
+F10:12,fact,Maria,10,False,False,0.4302,20,-31.620632240180733,7.129627526788817,Maria motivates John for the awesome work he's doing in helping kids and encourages him to keep up the good work.
+F10:13,fact,Maria,10,False,False,0.1046,884,-25.22268060762314,-10.465757791387203,Maria believes in making a difference and helping lots of people in the community.
+F11:1,fact,John,11,False,False,0.3093,235,35.4178211111888,13.907662752363539,"John's car broke down last Friday on his way to work, causing financial strain."
+F11:2,fact,John,11,False,False,0.3187,201,26.89424820679582,26.529912214144193,John remains positive and looks for solutions despite facing tough times.
+F11:3,fact,John,11,False,False,0.323,185,15.526441605357322,-38.964526984112375,John keeps a picture that reminds him of a road trip taken last year as a symbol of beauty and hope.
+F11:4,fact,John,11,False,False,0.2586,425,-0.7268439669668855,-23.36839540392246,"John explored the Pacific Northwest coast and visited national parks on the road trip, finding nature's beauty breathtak"
+F11:5,fact,Maria,11,False,False,0.1039,887,-33.57251611600127,-16.027208856251626,Maria recently gave talks at the homeless shelter where she volunteers and received compliments for her efforts.
+F11:6,fact,Maria,11,False,False,0.1101,873,-10.11510124834206,-13.92315731768393,Maria bought a cross necklace to feel closer to her faith and it has made her happy.
+F11:7,fact,Maria,11,False,False,0.1701,711,-33.27607543440185,-21.188219413659436,Maria considers the people at the shelter like family to her.
+F11:8,fact,Maria,11,False,False,0.1481,767,-18.066768278632754,-10.429207000602583,Maria helped organize a meal for shelter residents to bring people together and create a sense of comfort and community.
+F12:1,fact,John,12,False,False,0.1918,652,15.305596941585124,51.404444499612055,John has been blogging about politics and government focusing on education reform and infrastructure development.
+F12:2,fact,John,12,False,False,0.284,323,19.879105731863753,39.65898962794471,John is passionate about making a positive impact in his community through raising awareness and starting conversations.
+F12:3,fact,John,12,False,False,0.2137,574,5.228809684946313,40.84115120046002,John attended a convention with colleagues who share his passion for using tech for good in the community.
+F12:4,fact,John,12,False,False,0.3496,124,21.057839950567605,31.390193167513548,John felt inspired by being surrounded by like-minded individuals at the convention and believes in the power of unity.
+F12:5,fact,John,12,False,False,0.3516,121,23.0295886354249,31.470379994953927,"Being in an environment with motivated people gave John renewed energy and purpose, inspiring him to make a bigger diffe"
+F12:6,fact,John,12,False,False,0.3235,182,0.35088764277491,-21.865778175118333,John is planning a trip to the East Coast.
+F12:7,fact,Maria,12,False,False,0.2177,563,10.298386010794847,49.432001918812574,Maria agrees with John on the importance of education and infrastructure for community growth.
+F12:8,fact,Maria,12,False,False,0.3167,208,-27.376953270986768,4.536842791782641,Maria thinks John's hard work will start conversations and create positive change.
+F12:9,fact,Maria,12,False,False,0.0764,950,-23.29404515373597,-12.091278370566888,Maria believes that every small act of kindness can have a big effect and advocates for making a difference.
+F12:10,fact,Maria,12,False,False,0.1362,794,-35.723810974984055,-14.72379266445622,"Maria volunteers at a homeless shelter, finding it fulfilling but also feeling overwhelmed by the growing need for help."
+F13:1,fact,John,13,False,False,0.3501,122,-1.3683049496189934,30.24525329525623,John started going to boot camps with his family last month for bonding and fitness.
+F13:2,fact,John,13,False,False,0.4307,19,1.63412770295641,29.420956420922174,"John, along with his family, works out together three times a week."
+F13:3,fact,John,13,False,False,0.3525,117,-0.42199818950336343,29.32012602503522,"John has noticed increased energy, strength, and endurance since starting boot camps with his family."
+F13:4,fact,John,13,False,False,0.4046,38,0.8665888748929532,29.632912775256603,John and his family support and motivate each other during workouts.
+F13:5,fact,John,13,False,False,0.3435,137,-0.6274640309516384,31.36292558728958,John and his family cheer each other on and provide emotional support during boot camp.
+F13:6,fact,John,13,False,False,0.3642,92,-44.89937298914174,-2.5930285558255846,John made an apple pie for his kids the day before the conversation.
+F13:7,fact,Maria,13,False,False,0.1144,851,-35.6866253134679,-1.5686200174321694,"Maria enjoys a variety of foods like salads, sandwiches, and homemade desserts."
+F13:8,fact,Maria,13,False,False,0.0824,937,-41.98880298505899,-3.2977529246352275,"Maria's favorite is the banana split sundae, which she enjoys after a day of volunteering."
+F13:9,fact,Maria,13,False,False,0.1634,734,-21.48124936783369,-17.159024130236226,Maria values balance in life and finds joy in small moments.
+F13:10,fact,Maria,13,False,False,0.1183,840,-18.836357520617526,-28.846596665463302,Maria took a solo trip to Spain last year which helped her appreciate life more.
+F13:11,fact,Maria,13,False,False,0.0591,975,-18.88584811979378,-30.547544571609176,Maria tried surfing for the first time on her vacation in Spain.
+F13:12,fact,Maria,13,False,False,0.0884,922,-24.6405778997849,-6.267589720561195,Maria believes in pushing boundaries for growth and self-exploration.
+F14:1,fact,John,14,False,False,0.3192,197,24.81310459569672,35.49742852526394,"John decided to run for office again, despite not being successful before, to make a difference in his community."
+F14:2,fact,John,14,False,False,0.3166,209,-29.7141718062761,4.912908061873991,John feels motivated by Maria's support and kind words to keep going and make a difference.
+F14:3,fact,John,14,False,False,0.2697,376,26.11977278184409,48.67223204082052,"John experienced a power cut in the area, realizing the importance of upgrading infrastructure for stable services."
+F14:4,fact,John,14,False,False,0.1768,690,45.04950948960665,27.182553749480082,John believes that improvements are needed for the roadways in the area due to potholes and dangers for drivers.
+F14:5,fact,John,14,False,False,0.2023,621,12.580253771606415,44.19747816140685,John is considering starting a community project regarding infrastructure to improve the neighborhood.
+F14:6,fact,John,14,False,False,0.3122,226,11.94966225093969,41.727541064465996,"John wants to work on improving his old area, West County, in addition to the current neighborhood."
+F14:7,fact,Maria,14,False,False,0.1129,858,-30.25820518348549,-12.283548094722814,"Maria has been doing charity work recently, which she finds rewarding and fulfilling."
+F14:8,fact,Maria,14,False,False,0.1178,845,-8.806899158294135,-12.665281912291777,"Maria joined a nearby church to feel closer to a community and her faith, finding it to be a great experience."
+F14:9,fact,Maria,14,False,False,0.1122,861,-23.41800844050419,-21.866632585081273,"Maria's life has been a bit rough lately, but she is taking time to reflect and find balance."
+F14:10,fact,Maria,14,False,False,0.3089,236,-25.342050465984904,2.9884054716138286,Maria is willing to work with John on a community project regarding infrastructure to get the neighborhood's backing.
+F14:11,fact,Maria,14,False,False,0.3148,215,-26.161235174207775,2.46995583607804,"Maria wants to work together with John to create a safe and bustling environment for the community and others, to make r"
+F15:1,fact,John,15,False,False,0.2853,320,-9.484412242360216,37.333062614220545,John is currently working on a project to support military veterans and is trying to get a petition going.
+F15:2,fact,John,15,False,False,0.2887,307,-11.04174876540347,35.973726710475205,John decided to take on the project to support veterans because he is passionate about their rights and wanted to show a
+F15:3,fact,John,15,False,False,0.2635,399,-11.76766353703085,35.255325620336684,John is very passionate about making sure veterans are supported and valued in the community.
+F15:4,fact,John,15,False,False,0.3821,65,-14.430325641794756,35.78647787185057,"John organized a small party for some veterans to share their stories and make connections, which was heartwarming for h"
+F15:5,fact,Maria,15,False,False,0.2985,276,-33.47406748865948,11.247620979776912,Maria is supportive of John's project to support veterans and is willing to help out.
+F15:6,fact,Maria,15,False,False,0.114,854,-1.9125752812766659,21.925696956689066,Maria is planning a ring-toss tournament for a homeless shelter's fundraiser later in the month.
+F16:1,fact,John,16,False,False,0.3382,149,-9.113417286352878,37.699142096071355,John is working on a petition and getting back in touch with his buddies for support.
+F16:2,fact,John,16,False,False,0.3765,69,-1.8960708397902886,-19.689079146956065,John went on a hiking trip with his workmates and values their support.
+F16:3,fact,John,16,False,False,0.3309,166,-31.524962496397457,14.34298552372426,John is enthusiastic about helping Maria with her charity fundraiser.
+F16:4,fact,John,16,False,False,0.3126,224,-30.64466924281293,19.09266969220577,John offered to help spread the word about Maria's charity fundraiser chili cook-off.
+F16:5,fact,John,16,False,False,0.3059,250,-30.768423191146567,15.360334021823046,John expressed willingness to assist in finding volunteers for Maria's charity fundraiser.
+F16:6,fact,John,16,False,False,0.507,4,9.806798435493775,-37.733902552462546,John shared a picture of his family at the beach with Maria.
+F16:7,fact,John,16,False,False,0.402,44,23.646107761643073,24.21368475460865,John values the little moments in life for hope and motivation.
+F16:8,fact,John,16,False,False,0.3132,219,23.33023343326313,23.770994408493713,John believes in making a positive impact and appreciates reminders to cherish life.
+F16:9,fact,Maria,16,False,False,0.1313,812,-36.26185691321384,-17.502345665171998,Maria is busy at the shelter preparing for a fundraiser to cover basic needs for the homeless.
+F16:10,fact,Maria,16,False,False,0.2873,315,-31.026024762992332,19.629314840577283,Maria shared a poster for a chili cook-off at the fundraiser with John.
+F16:11,fact,Maria,16,False,False,0.3345,156,-31.75608306707023,15.097362833478513,Maria asked John for help in spreading the word about the charity fundraiser.
+F16:12,fact,Maria,16,False,False,0.3032,263,-31.200652501594277,13.9232954887742,Maria values and appreciates John's assistance with the charity fundraiser.
+F16:13,fact,Maria,16,False,False,0.2435,480,-29.16058467699906,3.4901198845045194,Maria finds working with passionate people like John motivating.
+F16:14,fact,Maria,16,False,False,0.1197,837,-14.441090437920423,-33.230761295418034,Maria believes that moments like the shared photo bring peace and appreciation for life.
+F16:15,fact,Maria,16,False,False,0.0462,990,-21.18078193845305,-11.772913562369597,Maria finds reminders about positive impacts motivating to continue making a difference.
+F17:1,fact,John,17,False,False,0.4266,25,37.549785441108504,-19.820650997947652,"John recently had to say goodbye to his dog, Max, who was a part of their family for 10 years."
+F17:2,fact,John,17,False,False,0.3967,51,36.4020056870641,-19.98070759723102,"John is finding it tough to cope with the loss of Max, but he and his family are trying to focus on the good times and m"
+F17:3,fact,John,17,False,False,0.4102,33,35.67230216779467,-20.45973090516241,John shared a picture of Max to honor his memory and cherish the moments they had together.
+F17:4,fact,John,17,False,False,0.4933,7,31.41826340834513,23.5950990138027,"John values the lessons that Max taught them about love and loyalty, and wants his kids to learn the same."
+F17:5,fact,John,17,False,False,0.3064,247,46.41300122784048,-16.596006467052494,John is considering adopting a rescue dog to give it a loving home and teach his kids responsibility and compassion.
+F17:6,fact,Maria,17,False,False,0.3894,55,39.187980299238966,-21.21633545738484,"Maria offered John her condolences and support after hearing about the loss of Max, acknowledging the importance of pets"
+F17:7,fact,Maria,17,False,False,0.0911,919,-37.31125078945995,-18.946975229439794,"Maria started volunteering at a local dog shelter once a month, showing her compassion towards animals and her willingne"
+F18:1,fact,Maria,18,False,False,0.1674,720,-15.448972004235298,-26.23588742839699,Maria went camping with friends from church to take her mind off things.
+F18:2,fact,Maria,18,False,False,0.2744,360,-19.4201866789278,-26.659456639985894,Maria and her family went on a road trip to Oregon when she was younger.
+F18:3,fact,Maria,18,False,False,0.0856,927,-0.015453684299588433,-37.155234868846925,Maria described a view of a waterfall and bridge as awesome and breath-taking.
+F18:4,fact,Maria,18,False,False,0.1292,819,-1.3151348364987234,-38.08345054862347,"Maria felt like she was in a fairy tale at the waterfall, with calming water sounds and beautiful surroundings."
+F18:5,fact,Maria,18,False,False,0.0925,912,-8.474163343701449,-24.55962880010268,Maria has gone camping a few times but has never tried mountain climbing.
+F18:6,fact,Maria,18,False,False,0.0332,1000,-27.759846095184923,-45.787514558248084,Maria finds peaceful moments by having a moment to herself with favorite tunes and practicing aerial yoga.
+F18:7,fact,Maria,18,False,False,0.0104,1010,-27.799529337899475,-51.85818354772814,Maria enjoys upside-down yoga poses as they make her feel free and light.
+F18:8,fact,John,18,False,False,0.3703,73,-2.3234222813106675,-20.908313161653627,John went on a mountaineering trip with workmates that helped clear his head.
+F18:9,fact,John,18,False,False,0.3101,232,-2.5114448799124873,-21.48953719685078,John reached the summit during the mountaineering trip and found the view stunning.
+F18:10,fact,John,18,False,False,0.2929,291,-4.6544957722459035,-17.087568859293008,John has been camping plenty of times and enjoys getting away from it all to be at one with nature.
+F18:11,fact,John,18,False,False,0.2461,467,28.428912072640767,19.095015251607176,John believes nature helps in calming us down and acts like a reset button amidst chaos.
+F18:12,fact,John,18,False,False,0.4072,36,7.033342899706226,27.23629500923012,John had an awesome day at the park with his family where the kids had fun on the playground.
+F19:1,fact,Maria,19,False,False,0.0963,902,-21.950034675024074,-43.76562983494781,"Maria recently joined a gym and is sticking to her workout routine, enjoying the positive environment and supportive peo"
+F19:2,fact,Maria,19,False,False,0.0065,1011,-26.279355810241867,-48.60063722675864,"Maria's fitness goal is to get stronger, improve her endurance, and she is trying kundalini yoga."
+F19:3,fact,Maria,19,False,False,0.3658,87,-21.368084900612956,14.167540011100147,Maria admires John's trophy and asks about its backstory.
+F19:4,fact,Maria,19,False,False,0.3657,88,-25.022613380260495,10.457131459139816,Maria acknowledges John's challenges and commends his perseverance and determination.
+F19:5,fact,Maria,19,False,False,0.1729,704,-21.65563063757424,-15.014703130912299,Maria values belief in oneself and mentions the importance of having loved ones' support.
+F19:6,fact,Maria,19,False,False,0.1591,739,-17.287820056183737,-26.38550635083226,Maria enjoys taking time off for herself and her family and appreciates creating memories together.
+F19:7,fact,Maria,19,False,False,0.192,651,-17.19120913577111,-27.90664388418604,Maria shares a special beach memory from a vacation in Florida with her family.
+F19:8,fact,Maria,19,False,False,0.1797,681,-17.625170869465247,-26.48477990947918,Maria appreciates the joy and carefree moments of family vacations.
+F19:9,fact,John,19,False,False,0.2901,304,9.290984359610007,19.716518157587718,"John got promoted at work to assistant manager and is excited about it, seeing it as a stepping stone for bigger things."
+F19:10,fact,John,19,False,False,0.3309,165,-20.348536671323977,15.144816731733938,John's trophy symbolizes the obstacles he overcame on his journey to the promotion.
+F19:11,fact,John,19,False,False,0.3308,167,-0.16609185918175687,39.4999696619777,"John shares about facing various challenges including tech issues, workplace hurdles, and self-doubt on his path to prom"
+F19:12,fact,John,19,False,False,0.3457,132,19.19268386853768,23.412369566778967,"John mentions the importance of having support at home, believing in oneself, and staying determined."
+F19:13,fact,John,19,False,False,0.4639,12,20.36669317292627,24.687506683190584,"John values having loved ones' support on his journey, especially his family."
+F19:14,fact,John,19,False,False,0.4687,10,21.561651520816618,23.9570044850842,John appreciates special family times and cherishes creating memories together.
+F20:1,fact,Maria,20,False,False,0.1385,786,-20.936508778472827,-21.37731422575692,Maria has been struggling but is focusing on the positive and relying on friends and family for support.
+F20:2,fact,Maria,20,False,False,0.2035,615,-16.914288703074686,-19.366890894516203,"Maria's family has been her rock, giving her words of encouragement and reminding her she's not alone."
+F20:3,fact,Maria,20,False,False,0.1065,879,-32.52042589315462,-13.726723955582239,Maria finds joy and fulfillment in volunteering at a shelter to help others.
+F20:4,fact,Maria,20,False,False,0.2741,362,-29.740980842779752,41.14817311547638,"Maria had a special memory at the shelter when playing with kids made someone who had been sad suddenly laugh, which was"
+F20:5,fact,Maria,20,False,False,0.0742,953,-25.905145791196457,-12.27277356059159,Maria sees making a difference in others' lives as a source of joy for herself.
+F20:6,fact,Maria,20,False,False,0.0635,969,-24.635588658539092,-12.381137200486553,Maria feels that spreading kindness and positivity is her way of impacting the world.
+F20:7,fact,John,20,False,False,0.3662,86,38.08300157171877,4.185843126968044,John recalls having a blast at a live music event with his family last week.
+F20:8,fact,John,20,False,False,0.3691,78,22.361252703084105,23.05949560986483,John emphasizes the importance of appreciating loved ones and finding silver linings in tough times.
+F20:9,fact,John,20,False,False,0.2917,298,23.639973757948233,22.112741175156824,John finds it amazing how brief moments with others can make a big difference in bringing joy and happiness.
+F20:10,fact,John,20,False,False,0.271,368,-30.18152564473936,7.7464773543790875,"John encourages Maria to continue spreading kindness and positivity, acknowledging the impact she is making."
+F21:1,fact,Maria,21,False,False,0.3139,217,-32.9042410941245,-22.953293025168335,Maria met some kids at a shelter.
+F21:2,fact,Maria,21,False,False,0.1322,808,-14.94090515640475,-16.23473858715532,"Maria got hit by a car that ran a red light, but everyone is okay."
+F21:3,fact,Maria,21,False,False,0.1572,746,-20.90410459722032,-24.710095568264446,Maria is helping her cousin find a new place to stay after a tough time.
+F21:4,fact,Maria,21,False,False,0.1762,695,-20.939395427220013,-24.477588592497074,"Maria's cousin had to leave and find a new place in a hurry, causing stress, but is making progress."
+F21:5,fact,Maria,21,False,False,0.1358,797,-24.914975991803157,-15.440582304125046,Maria appreciates kindness and care.
+F21:6,fact,Maria,21,False,False,0.0949,905,-32.95928826335038,-11.08884614927509,"Maria loves volunteering and feels it makes a difference, even if it's a small one."
+F21:7,fact,John,21,False,False,0.3402,145,-28.339615156822262,11.297176028234368,John expressed willingness to help Maria if she needed anything.
+F21:8,fact,John,21,False,False,0.281,331,-8.90490574682459,34.48826264396211,John participated in a marching event for veterans' rights.
+F21:9,fact,John,21,False,False,0.307,244,-6.9693511349942625,30.701051839534426,John respects the military and believes in standing up for beliefs.
+F21:10,fact,John,21,False,False,0.2278,537,21.084201108517128,34.251944586432074,John feels the importance of making a difference through activism and was motivated by it.
+F22:1,fact,John,22,False,False,0.2001,627,16.92652354541438,49.41769942769932,John has been thinking about how education and infrastructure shape communities.
+F22:2,fact,John,22,False,False,0.2321,517,19.630222798193156,36.54120497470309,John feels it is an uphill battle to make a positive change in communities.
+F22:3,fact,John,22,False,False,0.3464,130,20.325110512181762,28.548928440879816,John doubts if he is making a difference sometimes.
+F22:4,fact,John,22,False,True,0.4154,30,19.314106876754696,27.82871024964959,John's family motivates him to strive for change.
+F22:5,fact,John,22,False,False,0.4289,23,17.063792653470305,-38.40791983507461,John looks at a picture of his family when times get hard to remember why he is doing his work.
+F22:6,fact,John,22,False,False,0.3919,54,18.12813036031192,28.13916992616487,"John is inspired by his family, exercise, and spending time with friends."
+F22:7,fact,John,22,False,False,0.2578,427,14.233588823275412,-35.504138025377735,John sees sunsets at least once a week during his walks to disconnect and find peace.
+F22:8,fact,Maria,22,False,False,0.252,448,10.183315921678348,49.29675825770752,Maria agrees with John on the crucial role of education and infrastructure in shaping communities.
+F22:9,fact,Maria,22,False,False,0.3573,107,-28.18743118560703,6.790120620235714,Maria supports John in his efforts to make a positive change in communities.
+F22:10,fact,Maria,22,False,False,0.088,923,-22.56732211514509,-9.44456704031825,"Maria is inspired by chatting to people, volunteering, and listening to music."
+F22:11,fact,Maria,22,False,False,0.0857,926,-44.596571546435726,-27.428345144257193,Maria takes regular 'me-time' walks at the park nearby to find peace.
+F23:1,fact,John,23,False,False,0.3584,106,13.188706503696555,22.190573607514583,John's old area was hit by a nasty flood last week causing damage to many homes.
+F23:2,fact,John,23,False,False,0.3187,200,19.026662906643615,41.050065314903456,John is taking initiative to get people together to discuss potential solutions for the issues in the community.
+F23:3,fact,John,23,False,False,0.3066,246,-27.904423098555892,7.9659257219710815,John appreciates Maria's offer to help with the community issues.
+F23:4,fact,John,23,False,False,0.3533,116,-23.295129461967555,6.517008458572079,John mentions that Maria's support and friendship mean everything to him.
+F23:5,fact,John,23,False,False,0.3624,97,-28.420448493568387,5.543396784345794,"John believes that together with Maria, they can make a difference and motivate others in the community."
+F23:6,fact,John,23,False,False,0.3186,202,14.941911032095922,17.67438978896582,John acknowledges that little steps count and they can make a difference together.
+F23:7,fact,Maria,23,False,False,0.3989,49,-26.57134481773128,11.714896767717118,Maria empathizes with John about the tough situation in his area due to the flood.
+F23:8,fact,Maria,23,False,False,0.0372,998,0.7951545884632897,12.58990803130324,Maria expresses her willingness to join the meeting and contribute to making the community better.
+F23:9,fact,Maria,23,False,False,0.3428,138,-29.447145147331188,8.936636012187654,Maria admires John's determination and commitment to helping others.
+F23:10,fact,Maria,23,False,False,0.3349,155,-30.158062147864147,9.131424168374311,Maria mentions that John's commitment to helping others is inspiring.
+F23:11,fact,Maria,23,False,False,0.1308,815,-36.024307377303295,22.99017755057564,"Maria believes that their actions, no matter how small, can have a big impact on the community."
+F23:12,fact,Maria,23,False,False,0.1013,896,-24.87107439775282,-13.711340832774054,Maria emphasizes the importance of spreading kindness and inspiring hope in the community.
+F23:13,fact,Maria,23,False,False,0.1528,755,-21.433672470920456,-43.91899977945768,Maria mentions having dinner with friends from the gym.
+F24:1,fact,John,24,False,False,0.3322,161,-17.481087714909457,35.73344403158016,John visited a veteran's hospital and met an elderly veteran named Samuel who shared inspiring and heartbreaking stories
+F24:2,fact,John,24,False,False,0.5172,3,18.68496476063933,29.383515391265128,John is part of an organization where he works with passionate people and considers them like a family.
+F24:3,fact,John,24,False,False,0.3551,110,10.649153669692577,28.776901589679635,John is thinking of setting up fun activities like arts and crafts for his kids based on his experience at a community e
+F24:4,fact,Maria,24,False,False,0.1747,701,-7.130171757896648,-29.702540965834736,Maria had a picnic with friends from church where they played games like charades and a scavenger hunt.
+F24:5,fact,Maria,24,False,False,0.1308,814,-20.3224359006166,-18.22754118211095,Maria appreciates the importance of making connections and enjoying life's simpler moments.
+F24:6,fact,Maria,24,False,False,0.1113,866,-23.7809785928771,-13.036608851884722,"Maria believes that doing good and helping others brings joy, and little acts of kindness can have a big effect."
+F25:1,fact,John,25,False,False,0.3066,245,18.254976101977352,31.179802132275817,John is enjoying his new job and finds his team to be encouraging and inspiring.
+F25:2,fact,John,25,False,False,0.1791,682,-33.67056916372679,-49.580678075699524,John attends a yoga studio with a chill vibe and awesome instructors.
+F25:3,fact,John,25,False,False,0.1591,738,-34.546982440242225,-50.23192728556856,"The yoga studio John attends offers a variety of classes including yoga, kickboxing, and circuit training."
+F25:4,fact,John,25,False,False,0.3041,257,-30.827379577350044,-41.558568596639645,John has also done weight training classes and found them challenging but peaceful.
+F25:5,fact,Maria,25,False,False,0.1168,847,-11.824168775592446,-25.223851457635924,"Maria had a great experience hiking with her church friends last weekend, feeling surrounded by supportive people and en"
+F25:6,fact,Maria,25,False,False,0.11,874,-12.134766840691372,-26.578294452698316,"Maria wanted to make connections, laugh together, and take in nature's beauty during the hike."
+F25:7,fact,Maria,25,False,False,0.0795,940,-34.81454603812936,-17.97601887333176,Maria plans to explore more and volunteer at shelters next month.
+F25:8,fact,Maria,25,False,False,0.1122,862,-9.835949444407062,12.579507460852879,Maria is off to bake some cakes after the conversation.
+F26:1,fact,Maria,26,False,False,0.0792,941,-32.44196269545957,-17.466165359792935,Maria dropped off baked goods at a homeless shelter last week and is motivated to help people.
+F26:2,fact,Maria,26,False,False,0.1138,855,-34.65157492830156,-16.087716759633214,Maria volunteers at a homeless shelter and is driven to make a difference.
+F26:3,fact,Maria,26,False,False,0.1202,836,-26.65724270457718,-14.974558089310753,Maria shared a photo from her volunteer work that reminds her of the importance of kindness.
+F26:4,fact,John,26,False,False,0.3638,94,31.46915091691941,37.24915290993451,John joined a firefighting brigade to give back to his community.
+F26:5,fact,John,26,False,False,0.3361,152,32.424979311845355,38.084737561878974,John had his first call-out with the firefighting brigade last Sunday to help those in need.
+F26:6,fact,John,26,False,False,0.4804,9,32.09854842769774,35.252972634774636,John was a part of a rescue mission that saved a family from a burning building.
+F26:7,fact,John,26,False,False,0.3883,57,29.95078854182918,39.072582322392115,John mentioned his military background and the sense of bond and support he feels in the firefighting brigade.
+F26:8,fact,John,26,False,False,0.3353,154,16.54930824942579,29.36930445777266,"John believes in having friends you can rely on, as he finds it makes a huge difference."
+F27:1,fact,John,27,False,False,0.4044,39,-11.64434574770868,37.450124419690546,John is part of a virtual support group advocating for the military and has involved family and friends in supporting ve
+F27:2,fact,John,27,False,False,0.2968,279,-35.50725865128219,-11.654979792941452,John admires Maria's volunteer work at a homeless shelter and finds it inspiring.
+F27:3,fact,John,27,False,False,0.41,34,-11.732313388531253,28.715071191835467,John had a meaningful experience at a military memorial with his kids last week.
+F27:4,fact,John,27,False,False,0.4563,13,31.122851685620102,29.469182836943183,John's kids were awestruck and humbled when they visited the military memorial.
+F27:5,fact,Maria,27,False,False,0.1672,721,-36.03982916551449,-15.927245302436374,"Maria volunteers at a homeless shelter, which she started about a year ago after witnessing a struggling family on the s"
+F27:6,fact,Maria,27,False,False,0.0889,921,-34.48029156598776,-14.28131975335725,Maria finds volunteering at the homeless shelter really fulfilling and impactful.
+F27:7,fact,Maria,27,False,False,0.0787,943,-38.671883641742085,-24.895692419570594,"Maria mentioned Cindy, a resident at the shelter, who wrote a heartfelt expression of gratitude."
+F27:8,fact,Maria,27,False,False,0.1431,778,-16.062654956527822,27.93816819328014,Maria believes it's important for younger generations to remember and appreciate those who served in the military.
+F27:9,fact,Maria,27,False,False,0.2044,612,-15.555566707695583,30.279387318553983,Maria thinks it's important to teach kids about veterans and their contributions.
+F28:1,fact,John,28,False,False,0.3138,218,37.547859726337066,12.749991658560134,John lost his job at a mechanical engineering company that tanked.
+F28:2,fact,John,28,False,False,0.2562,434,39.375994322739835,13.473049997558848,John is looking into opportunities in the tech industry after losing his job.
+F28:3,fact,John,28,False,False,0.2398,491,39.33192644953919,12.51721422785322,John found a job at a tech company that needs his mechanical skills for their hardware team.
+F28:4,fact,John,28,False,False,0.2753,357,17.73545583309339,38.845034741127236,John helped renovate a rundown community center back home last year.
+F28:5,fact,John,28,False,False,0.3177,204,14.217496692589128,34.91767227647294,John finds volunteering satisfying and valuable.
+F28:6,fact,Maria,28,False,False,0.1347,799,-27.58344722794496,-0.661042220025649,Maria engaged in community work with friends from church yesterday.
+F28:7,fact,Maria,28,False,False,0.1517,757,-24.25841380391204,-14.515952503220728,Maria believes in the importance of kindness and compassion.
+F28:8,fact,Maria,28,False,False,0.3671,83,-26.59746713713989,9.781270425861338,Maria offered her support and encouragement to John in his tough times.
+F28:9,fact,Maria,28,False,False,0.14,782,-31.120016754815172,-12.49960309626126,Maria finds volunteering rewarding and important.
+F29:1,fact,Maria,29,False,False,0.0828,936,-37.03992056984011,-14.997095564085102,Maria volunteered at a homeless shelter last week and received a medal for her help.
+F29:2,fact,Maria,29,False,False,0.0741,954,-27.694287542299936,-11.293894934079352,Maria found a community event inspiring and heartwarming.
+F29:3,fact,Maria,29,False,False,0.2828,326,-34.836687202315,12.600550083979375,Maria expressed admiration for John's initiative in organizing a charity run for veterans.
+F29:4,fact,Maria,29,False,False,0.0638,968,-14.578950281658072,42.28699020208336,Maria thinks domestic abuse is a horrible issue and supports raising awareness and funds for it.
+F29:5,fact,Maria,29,False,False,0.2788,342,-32.213802187690405,4.764510173680837,Both Maria and John agree on the importance of spreading awareness and supporting causes in the community.
+F29:6,fact,Maria,29,False,False,0.2792,338,-22.181468197204055,8.275566590975949,Maria appreciates having a friend like John who is passionate and motivated about making a difference.
+F29:7,fact,John,29,False,False,0.33,171,-4.864762127188478,40.56868121895208,John organized a 5K charity run in the neighborhood to help veterans and their families.
+F29:8,fact,John,29,False,False,0.317,206,-2.4608286255608545,40.5070979801878,John faced challenges in getting sponsors for the charity run but was successful in the end.
+F29:9,fact,John,29,False,False,0.2946,286,-12.742593848160302,39.76215722365674,"John has organized events for causes other than helping veterans, like raising awareness and funds for victims of domest"
+F29:10,fact,John,29,False,False,0.3202,192,24.377694825867657,42.351361166159116,John believes it's important to come together for important causes like supporting victims of domestic abuse.
+F29:11,fact,John,29,False,False,0.3174,205,-30.499660586370823,6.117526493275207,John values Maria's passion and motivation in supporting causes and spreading positivity in the community.
+F30:1,fact,Maria,30,False,False,0.1359,796,43.64837817224599,-26.971087186136643,"Maria got a puppy named Coco two weeks ago, bringing joy to her life."
+F30:2,fact,Maria,30,False,False,0.0719,957,44.28750415834829,-26.951479103544234,"Maria finds joy in greeting her puppy, Coco, when coming home."
+F30:3,fact,Maria,30,False,False,0.0397,994,44.21319787077309,-27.853546784172924,"Maria believes that taking care of her puppy, Coco, is worth the adjustment."
+F30:4,fact,Maria,30,False,False,0.048,988,-8.533807318586364,-18.637683079643804,Maria mentions that camping with pets can be soul-nourishing.
+F30:5,fact,Maria,30,False,False,0.1098,875,-13.369922730220777,-29.9505728545894,Maria acknowledges nature as a reset for our souls.
+F30:6,fact,Maria,30,False,False,0.3162,211,-26.216480336115744,9.14933318004688,Maria understands tough times and offers support to John.
+F30:7,fact,Maria,30,False,False,0.3687,80,-32.54049388537211,8.513473524805939,"Maria suggests to John to focus his energy on something meaningful, like joining local organizations or volunteering pro"
+F30:8,fact,Maria,30,False,False,0.3821,66,-28.098294724666264,9.49349282568988,"Maria encourages John, assures him he can make a difference, and offers help."
+F30:9,fact,Maria,30,False,False,0.0754,952,-25.80729956237699,-8.919227648342714,Maria plans to keep spreading positivity.
+F30:10,fact,John,30,False,False,0.2734,363,34.07143477915008,-17.727463647471698,"John cherishes memories of his pet Max, including a camping trip where they hiked, swam, and made great memories."
+F30:11,fact,John,30,False,False,0.2765,353,-6.312374798166875,-18.32122136554295,John found the camping trip with his pet Max to be peaceful and awesome.
+F30:12,fact,John,30,False,False,0.3153,214,27.848172423338884,20.253728371995948,"John values nature as a way to restart his mind and spirit, appreciating the peaceful moments."
+F30:13,fact,John,30,False,False,0.3411,144,24.032293147705165,26.469781423246342,John expresses feeling stuck and wanting to positively affect people and the world.
+F30:14,fact,John,30,False,False,0.2884,309,13.784844401724888,37.59007479407804,"John has been exploring options to make a difference, considering joining local organizations or volunteering programs."
+F30:15,fact,John,30,False,False,0.3268,178,-30.328849049158215,10.66836832772862,John appreciates Maria's kind words and finds her an inspiration.
+F31:1,fact,John,31,False,False,0.3615,100,11.42374808103269,36.70971431538545,"John is volunteering as a mentor for a local school, helping students improve their confidence and skills."
+F31:2,fact,John,31,False,False,0.3302,170,47.419883526854036,-16.50750758769441,John is considering adopting a new pup and plans to look into shelters near him soon.
+F31:3,fact,John,31,False,False,0.3632,95,9.103312693938431,26.902769562338005,"John enjoys outdoor activities such as hiking, picnics, and board games with his family."
+F31:4,fact,John,31,False,False,0.4893,8,19.983666474579444,25.49162569918546,"John values his family greatly and appreciates their support, considering them the best thing ever."
+F31:5,fact,Maria,31,False,False,0.2087,596,45.0319658619498,-24.290853979981215,Maria recently adopted a cute pup named Shadow from a shelter.
+F31:6,fact,Maria,31,False,False,0.144,777,44.70697634555256,-24.267010397840032,"Maria's new pup, Shadow, is full of energy and brings joy to her life."
+F31:7,fact,Maria,31,False,False,0.1914,654,38.45198822322533,-28.816823810914954,"Maria did not have any pets growing up, but having a furry companion brightens her days."
+F31:8,fact,Maria,31,False,False,0.1568,749,47.683335050134325,-24.352892851896424,Maria's pup is learning commands and house training well.
+F31:9,fact,Maria,31,False,False,0.1206,834,-14.208846126081363,-21.28599019553838,"Maria believes that animals bring comfort, understanding, and happiness to our lives."
+F32:1,fact,John,32,False,False,0.3824,64,30.943313554916244,37.71403151477988,John is now part of the fire-fighting brigade and is enthusiastic about helping the community.
+F32:2,fact,John,32,False,False,0.3697,76,30.346511787960196,37.0877821531385,John was impressed with the dedication and teamwork of the people in the fire-fighting brigade.
+F32:3,fact,John,32,False,False,0.3689,79,-3.7007893275573043,44.36597927915562,"John and his team raised donations like canned food, toiletries, and clothes for the cause."
+F32:4,fact,John,32,False,False,0.3279,175,30.19907263325075,38.54420501114585,"John feels a sense of purpose and passion in helping out with the fire-fighting brigade, considering it his true calling"
+F32:5,fact,John,32,False,False,0.2342,507,-2.565831134253358,44.58064692385325,The donations raised by John and his team helped in getting a brand new fire truck.
+F32:6,fact,Maria,32,False,False,0.1216,832,-32.74013293679094,-14.546228964892746,"Maria finds fulfillment in volunteering at the shelter, seeing the impact of small acts of kindness on people's lives."
+F32:7,fact,Maria,32,False,False,0.0988,898,-24.7502601230372,-11.157656055791062,Maria believes in the power to make a difference in people's lives and is enthusiastic about spreading kindness in the c
+S1,summary,both,1,False,False,0.3418,142,-40.467811098319864,12.118395135637336,"Maria and John met at 11:01 am on 17 December, 2022. Maria mentioned she has been busy volunteering at a homeless shelte"
+S2,summary,both,2,False,False,0.3866,59,-41.06093935179233,9.169146246004301,"At 6:10 pm on 22 December 2022, Maria asked John about his campaign progress and shared her recent experience of donatin"
+S3,summary,both,3,False,False,0.3426,139,-42.346403497364314,10.695143667880917,"At 8:30 pm on 1 January, 2023, John shared with Maria his positive experience with a service-focused online group, feeli"
+S4,summary,both,4,False,False,0.2619,411,-40.74507315507105,13.688784579990722,"Maria informed John at 7:06 pm on 9 January, 2023, that she became friends with a fellow volunteer and asked about his w"
+S5,summary,both,5,False,False,0.3878,58,-42.76878350233515,16.14709870593787,John and Maria discussed the sorry state of education and the need for more funding and resources for schools to support
+S6,summary,both,6,False,False,0.2799,335,-38.07294670016059,14.518487926349746,"At 2:33 pm on 5 February 2023, Maria informed John about her recent charity event and the impact it had on her, emphasiz"
+S7,summary,both,7,False,False,0.291,300,-45.953099560705425,9.931430191918585,"Maria informed John about taking a creative writing class, while John revealed his excitement about running for office a"
+S8,summary,both,8,False,True,0.4186,29,-40.11201877975498,9.158019251497043,"At 6:03 pm on 6 March 2023, Maria shared with John about her grandmother's recent passing and the challenges she's facin"
+S9,summary,both,9,False,False,0.3471,127,-37.67442117563493,8.499767670852577,"Maria and John reconnected at 9:36 am on 2 April, 2023. Maria shared about taking a poetry class to express her feelings"
+S10,summary,both,10,False,False,0.208,599,-45.084266919178205,9.714123840668016,"John and Maria had a conversation at 12:24 am on 7 April, 2023. John shared his excitement about starting a weekend yoga"
+S11,summary,both,11,False,False,0.3641,93,-40.74208518646104,10.98198822436038,"At 6:13 pm on 10 April 2023, John and Maria caught up after a few days. John shared his car troubles causing financial s"
+S12,summary,both,12,False,False,0.3031,265,-39.279422760175315,12.457104914574725,"John and Maria had a conversation at 7:34 pm on 18 April, 2023. John shared his passion for blogging about politics and "
+S13,summary,both,13,False,False,0.3086,237,-42.72298673405681,7.767505203087744,"John and Maria caught up at 3:18 pm on May 4, 2023. John shared that he started going to boot camps with his family, lea"
+S14,summary,both,14,False,False,0.2814,328,-40.160836120522056,14.44852860415085,"John and Maria had a conversation at 5:04 pm on May 6, 2023. John shared his decision to run for office again, driven by"
+S15,summary,both,15,False,False,0.3082,239,-37.260224435470384,12.0699694589124,John and Maria were discussing a project John is working on to support military veterans on 20th May 2023 at 7:38 pm. Jo
+S16,summary,both,16,False,False,0.3541,113,-39.711295245811435,11.398534391427177,"John and Maria had a conversation at 1:24 pm on 25 May, 2023. John updated Maria about his petition progress and shared "
+S17,summary,both,17,False,False,0.4079,35,39.80543349365734,-21.241894343363093,"John and Maria, having a conversation at 11:51 am on 3 June, 2023, discussed the loss of John's beloved pet Max, who was"
+S18,summary,both,18,False,False,0.319,198,-43.44064750338407,11.089303915385855,"Maria and John had a conversation at 2:47 pm on 12 June, 2023. Maria expressed her sympathy to John for losing his pet, "
+S19,summary,both,19,False,False,0.3497,123,-42.79491762600377,8.985819293589325,"Maria and John spoke at 7:20 pm on 16 June, 2023. Maria shared her positive experience at the gym, aiming to get stronge"
+S20,summary,both,20,False,False,0.3032,264,-38.557820052676014,8.929883634096665,"Maria and John reconnect at 12:21 am on 27 June, 2023. Maria shares her struggles but mentions focusing on the positive "
+S21,summary,both,21,False,False,0.3332,159,-38.21675890517874,11.384853531965355,"Maria and John caught up at 8:43 pm on 3 July, 2023. Maria shared about meeting kids at a shelter and an unfortunate car"
+S22,summary,both,22,False,True,0.3524,118,-41.938293522272204,12.014627530017407,"John and Maria discussed the importance of education and infrastructure in shaping communities at 6:59 pm on 5 July, 202"
+S23,summary,both,23,False,False,0.3121,227,-39.547217304158636,13.41529076764386,"John informed Maria about a recent flood in his area at 6:29 pm on 7 July, 2023, expressing the need to improve the comm"
+S24,summary,both,24,False,False,0.3402,146,-36.90586468626968,10.527134949550538,"John and Maria discussed their recent experiences at 3:34 pm on 17 July, 2023. John shared his visit to a veteran's hosp"
+S25,summary,both,25,False,False,0.271,369,-43.55730909489937,9.775830759485238,"John and Maria had a conversation at 6:21 pm on 22 July, 2023. John talked about his new job and how his team is inspiri"
+S26,summary,both,26,False,False,0.3074,241,-39.301842982248665,10.373395309398171,"At 1:59 pm on 31 July, 2023, Maria and John had a conversation. Maria shared that she had dropped off baked goods at a h"
+S27,summary,both,27,False,False,0.3274,177,-36.93845599310851,11.376797756502436,"John and Maria had a conversation at 6:20 pm on 3 August, 2023. John shared how he involved family and friends in suppor"
+S28,summary,both,28,False,False,0.2968,280,37.391652497724635,9.223065608951805,"
+At 5:19 pm on 5 August, 2023, John informed Maria that he lost his job at a mechanical engineering company that tanked."
+S29,summary,both,29,False,False,0.3285,173,-37.02593945238004,13.657422102999028,"Maria and John, at 8:06 pm on 9 August, 2023, caught up on their recent community involvement. Maria shared about volunt"
+S30,summary,both,30,False,False,0.4012,45,41.68193121379433,-24.346715989090434,"Maria and John caught up at 12:10 am on 11 August 2023. Maria shared that she got a puppy named Coco, and John showed he"
+S31,summary,both,31,False,False,0.355,111,45.190892220414725,-23.10493909728427,"At 3:14 pm on August 13, 2023, John told Maria about volunteering as a mentor and how rewarding it was. Maria shared ado"
+S32,summary,both,32,False,False,0.2553,435,-37.96829744342486,5.209160405653767,"John excitedly told Maria about joining the fire-fighting brigade at 11:08 am on 16 August, 2023. He was inspired by the"
+conv-41-q40,question,,0,False,False,1.0,0,34.15029445862281,24.8000443362733,What are the names of John's children?

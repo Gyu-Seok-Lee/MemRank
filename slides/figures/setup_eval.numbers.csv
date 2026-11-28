@@ -1,0 +1,15 @@
+location,shown,source,key,column,format,script
+fig:setup_eval,5,design,axis tick / design constant,,design,
+fig:setup_eval,.50,results/slide_numbers.csv,"{""key"": ""q40_r5""}",value,p2,scripts/slide_numbers.py
+fig:setup_eval,0,results/slide_numbers.csv,"{""key"": ""q40_allr5""}",value,int,scripts/slide_numbers.py
+fig:setup_eval,3,results/slide_numbers.csv,"{""key"": ""q40_mrr_denominator""}",value,int,scripts/slide_numbers.py
+fig:setup_eval,.33,results/slide_numbers.csv,"{""key"": ""q40_mrr""}",value,p2,scripts/slide_numbers.py
+fig:setup_eval,10,design,NDCG cutoff,,design,
+fig:setup_eval,.31,results/slide_numbers.csv,"{""key"": ""q40_ndcg10_from_ranks""}",value,p2,scripts/slide_numbers.py
+fig:setup_eval,1,design,formula constant,,design,
+fig:setup_eval,2,design,formula constant,,design,
+fig:setup_eval,162,results/evidence_ranks_full.csv,"{""qid"": ""conv-41-q40"", ""method"": ""Hybrid"", ""uid"": ""D22:7""}",rank,int,scripts/full_rankings.py
+fig:setup_eval,.67,results/slide_numbers.csv,"{""key"": ""q40_f1_hybrid_turns""}",value,p2,scripts/slide_numbers.py
+fig:setup_eval,0,results/slide_numbers.csv,"{""key"": ""q40_em_hybrid_turns""}",value,int,scripts/slide_numbers.py
+fig:setup_eval,500,results/slide_numbers.csv,"{""key"": ""readers_questions""}",value,int,scripts/slide_numbers.py
+fig:setup_eval,100,design,"audit size, stated in the appendix judge table",,design,

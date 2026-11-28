@@ -1,0 +1,218 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="392" viewBox="0 0 880 392" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="0" y="0" width="880" height="392" fill="#FFFFFF"/>
+<text xml:space="preserve" x="0" y="16" font-family="Inter" font-size="14" font-weight="700" fill="#1D232B">Change in NDCG@10 over the hybrid</text>
+<text xml:space="preserve" x="0" y="34" font-family="Inter" font-size="12" fill="#5E6773">LoCoMo turns, adversarial questions excluded</text>
+<text xml:space="preserve" x="161.94" y="52" font-family="Inter" font-size="12" fill="#5E6773"><tspan>speaker weight </tspan><tspan font-family="FreeSerif" font-style="italic">β</tspan></text>
+<text xml:space="preserve" x="90" y="68" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">0</text>
+<text xml:space="preserve" x="138" y="68" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">0.05</text>
+<text xml:space="preserve" x="186" y="68" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">0.1</text>
+<text xml:space="preserve" x="234" y="68" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">0.2</text>
+<text xml:space="preserve" x="282" y="68" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">0.3</text>
+<text xml:space="preserve" x="330" y="68" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">0.5</text>
+<text xml:space="preserve" x="58" y="93.3" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">0</text>
+<rect x="67" y="75" width="46" height="28" fill="#F7F8F9" stroke="none"/>
+<text xml:space="preserve" x="90" y="93.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">0</text>
+<rect x="115" y="75" width="46" height="28" fill="#D2E9D6" stroke="none"/>
+<text xml:space="preserve" x="138" y="93.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.009</text>
+<rect x="163" y="75" width="46" height="28" fill="#92C69B" stroke="none"/>
+<text xml:space="preserve" x="186" y="93.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.018</text>
+<rect x="211" y="75" width="46" height="28" fill="#509D5F" stroke="none"/>
+<text xml:space="preserve" x="234" y="93.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.026</text>
+<rect x="259" y="75" width="46" height="28" fill="#3C8F4D" stroke="none"/>
+<text xml:space="preserve" x="282" y="93.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#FFFFFF">+.028</text>
+<rect x="307" y="75" width="46" height="28" fill="#509D5F" stroke="none"/>
+<text xml:space="preserve" x="330" y="93.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.026</text>
+<text xml:space="preserve" x="58" y="123.3" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">0.05</text>
+<rect x="67" y="105" width="46" height="28" fill="#F7F8F9" stroke="none"/>
+<text xml:space="preserve" x="90" y="123.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">0</text>
+<rect x="115" y="105" width="46" height="28" fill="#D3E9D6" stroke="none"/>
+<text xml:space="preserve" x="138" y="123.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.009</text>
+<rect x="163" y="105" width="46" height="28" fill="#A7D2AE" stroke="none"/>
+<text xml:space="preserve" x="186" y="123.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.015</text>
+<rect x="211" y="105" width="46" height="28" fill="#62AA70" stroke="none"/>
+<text xml:space="preserve" x="234" y="123.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.023</text>
+<rect x="259" y="105" width="46" height="28" fill="#4D9A5C" stroke="none"/>
+<text xml:space="preserve" x="282" y="123.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.026</text>
+<rect x="307" y="105" width="46" height="28" fill="#62AA70" stroke="none"/>
+<text xml:space="preserve" x="330" y="123.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.023</text>
+<text xml:space="preserve" x="58" y="153.3" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">0.1</text>
+<rect x="67" y="135" width="46" height="28" fill="#F7F2F2" stroke="none"/>
+<text xml:space="preserve" x="90" y="153.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.005</text>
+<rect x="115" y="135" width="46" height="28" fill="#E7F2E9" stroke="none"/>
+<text xml:space="preserve" x="138" y="153.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.005</text>
+<rect x="163" y="135" width="46" height="28" fill="#BFDFC4" stroke="none"/>
+<text xml:space="preserve" x="186" y="153.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.012</text>
+<rect x="211" y="135" width="46" height="28" fill="#7EBA89" stroke="none"/>
+<text xml:space="preserve" x="234" y="153.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.020</text>
+<rect x="259" y="135" width="46" height="28" fill="#6CB078" stroke="none"/>
+<text xml:space="preserve" x="282" y="153.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.022</text>
+<rect x="307" y="135" width="46" height="28" fill="#84BE8E" stroke="none"/>
+<text xml:space="preserve" x="330" y="153.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.019</text>
+<text xml:space="preserve" x="58" y="183.3" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">0.2</text>
+<rect x="67" y="165" width="46" height="28" fill="#F8E1DE" stroke="none"/>
+<text xml:space="preserve" x="90" y="183.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.018</text>
+<rect x="115" y="165" width="46" height="28" fill="#F7EEED" stroke="none"/>
+<text xml:space="preserve" x="138" y="183.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.008</text>
+<rect x="163" y="165" width="46" height="28" fill="#F7F8F9" stroke="none"/>
+<text xml:space="preserve" x="186" y="183.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">0</text>
+<rect x="211" y="165" width="46" height="28" fill="#D5EAD8" stroke="none"/>
+<text xml:space="preserve" x="234" y="183.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.009</text>
+<rect x="259" y="165" width="46" height="28" fill="#C7E3CC" stroke="none"/>
+<text xml:space="preserve" x="282" y="183.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.011</text>
+<rect x="307" y="165" width="46" height="28" fill="#DAEDDE" stroke="none"/>
+<text xml:space="preserve" x="330" y="183.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">+.008</text>
+<text xml:space="preserve" x="58" y="213.3" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">0.3</text>
+<rect x="67" y="195" width="46" height="28" fill="#F0BDB8" stroke="none"/>
+<text xml:space="preserve" x="90" y="213.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.034</text>
+<rect x="115" y="195" width="46" height="28" fill="#F5D3D0" stroke="none"/>
+<text xml:space="preserve" x="138" y="213.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.024</text>
+<rect x="163" y="195" width="46" height="28" fill="#F8E3E0" stroke="none"/>
+<text xml:space="preserve" x="186" y="213.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.016</text>
+<rect x="211" y="195" width="46" height="28" fill="#F7EEED" stroke="none"/>
+<text xml:space="preserve" x="234" y="213.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.008</text>
+<rect x="259" y="195" width="46" height="28" fill="#F7EFEF" stroke="none"/>
+<text xml:space="preserve" x="282" y="213.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.007</text>
+<rect x="307" y="195" width="46" height="28" fill="#F7EDED" stroke="none"/>
+<text xml:space="preserve" x="330" y="213.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.008</text>
+<text xml:space="preserve" x="58" y="243.3" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">0.5</text>
+<rect x="67" y="225" width="46" height="28" fill="#C23B32" stroke="none"/>
+<text xml:space="preserve" x="90" y="243.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#FFFFFF">−.081</text>
+<rect x="115" y="225" width="46" height="28" fill="#CB5048" stroke="none"/>
+<text xml:space="preserve" x="138" y="243.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#FFFFFF">−.072</text>
+<rect x="163" y="225" width="46" height="28" fill="#D3645C" stroke="none"/>
+<text xml:space="preserve" x="186" y="243.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#FFFFFF">−.065</text>
+<rect x="211" y="225" width="46" height="28" fill="#DA756D" stroke="none"/>
+<text xml:space="preserve" x="234" y="243.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.059</text>
+<rect x="259" y="225" width="46" height="28" fill="#DC7C74" stroke="none"/>
+<text xml:space="preserve" x="282" y="243.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.057</text>
+<rect x="307" y="225" width="46" height="28" fill="#DC7C74" stroke="none"/>
+<text xml:space="preserve" x="330" y="243.2" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#1D232B">−.057</text>
+<g transform="rotate(-90 20 164)">
+<text xml:space="preserve" x="-28.03" y="164" font-family="Inter" font-size="12" fill="#5E6773"><tspan>recency weight </tspan><tspan font-family="FreeSerif" font-style="italic">λ</tspan></text>
+</g>
+<rect x="258" y="74" width="48" height="30" fill="none" stroke="#6B4FA0" stroke-width="2.25"/>
+<text xml:space="preserve" x="362" y="93" font-family="Inter" font-size="12" font-weight="600" fill="#6B4FA0">picked by CV</text>
+<rect x="66" y="270" width="5.2" height="9" fill="#C23B32" stroke="none"/>
+<rect x="70.8" y="270" width="5.2" height="9" fill="#C44037" stroke="none"/>
+<rect x="75.6" y="270" width="5.2" height="9" fill="#C6453C" stroke="none"/>
+<rect x="80.4" y="270" width="5.2" height="9" fill="#C84A42" stroke="none"/>
+<rect x="85.2" y="270" width="5.2" height="9" fill="#CB5047" stroke="none"/>
+<rect x="90" y="270" width="5.2" height="9" fill="#CD554C" stroke="none"/>
+<rect x="94.8" y="270" width="5.2" height="9" fill="#CF5A51" stroke="none"/>
+<rect x="99.6" y="270" width="5.2" height="9" fill="#D15F57" stroke="none"/>
+<rect x="104.4" y="270" width="5.2" height="9" fill="#D3645C" stroke="none"/>
+<rect x="109.2" y="270" width="5.2" height="9" fill="#D56961" stroke="none"/>
+<rect x="114" y="270" width="5.2" height="9" fill="#D76E66" stroke="none"/>
+<rect x="118.8" y="270" width="5.2" height="9" fill="#D9746C" stroke="none"/>
+<rect x="123.6" y="270" width="5.2" height="9" fill="#DB7971" stroke="none"/>
+<rect x="128.4" y="270" width="5.2" height="9" fill="#DD7F77" stroke="none"/>
+<rect x="133.2" y="270" width="5.2" height="9" fill="#DF847D" stroke="none"/>
+<rect x="138" y="270" width="5.2" height="9" fill="#E18A83" stroke="none"/>
+<rect x="142.8" y="270" width="5.2" height="9" fill="#E28F88" stroke="none"/>
+<rect x="147.6" y="270" width="5.2" height="9" fill="#E4958E" stroke="none"/>
+<rect x="152.4" y="270" width="5.2" height="9" fill="#E69B94" stroke="none"/>
+<rect x="157.2" y="270" width="5.2" height="9" fill="#E8A09A" stroke="none"/>
+<rect x="162" y="270" width="5.2" height="9" fill="#E9A6A0" stroke="none"/>
+<rect x="166.8" y="270" width="5.2" height="9" fill="#EBABA5" stroke="none"/>
+<rect x="171.6" y="270" width="5.2" height="9" fill="#EDB0AB" stroke="none"/>
+<rect x="176.4" y="270" width="5.2" height="9" fill="#EEB5AF" stroke="none"/>
+<rect x="181.2" y="270" width="5.2" height="9" fill="#EFB9B4" stroke="none"/>
+<rect x="186" y="270" width="5.2" height="9" fill="#F0BEB9" stroke="none"/>
+<rect x="190.8" y="270" width="5.2" height="9" fill="#F1C2BE" stroke="none"/>
+<rect x="195.6" y="270" width="5.2" height="9" fill="#F2C7C2" stroke="none"/>
+<rect x="200.4" y="270" width="5.2" height="9" fill="#F3CBC7" stroke="none"/>
+<rect x="205.2" y="270" width="5.2" height="9" fill="#F4D0CC" stroke="none"/>
+<rect x="210" y="270" width="5.2" height="9" fill="#F6D4D1" stroke="none"/>
+<rect x="214.8" y="270" width="5.2" height="9" fill="#F7D9D5" stroke="none"/>
+<rect x="219.6" y="270" width="5.2" height="9" fill="#F8DDDA" stroke="none"/>
+<rect x="224.4" y="270" width="5.2" height="9" fill="#F8E0DD" stroke="none"/>
+<rect x="229.2" y="270" width="5.2" height="9" fill="#F8E2E0" stroke="none"/>
+<rect x="234" y="270" width="5.2" height="9" fill="#F8E5E3" stroke="none"/>
+<rect x="238.8" y="270" width="5.2" height="9" fill="#F8E7E6" stroke="none"/>
+<rect x="243.6" y="270" width="5.2" height="9" fill="#F8EAE8" stroke="none"/>
+<rect x="248.4" y="270" width="5.2" height="9" fill="#F7ECEB" stroke="none"/>
+<rect x="253.2" y="270" width="5.2" height="9" fill="#F7EFEE" stroke="none"/>
+<rect x="258" y="270" width="5.2" height="9" fill="#F7F1F1" stroke="none"/>
+<rect x="262.8" y="270" width="5.2" height="9" fill="#F7F3F4" stroke="none"/>
+<rect x="267.6" y="270" width="5.2" height="9" fill="#F7F6F6" stroke="none"/>
+<rect x="272.4" y="270" width="5.2" height="9" fill="#F6F8F8" stroke="none"/>
+<rect x="277.2" y="270" width="5.2" height="9" fill="#F0F5F2" stroke="none"/>
+<rect x="282" y="270" width="5.2" height="9" fill="#E9F3EB" stroke="none"/>
+<rect x="286.8" y="270" width="5.2" height="9" fill="#E2F0E5" stroke="none"/>
+<rect x="291.6" y="270" width="5.2" height="9" fill="#DBEEDE" stroke="none"/>
+<rect x="296.4" y="270" width="5.2" height="9" fill="#CEE7D3" stroke="none"/>
+<rect x="301.2" y="270" width="5.2" height="9" fill="#C2E0C7" stroke="none"/>
+<rect x="306" y="270" width="5.2" height="9" fill="#B5D9BB" stroke="none"/>
+<rect x="310.8" y="270" width="5.2" height="9" fill="#A8D3AF" stroke="none"/>
+<rect x="315.6" y="270" width="5.2" height="9" fill="#99CAA1" stroke="none"/>
+<rect x="320.4" y="270" width="5.2" height="9" fill="#89C193" stroke="none"/>
+<rect x="325.2" y="270" width="5.2" height="9" fill="#79B885" stroke="none"/>
+<rect x="330" y="270" width="5.2" height="9" fill="#6AAF77" stroke="none"/>
+<rect x="334.8" y="270" width="5.2" height="9" fill="#5BA469" stroke="none"/>
+<rect x="339.6" y="270" width="5.2" height="9" fill="#4C9A5B" stroke="none"/>
+<rect x="344.4" y="270" width="5.2" height="9" fill="#3D8F4E" stroke="none"/>
+<rect x="349.2" y="270" width="5.2" height="9" fill="#2E8540" stroke="none"/>
+<rect x="66" y="270" width="288" height="9" fill="none" stroke="#CDD2D9" stroke-width="0.75"/>
+<path d="M66 279 L66 283" fill="none" stroke="#1D232B" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<text xml:space="preserve" x="66" y="296" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">−.08</text>
+<path d="M170.73 279 L170.73 283" fill="none" stroke="#1D232B" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<text xml:space="preserve" x="170.73" y="296" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">−.04</text>
+<path d="M275.45 279 L275.45 283" fill="none" stroke="#1D232B" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<text xml:space="preserve" x="275.45" y="296" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">0</text>
+<path d="M354 279 L354 283" fill="none" stroke="#1D232B" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<text xml:space="preserve" x="354" y="296" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">+.03</text>
+<text xml:space="preserve" x="476" y="16" font-family="Inter" font-size="14" font-weight="700" fill="#1D232B">What survives a significance test</text>
+<text xml:space="preserve" x="476" y="34" font-family="Inter" font-size="12" fill="#5E6773">NDCG@10 change; filled = p &lt; .05, hollow = not significant</text>
+<text xml:space="preserve" x="476" y="50" font-family="Inter" font-size="12" fill="#5E6773">lines: 95% interval (LoCoMo only); p uncorrected; types post hoc</text>
+<path d="M712 60 L712 368" fill="none" stroke="#CDD2D9" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M742 60 L742 368" fill="none" stroke="#1D232B" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<text xml:space="preserve" x="742" y="384" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">0</text>
+<path d="M772 60 L772 368" fill="none" stroke="#CDD2D9" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M802 60 L802 368" fill="none" stroke="#CDD2D9" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<text xml:space="preserve" x="802" y="384" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">+.02</text>
+<path d="M832 60 L832 368" fill="none" stroke="#CDD2D9" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<path d="M862 60 L862 368" fill="none" stroke="#CDD2D9" stroke-width="0.75" stroke-linecap="butt" stroke-linejoin="round"/>
+<text xml:space="preserve" x="862" y="384" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="middle" fill="#5E6773">+.04</text>
+<text xml:space="preserve" x="476" y="80" font-family="Inter" font-size="12" font-weight="600" fill="#1D232B">Speaker, LoCoMo</text>
+<text xml:space="preserve" x="476" y="96" font-family="Inter" font-size="12" fill="#5E6773">turns, adversarial excluded</text>
+<path d="M810.22 83 L843.47 83" fill="none" stroke="#1D232B" stroke-width="1.25" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="826.6" cy="83" r="4.2" fill="#1D232B" stroke="#FFFFFF" stroke-width="0.75"/>
+<text xml:space="preserve" x="698" y="80" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" font-weight="600" text-anchor="end" fill="#1D232B">+.028</text>
+<text xml:space="preserve" x="698" y="96" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#1D232B">p &lt; .001</text>
+<text xml:space="preserve" x="476" y="118" font-family="Inter" font-size="12" font-weight="600" fill="#1D232B">Speaker, LoCoMo</text>
+<text xml:space="preserve" x="476" y="134" font-family="Inter" font-size="12" fill="#5E6773">turns, all questions</text>
+<path d="M731.07 121 L753.5 121" fill="none" stroke="#5E6773" stroke-width="1.25" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="742.3" cy="121" r="4.2" fill="#FFFFFF" stroke="#5E6773" stroke-width="1.25"/>
+<text xml:space="preserve" x="698" y="118" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" font-weight="600" text-anchor="end" fill="#5E6773">+.0001</text>
+<text xml:space="preserve" x="698" y="134" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">p = .96</text>
+<text xml:space="preserve" x="476" y="156" font-family="Inter" font-size="12" font-weight="600" fill="#1D232B">Speaker, LoCoMo</text>
+<text xml:space="preserve" x="476" y="172" font-family="Inter" font-size="12" fill="#5E6773">mixed index, all questions</text>
+<path d="M747.75 159 L764.45 159" fill="none" stroke="#1D232B" stroke-width="1.25" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="756.1" cy="159" r="4.2" fill="#1D232B" stroke="#FFFFFF" stroke-width="0.75"/>
+<text xml:space="preserve" x="698" y="156" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" font-weight="600" text-anchor="end" fill="#1D232B">+.005</text>
+<text xml:space="preserve" x="698" y="172" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#1D232B">p = .001</text>
+<text xml:space="preserve" x="476" y="194" font-family="Inter" font-size="12" font-weight="600" fill="#1D232B">Recency, LoCoMo</text>
+<text xml:space="preserve" x="476" y="210" font-family="Inter" font-size="12" fill="#5E6773">turns, adversarial excluded</text>
+<path d="M734.48 197 L741.87 197" fill="none" stroke="#5E6773" stroke-width="1.25" stroke-linecap="butt" stroke-linejoin="round"/>
+<circle cx="738.4" cy="197" r="4.2" fill="#FFFFFF" stroke="#5E6773" stroke-width="1.25"/>
+<text xml:space="preserve" x="698" y="194" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" font-weight="600" text-anchor="end" fill="#5E6773">−.001</text>
+<text xml:space="preserve" x="698" y="210" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">p = .050</text>
+<text xml:space="preserve" x="476" y="232" font-family="Inter" font-size="12" font-weight="600" fill="#1D232B">Recency, LongMemEval</text>
+<text xml:space="preserve" x="476" y="248" font-family="Inter" font-size="12" fill="#5E6773">turns, all questions</text>
+<circle cx="745.6" cy="235" r="4.2" fill="#FFFFFF" stroke="#5E6773" stroke-width="1.25"/>
+<text xml:space="preserve" x="698" y="232" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" font-weight="600" text-anchor="end" fill="#5E6773">+.001</text>
+<text xml:space="preserve" x="698" y="248" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">p = .66</text>
+<text xml:space="preserve" x="476" y="270" font-family="Inter" font-size="12" font-weight="600" fill="#1D232B">Recency, LongMemEval</text>
+<text xml:space="preserve" x="476" y="286" font-family="Inter" font-size="12" fill="#5E6773">sessions, all questions</text>
+<circle cx="762.4" cy="273" r="4.2" fill="#1D232B" stroke="#FFFFFF" stroke-width="0.75"/>
+<text xml:space="preserve" x="698" y="270" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" font-weight="600" text-anchor="end" fill="#1D232B">+.007</text>
+<text xml:space="preserve" x="698" y="286" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#1D232B">p = .026</text>
+<text xml:space="preserve" x="488" y="308" font-family="Inter" font-size="12" fill="#5E6773">temporal-reasoning only</text>
+<circle cx="799.9" cy="311" r="4.2" fill="#1D232B" stroke="#FFFFFF" stroke-width="0.75"/>
+<text xml:space="preserve" x="698" y="308" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" font-weight="600" text-anchor="end" fill="#1D232B">+.019</text>
+<text xml:space="preserve" x="698" y="324" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#1D232B">p = .010</text>
+<text xml:space="preserve" x="488" y="346" font-family="Inter" font-size="12" fill="#5E6773">knowledge-update only</text>
+<circle cx="741.1" cy="349" r="4.2" fill="#FFFFFF" stroke="#5E6773" stroke-width="1.25"/>
+<text xml:space="preserve" x="698" y="346" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" font-weight="600" text-anchor="end" fill="#5E6773">−.0003</text>
+<text xml:space="preserve" x="698" y="362" font-family="Inter:tnum, Inter" font-size="12" style="font-feature-settings:'tnum'" text-anchor="end" fill="#5E6773">p = 1</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyNjMxMzJkZC1mYTk2LTRhOGMtYTQ4My00ZmEyZDE0NmQyMzIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJO5wF8CJlVC6+dOBcJJB7oAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowYTg4Nzc2Ni00NGQxLTRmMDgtOGJiYy0xODFmZWIzMzc4ZTlscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNouJ4FCXzJJj+34pctLI2hjwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggnCxwJzBpAuzI/glhaQ+p25hWCA9OBiO+mHtonpcQWNmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFBmxMeGMopQaUQbhA6sh3YAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYID8f3kSrdBzXMABd2seh0zUGVh8X3fjZsGyNTZ9Zmh5zZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GWW+Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjI2MzEzMmRkLWZhOTYtNGE4Yy1hNDgzLTRmYTJkMTQ2ZDIzMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmE3ODhkMTBkLWVmMzQtNDcwMi04YzkzLTJlODQ5ZjBhYTA2NHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCcLHAnMGkC7Mj+CWFpD6nbmFYID04GI76Ye2ielxBY2aJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggDIli/EN25OQ0Q0y3niW5aNvBwu0s8qZjOkZHqRcrSI+iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggakp/i9dKw44LJf4RSrFmk9CFBXfmpOMo7Ji08o+m7ZF0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQOWg/kmfzndP4lH65fXLKjJWIuPHg/zK9rCjBx3U3Gp8phlxqfnHYQHctPerF6bZ21nSywbqMTKDflZ1OXr5VdU=</c2pa:manifest></metadata></svg>

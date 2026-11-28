@@ -1,0 +1,671 @@
+{
+ "conv-41-q40": {
+  "question": "What are the names of John's children?",
+  "gold": "Kyle, Sara",
+  "speakers": [
+   "John",
+   "Maria"
+  ],
+  "evidence": [
+   {
+    "uid": "D8:4",
+    "kind": "turn",
+    "owner": "John",
+    "session": 8,
+    "date": "6:03 pm on 6 March, 2023",
+    "text": "John: Thanks, Maria! They're doing great. Our one-year-old is so cute, his name is Kyle!",
+    "words": 15
+   },
+   {
+    "uid": "D22:7",
+    "kind": "turn",
+    "owner": "John",
+    "session": 22,
+    "date": "6:59 pm on 5 July, 2023",
+    "text": "John: Thanks, Maria! That picture was from a trip we took last year for my daughter Sara's birthday - so much fun and good memories! My family motivates me to keep striving for change.",
+    "words": 34
+   }
+  ],
+  "question_stems": [
+   "children",
+   "john",
+   "name"
+  ],
+  "shared_stems": {
+   "D8:4": [
+    "john",
+    "name"
+   ],
+   "D22:7": [
+    "john"
+   ]
+  },
+  "hybrid_top5": [
+   {
+    "uid": "D31:3",
+    "kind": "turn",
+    "owner": "John",
+    "session": 31,
+    "date": "3:14 pm on 13 August, 2023",
+    "text": "John: Wow, Maria, how cute! What's her name? Do she and your other dog get along?",
+    "words": 16,
+    "rank": 1
+   },
+   {
+    "uid": "D8:3",
+    "kind": "turn",
+    "owner": "Maria",
+    "session": 8,
+    "date": "6:03 pm on 6 March, 2023",
+    "text": "Maria: Thanks for your support, John. How's your family doing? That baby in the pic is adorable! What's their name?",
+    "words": 20,
+    "rank": 2
+   },
+   {
+    "uid": "D8:4",
+    "kind": "turn",
+    "owner": "John",
+    "session": 8,
+    "date": "6:03 pm on 6 March, 2023",
+    "text": "John: Thanks, Maria! They're doing great. Our one-year-old is so cute, his name is Kyle!",
+    "words": 15,
+    "rank": 3
+   },
+   {
+    "uid": "D21:1",
+    "kind": "turn",
+    "owner": "Maria",
+    "session": 21,
+    "date": "8:43 pm on 3 July, 2023",
+    "text": "Maria: Hey John, long time no see! Sorry I didn't get back to you sooner... So much has happened! Check out these kids I met at the shelter! [shares image: a photo of three children sitting on a step smiling]",
+    "words": 40,
+    "rank": 4
+   },
+   {
+    "uid": "D8:6",
+    "kind": "turn",
+    "owner": "John",
+    "session": 8,
+    "date": "6:03 pm on 6 March, 2023",
+    "text": "John: It's definitely been a wild ride! It's full of ups and downs, but the love and happiness outweigh it all. [shares image: a photography of two children playing on a playground equipment]",
+    "words": 33,
+    "rank": 5
+   }
+  ],
+  "pred_hybrid_turns": "Kyle.",
+  "pred_gold": "Sara.",
+  "budget": 124,
+  "mixed_context": [
+   {
+    "uid": "D31:3",
+    "kind": "turn",
+    "owner": "John",
+    "session": 31,
+    "date": "3:14 pm on 13 August, 2023",
+    "text": "John: Wow, Maria, how cute! What's her name? Do she and your other dog get along?",
+    "words": 16
+   },
+   {
+    "uid": "D8:3",
+    "kind": "turn",
+    "owner": "Maria",
+    "session": 8,
+    "date": "6:03 pm on 6 March, 2023",
+    "text": "Maria: Thanks for your support, John. How's your family doing? That baby in the pic is adorable! What's their name?",
+    "words": 20
+   },
+   {
+    "uid": "D8:4",
+    "kind": "turn",
+    "owner": "John",
+    "session": 8,
+    "date": "6:03 pm on 6 March, 2023",
+    "text": "John: Thanks, Maria! They're doing great. Our one-year-old is so cute, his name is Kyle!",
+    "words": 15
+   },
+   {
+    "uid": "D21:1",
+    "kind": "turn",
+    "owner": "Maria",
+    "session": 21,
+    "date": "8:43 pm on 3 July, 2023",
+    "text": "Maria: Hey John, long time no see! Sorry I didn't get back to you sooner... So much has happened! Check out these kids I met at the shelter! [shares image: a photo of three children sitting on a step smiling]",
+    "words": 40
+   },
+   {
+    "uid": "D8:6",
+    "kind": "turn",
+    "owner": "John",
+    "session": 8,
+    "date": "6:03 pm on 6 March, 2023",
+    "text": "John: It's definitely been a wild ride! It's full of ups and downs, but the love and happiness outweigh it all. [shares image: a photography of two children playing on a playground equipment]",
+    "words": 33
+   }
+  ],
+  "pred_mixed": "Kyle."
+ },
+ "background": [
+  {
+   "uid": "D1:6",
+   "kind": "turn",
+   "owner": "John",
+   "session": 1,
+   "date": "11:01 am on 17 December, 2022",
+   "text": "John: Yeah Maria, I'm really hoping to get into local politics. I love helping the community and making it a better place.",
+   "words": 22
+  },
+  {
+   "uid": "D8:4",
+   "kind": "turn",
+   "owner": "John",
+   "session": 8,
+   "date": "6:03 pm on 6 March, 2023",
+   "text": "John: Thanks, Maria! They're doing great. Our one-year-old is so cute, his name is Kyle!",
+   "words": 15
+  },
+  {
+   "uid": "D15:9",
+   "kind": "turn",
+   "owner": "John",
+   "session": 15,
+   "date": "7:38 pm on 20 May, 2023",
+   "text": "John: I'm really passionate about making sure veterans are supported and valued in our community, so let's make it happen!",
+   "words": 20
+  },
+  {
+   "uid": "D17:11",
+   "kind": "turn",
+   "owner": "John",
+   "session": 17,
+   "date": "11:51 am on 3 June, 2023",
+   "text": "John: We're considering adopting a rescue dog - for love and to teach our kids responsibility and compassion.",
+   "words": 18
+  }
+ ],
+ "conv-49-q0": {
+  "question": "What kind of car does Evan drive?",
+  "gold": "Prius",
+  "speakers": [
+   "Evan",
+   "Sam"
+  ],
+  "budget": 188,
+  "evidence": [
+   "D1:2",
+   "D1:4",
+   "D18:1",
+   "D18:3",
+   "D22:2"
+  ],
+  "turns_context": [
+   {
+    "uid": "D9:16",
+    "kind": "turn",
+    "owner": "Evan",
+    "session": 9,
+    "date": "10:18 am on 27 August, 2023",
+    "text": "Evan: It's only a two-hour drive from here, but trust me, it's worth every minute for the incredible views and peaceful atmosphere.",
+    "words": 22,
+    "rank": 1,
+    "is_evidence": false
+   },
+   {
+    "uid": "D8:24",
+    "kind": "turn",
+    "owner": "Evan",
+    "session": 8,
+    "date": "6:17 pm on 19 August, 2023",
+    "text": "Evan: Thanks! I love being in places like this - it brings back memories of road tripping in my trusty car. [shares image: a photography of a truck parked in the middle of a forest]",
+    "words": 35,
+    "rank": 2,
+    "is_evidence": false
+   },
+   {
+    "uid": "D18:2",
+    "kind": "turn",
+    "owner": "Sam",
+    "session": 18,
+    "date": "8:16 pm on 5 December, 2023",
+    "text": "Sam: Hey Evan, that's rough. Dealing with a new car breaking down is such a hassle, especially when it's your main mode of transport.",
+    "words": 24,
+    "rank": 3,
+    "is_evidence": false
+   },
+   {
+    "uid": "D9:8",
+    "kind": "turn",
+    "owner": "Evan",
+    "session": 9,
+    "date": "10:18 am on 27 August, 2023",
+    "text": "Evan: Yeah, thanks for the push, Sam. Oh, hey, I came across this pic when I was tidying up. I took a road trip last month - the scenery was stunning and nature really chilled me out. [shares image: a photography of a car is parked near a lake with mountains in the background]",
+    "words": 54,
+    "rank": 4,
+    "is_evidence": false
+   },
+   {
+    "uid": "D22:2",
+    "kind": "turn",
+    "owner": "Evan",
+    "session": 22,
+    "date": "11:00 am on 31 December, 2023",
+    "text": "Evan: Hey Sam! That’s fantastic—nothing like a good hike to feel alive. We took the Prius for a long drive to the mountains last weekend. It was perfect until we got into a little scrape on the way back. [shares image: a photo of a small stream running through a lush green forest]",
+    "words": 53,
+    "rank": 5,
+    "is_evidence": true
+   }
+  ],
+  "mixed_context": [
+   {
+    "uid": "F22:7",
+    "kind": "fact",
+    "owner": "Evan",
+    "session": 22,
+    "date": "11:00 am on 31 December, 2023",
+    "text": "Evan recently went for a long drive to the mountains with friends in a Prius.",
+    "words": 15,
+    "rank": 1,
+    "is_evidence": true
+   },
+   {
+    "uid": "F10:2",
+    "kind": "fact",
+    "owner": "Evan",
+    "session": 10,
+    "date": "9:28 am on 11 September, 2023",
+    "text": "Evan turns to painting or going for a drive to de-stress.",
+    "words": 11,
+    "rank": 2,
+    "is_evidence": false
+   },
+   {
+    "uid": "F17:8",
+    "kind": "fact",
+    "owner": "Evan",
+    "session": 17,
+    "date": "7:30 pm on 21 November, 2023",
+    "text": "Evan stays in shape by going to the gym and taking their car out for a spin.",
+    "words": 17,
+    "rank": 3,
+    "is_evidence": false
+   },
+   {
+    "uid": "D9:16",
+    "kind": "turn",
+    "owner": "Evan",
+    "session": 9,
+    "date": "10:18 am on 27 August, 2023",
+    "text": "Evan: It's only a two-hour drive from here, but trust me, it's worth every minute for the incredible views and peaceful atmosphere.",
+    "words": 22,
+    "rank": 4,
+    "is_evidence": false
+   },
+   {
+    "uid": "F25:2",
+    "kind": "fact",
+    "owner": "Sam",
+    "session": 25,
+    "date": "9:37 pm on 11 January, 2024",
+    "text": "Sam enjoys going on car rides to chill and enjoy the view.",
+    "words": 12,
+    "rank": 5,
+    "is_evidence": false
+   },
+   {
+    "uid": "D8:24",
+    "kind": "turn",
+    "owner": "Evan",
+    "session": 8,
+    "date": "6:17 pm on 19 August, 2023",
+    "text": "Evan: Thanks! I love being in places like this - it brings back memories of road tripping in my trusty car. [shares image: a photography of a truck parked in the middle of a forest]",
+    "words": 35,
+    "rank": 6,
+    "is_evidence": false
+   },
+   {
+    "uid": "D18:2",
+    "kind": "turn",
+    "owner": "Sam",
+    "session": 18,
+    "date": "8:16 pm on 5 December, 2023",
+    "text": "Sam: Hey Evan, that's rough. Dealing with a new car breaking down is such a hassle, especially when it's your main mode of transport.",
+    "words": 24,
+    "rank": 7,
+    "is_evidence": false
+   },
+   {
+    "uid": "D9:8",
+    "kind": "turn",
+    "owner": "Evan",
+    "session": 9,
+    "date": "10:18 am on 27 August, 2023",
+    "text": "Evan: Yeah, thanks for the push, Sam. Oh, hey, I came across this pic when I was tidying up. I took a road trip last month - the scenery was stunning and nature really chilled me out. [shares image: a photography of a car is parked near a lake with mountains in ...",
+    "words": 53,
+    "rank": 8,
+    "is_evidence": false
+   }
+  ],
+  "pred_turns": "A truck.",
+  "pred_mixed": "A Prius."
+ },
+ "conv-47-q127": {
+  "question": "Where does James get his ideas from?",
+  "gold": "books, movies, dreams",
+  "speakers": [
+   "James",
+   "John"
+  ],
+  "evidence": [
+   {
+    "uid": "D24:4",
+    "kind": "turn",
+    "owner": "James",
+    "session": 24,
+    "date": "6:02 pm on 18 September, 2022",
+    "text": "James: Thanks, John! I get them from various sources like books, movies, and even dreams.",
+    "words": 15
+   }
+  ],
+  "top6": {
+   "BM25": [
+    {
+     "uid": "D24:3",
+     "kind": "turn",
+     "owner": "John",
+     "session": 24,
+     "date": "6:02 pm on 18 September, 2022",
+     "text": "John: This game is called \"Dungeons of the Dragon\", very exciting! I'm really glad you're writing down what you need to do in a notebook. This will definitely help you not to forget anything! How did you come up with this idea? In general, where do you get ideas?",
+     "words": 49,
+     "rank": 1,
+     "is_evidence": false
+    },
+    {
+     "uid": "D22:7",
+     "kind": "turn",
+     "owner": "James",
+     "session": 22,
+     "date": "6:53 pm on 1 September, 2022",
+     "text": "James: It was a bit challenging to get everything right, balancing mechanics and ensuring fairness. But with some trial and error, I managed to get it to where I wanted it.",
+     "words": 31,
+     "rank": 2,
+     "is_evidence": false
+    },
+    {
+     "uid": "D17:18",
+     "kind": "turn",
+     "owner": "James",
+     "session": 17,
+     "date": "9:49 am on 22 July, 2022",
+     "text": "James: They love it! They chase after it and run with it. It's a great way for them to get some exercise.",
+     "words": 22,
+     "rank": 3,
+     "is_evidence": false
+    },
+    {
+     "uid": "D6:6",
+     "kind": "turn",
+     "owner": "James",
+     "session": 6,
+     "date": "9:32 pm on 20 April, 2022",
+     "text": "James: Thanks, I'm glad you can feel the atmosphere. I got the idea from a walk with my dogs two weeks ago. We were walking around our neighborhood, and a stranger was walking towards us. I had never seen her nearby before. Her eyes and appearance amazed me so much, it seemed to me that I fell in love at first sight. It’s a pity that I didn’t approach her to get to know her, but at least I remembered her appearance and embodied it in the game.",
+     "words": 88,
+     "rank": 4,
+     "is_evidence": false
+    },
+    {
+     "uid": "D30:17",
+     "kind": "turn",
+     "owner": "James",
+     "session": 30,
+     "date": "5:20 pm on 5 November, 2022",
+     "text": "James: Great idea! I hope it's easy to control.",
+     "words": 9,
+     "rank": 5,
+     "is_evidence": false
+    },
+    {
+     "uid": "D26:6",
+     "kind": "turn",
+     "owner": "James",
+     "session": 26,
+     "date": "9:20 am on 3 October, 2022",
+     "text": "James: It's so rewarding to see how much joy you get from it. Keep going, you're doing great!",
+     "words": 18,
+     "rank": 6,
+     "is_evidence": false
+    }
+   ],
+   "MiniLM": [
+    {
+     "uid": "D14:7",
+     "kind": "turn",
+     "owner": "James",
+     "session": 14,
+     "date": "5:07 pm on 16 June, 2022",
+     "text": "James: What genre do you enjoy reading?",
+     "words": 7,
+     "rank": 1,
+     "is_evidence": false
+    },
+    {
+     "uid": "D14:31",
+     "kind": "turn",
+     "owner": "James",
+     "session": 14,
+     "date": "5:07 pm on 16 June, 2022",
+     "text": "James: When I'm there, I usually bring a book and just chill. It's like an escape from reality.",
+     "words": 18,
+     "rank": 2,
+     "is_evidence": false
+    },
+    {
+     "uid": "D1:32",
+     "kind": "turn",
+     "owner": "James",
+     "session": 1,
+     "date": "3:47 pm on 17 March, 2022",
+     "text": "James: Still, maybe we can try something different?",
+     "words": 8,
+     "rank": 3,
+     "is_evidence": false
+    },
+    {
+     "uid": "D8:13",
+     "kind": "turn",
+     "owner": "James",
+     "session": 8,
+     "date": "2:36 pm on 29 April, 2022",
+     "text": "James: Yeah, I love this genre. Got any suggestions?",
+     "words": 9,
+     "rank": 4,
+     "is_evidence": false
+    },
+    {
+     "uid": "D24:4",
+     "kind": "turn",
+     "owner": "James",
+     "session": 24,
+     "date": "6:02 pm on 18 September, 2022",
+     "text": "James: Thanks, John! I get them from various sources like books, movies, and even dreams.",
+     "words": 15,
+     "rank": 5,
+     "is_evidence": true
+    },
+    {
+     "uid": "D31:3",
+     "kind": "turn",
+     "owner": "James",
+     "session": 31,
+     "date": "8:57 pm on 7 November, 2022",
+     "text": "James: That sounds amazing. What was the project you worked on?",
+     "words": 11,
+     "rank": 6,
+     "is_evidence": false
+    }
+   ],
+   "Hybrid": [
+    {
+     "uid": "D24:4",
+     "kind": "turn",
+     "owner": "James",
+     "session": 24,
+     "date": "6:02 pm on 18 September, 2022",
+     "text": "James: Thanks, John! I get them from various sources like books, movies, and even dreams.",
+     "words": 15,
+     "rank": 1,
+     "is_evidence": true
+    },
+    {
+     "uid": "D24:3",
+     "kind": "turn",
+     "owner": "John",
+     "session": 24,
+     "date": "6:02 pm on 18 September, 2022",
+     "text": "John: This game is called \"Dungeons of the Dragon\", very exciting! I'm really glad you're writing down what you need to do in a notebook. This will definitely help you not to forget anything! How did you come up with this idea? In general, where do you get ideas?",
+     "words": 49,
+     "rank": 2,
+     "is_evidence": false
+    },
+    {
+     "uid": "D7:16",
+     "kind": "turn",
+     "owner": "James",
+     "session": 7,
+     "date": "11:04 am on 23 April, 2022",
+     "text": "James: Gotcha, what's the problem with the project? Need a hand figuring out some ideas?",
+     "words": 15,
+     "rank": 3,
+     "is_evidence": false
+    },
+    {
+     "uid": "D31:5",
+     "kind": "turn",
+     "owner": "James",
+     "session": 31,
+     "date": "8:57 pm on 7 November, 2022",
+     "text": "James:  I can imagine how proud you must feel seeing your ideas come to life in a game. Has it been released for others to try yet?",
+     "words": 27,
+     "rank": 4,
+     "is_evidence": false
+    },
+    {
+     "uid": "D30:17",
+     "kind": "turn",
+     "owner": "James",
+     "session": 30,
+     "date": "5:20 pm on 5 November, 2022",
+     "text": "James: Great idea! I hope it's easy to control.",
+     "words": 9,
+     "rank": 5,
+     "is_evidence": false
+    },
+    {
+     "uid": "D28:11",
+     "kind": "turn",
+     "owner": "James",
+     "session": 28,
+     "date": "7:36 pm on 21 October, 2022",
+     "text": "James: Learning new programming stuff is great. Did you find any ideas that you'll incorporate into your own work?",
+     "words": 19,
+     "rank": 6,
+     "is_evidence": false
+    }
+   ]
+  },
+  "pred": {
+   "BM25": "A stranger.",
+   "MiniLM": "books, movies, and dreams.",
+   "Hybrid": "books, movies, and dreams."
+  }
+ },
+ "conv-30-q91": {
+  "question": "How is Jon's store doing?",
+  "gold": "The store is doing great.",
+  "category": 5,
+  "speakers": [
+   "Jon",
+   "Gina"
+  ],
+  "evidence": [
+   {
+    "uid": "D4:2",
+    "kind": "turn",
+    "owner": "Gina",
+    "session": 4,
+    "date": "10:43 am on 4 February, 2023",
+    "text": "Gina: Hey Jon! The store's doing great! It's a wild ride. How's the biz?",
+    "words": 14
+   }
+  ]
+ },
+ "lme-8e91e7d9": {
+  "qid": "8e91e7d9",
+  "question": "What is the total number of siblings I have?",
+  "gold": "4",
+  "evidence": [
+   {
+    "uid": "answer_477ae455_1#2",
+    "date": "2023/05/24 (Wed) 08:18",
+    "role": "user",
+    "text": "That's a lot of great resources, thanks! I'm particularly interested in the studies on how gender influences social network structure. I come from a family with 3 sisters, so I've always ..."
+   },
+   {
+    "uid": "answer_477ae455_2#0",
+    "date": "2023/05/25 (Thu) 00:16",
+    "role": "user",
+    "text": "I've been noticing some interesting trends in the demographics of the people I interact with, and I was wondering if you could help me find some data on the average gender ratio of book ..."
+   }
+  ],
+  "hybrid_top5": [
+   {
+    "uid": "sharegpt_8lpX5R7_19#8",
+    "date": "2023/05/29 (Mon) 04:53",
+    "role": "assistant",
+    "text": "I apologize for misunderstanding your request earlier. Here is the table showing the age-based demographics for ..."
+   },
+   {
+    "uid": "sharegpt_8lpX5R7_19#4",
+    "date": "2023/05/29 (Mon) 04:53",
+    "role": "assistant",
+    "text": "Sure, here is a table showing the age-based demographics for the total, rural, and urban populations of China, ..."
+   },
+   {
+    "uid": "sharegpt_PZrBCF2_0#20",
+    "date": "2023/05/27 (Sat) 02:33",
+    "role": "user",
+    "text": "Half a number plus 5 is 11.What is the number?"
+   },
+   {
+    "uid": "sharegpt_8lpX5R7_19#6",
+    "date": "2023/05/29 (Mon) 04:53",
+    "role": "assistant",
+    "text": "Sure, here is the table showing the age-based demographics for the total, rural, and urban populations of China, ..."
+   },
+   {
+    "uid": "sharegpt_PZrBCF2_0#17",
+    "date": "2023/05/27 (Sat) 02:33",
+    "role": "assistant",
+    "text": "To write an expression that shows how many chocolate bars one of Amanda's friends will receive, we can use the ..."
+   }
+  ],
+  "pred": {
+   "BM25": "I have 2 siblings.",
+   "Hybrid": "I have 2 siblings.",
+   "Oracle": "4"
+  }
+ },
+ "perltqa-case": {
+  "qid": "Xia Tong|relationship|27",
+  "question": "What role does Wang Yu play in Xia Tong's life?",
+  "gold": "Wang Yu is Xia Tong's romantic partner.",
+  "evidence": {
+   "uid": "30_2",
+   "kind": "relationship",
+   "text": "Wang Yu (romantic partner of Xia Tong): Xia Tong's boyfriend. They met at an academic conference. Their common interests and ideals made them soul mates."
+  },
+  "bm25_first": {
+   "uid": "30_5_0",
+   "kind": "event",
+   "text": "In 2010, Xia Tong made important breakthroughs and achievements in the field of atmospheric science. During this period, her doctoral supervisor Wang Min played a key role in guiding and helping. As Xia Tong's mentor, Wang Min played an important role in guiding and supporting her in her atmospheric science research. Wang Min is an outstanding atmospheric scientist with a rich educational background and outstanding research results. She attached great importance to Xia Tong's research project and provided valuable suggestions and guidance. Through in-depth discussions and close cooperation with Xia Tong, Wang Min helped her solve many scientific research problems and provided many innovative ideas and methods. Under Wang Min's careful guidance, Xia Tong successfully completed a series of important atmospheric science research papers and successfully published them in first-class international journals. These research papers are not only of great significance to the field of atmospheric science, but also earned Xia Tong recognition and honors from international atmospheric science awards. Xia Tong and Wang Min have a close and in-depth cooperative relationship. Their joint efforts and wisdom have enabled Xia Tong to achieve significant breakthroughs and achievements in the field of atmospheric science."
+  }
+ }
+}

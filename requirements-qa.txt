@@ -1,0 +1,15 @@
+# Reader LLMs for the answer experiments 2, 4, 5 and 8 (QA=t5 / READERS=1 bash run_all.sh), the LLM judge of
+# experiment 8 and `demo.py --answer`. Lower bounds are the versions the CPU results were produced with
+# (llm.py and judge_answers.py pass `dtype=` to from_pretrained, a keyword older transformers releases may not accept).
+# The two 7-8B GPU readers ran with older versions (torch 2.14.1+cu126, transformers 5.20.2; see docs/reproduce.md).
+# CPU-only PyTorch is enough and much smaller:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements-qa.txt
+-r requirements.txt
+torch>=2.15
+transformers>=5.24
+sentencepiece>=0.2
+
+# Optional API readers (run_qa.py --backend openai / anthropic), pick one:
+# openai>=1.40
+# anthropic>=0.40

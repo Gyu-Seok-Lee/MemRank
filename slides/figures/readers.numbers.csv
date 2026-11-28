@@ -1,0 +1,78 @@
+location,shown,source,key,column,format,script
+fig:readers,500,results/slide_numbers.csv,"{""key"": ""readers_questions""}",value,int,scripts/slide_numbers.py
+fig:readers,9%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.11,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,38%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.39,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,39%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.41,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,47%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,56%,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.57,results/readers/summary.csv,"{""Unnamed: 0"": ""flan-t5-large"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,9%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.10,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,31%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.33,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,30%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.35,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,39%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.39,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,42%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-1B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,14%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.12,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,41%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.38,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,40%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.41,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,49%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.45,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,58%,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.57,results/readers/summary.csv,"{""Unnamed: 0"": ""Llama-3.2-3B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,11%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.11,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,40%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.38,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,40%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.41,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,50%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,60%,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.59,results/readers/summary.csv,"{""Unnamed: 0"": ""Meta-Llama-3-8B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,11%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""No memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.11,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""No memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,38%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.37,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""BM25 turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,41%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.40,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Hybrid turns""}",F1,p2,scripts/summarize_readers.py
+fig:readers,49%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.46,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Mixed memory""}",F1,p2,scripts/summarize_readers.py
+fig:readers,61%,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",judge,pct0,scripts/summarize_readers.py
+fig:readers,.58,results/readers/summary.csv,"{""Unnamed: 0"": ""Qwen2.5-7B-Instruct"", ""Unnamed: 1"": ""Gold evidence""}",F1,p2,scripts/summarize_readers.py
+fig:readers,5,results/slide_numbers.csv,"{""key"": ""readers_n""}",value,int,scripts/slide_numbers.py
+fig:readers,"1,536",results/slide_numbers.csv,"{""key"": ""answerable_questions""}",value,int,scripts/slide_numbers.py
+fig:readers,+.020,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_minus_bm25""}",value,d3,scripts/slide_numbers.py
+fig:readers,≤ .002,results/slide_numbers.csv,"{""key"": ""qa_f1_hybrid_vs_bm25_p""}",value,pceil,scripts/slide_numbers.py
+fig:readers,.05,design,significance level,,design,
+fig:readers,60,results/slide_numbers.csv,"{""key"": ""readers_holm_family""}",value,int,scripts/slide_numbers.py
+fig:readers,5,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_judge_sig""}",value,int,scripts/slide_numbers.py
+fig:readers,3,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_F1_sig""}",value,int,scripts/slide_numbers.py
+fig:readers,0,results/slide_numbers.csv,"{""key"": ""readers_mixed_vs_hybrid_EM_sig""}",value,int,scripts/slide_numbers.py
+fig:readers,0%,design,axis tick / design constant,,design,
+fig:readers,20%,design,axis tick / design constant,,design,
+fig:readers,40%,design,axis tick / design constant,,design,
+fig:readers,60%,design,axis tick / design constant,,design,
+fig:readers,250,design,word budget on LongMemEval and PerLTQA (run_qa_more.py),,design,
+fig:readers,.153,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""No memory""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.107,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""No memory""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.350,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""BM25""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.350,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""BM25""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.374,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Hybrid""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.354,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""Hybrid""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.458,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""condition"": ""Oracle""}",F1,p3,scripts/run_qa_more.py
+fig:readers,.382,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""condition"": ""Oracle""}",F1,p3,scripts/run_qa_more.py
+fig:readers,+.024,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""comparison"": ""Hybrid vs. BM25""}",mean F1 diff,d3,scripts/run_qa_more.py
+fig:readers,.026,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""longmemeval"", ""comparison"": ""Hybrid vs. BM25""}",p,pval,scripts/run_qa_more.py
+fig:readers,+.005,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""comparison"": ""Hybrid vs. BM25""}",mean F1 diff,d3,scripts/run_qa_more.py
+fig:readers,.48,results/qa_more_summary_t5_flan-t5-large.md,"{""_section"": ""perltqa"", ""comparison"": ""Hybrid vs. BM25""}",p,pval,scripts/run_qa_more.py

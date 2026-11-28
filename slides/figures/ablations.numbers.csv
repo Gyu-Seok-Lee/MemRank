@@ -1,0 +1,67 @@
+location,shown,source,key,column,format,script
+fig:ablations,95%,design,interval level of ablation_ci.csv,,design,
+fig:ablations,.05,design,significance level,,design,
+fig:ablations,.677,results/ablation_ci.csv,"{""#"": 1}",reference,p3,scripts/slide_numbers.py
+fig:ablations,"1,982",results/ablation_ci.csv,"{""#"": 1}",questions,int,scripts/slide_numbers.py
+fig:ablations,−.044,results/ablation_ci.csv,"{""#"": 1}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.055,results/ablation_ci.csv,"{""#"": 1}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.032,results/ablation_ci.csv,"{""#"": 1}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 1}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.222,results/ablation_ci.csv,"{""#"": 2}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.244,results/ablation_ci.csv,"{""#"": 2}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.200,results/ablation_ci.csv,"{""#"": 2}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 2}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.088,results/ablation_ci.csv,"{""#"": 3}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.102,results/ablation_ci.csv,"{""#"": 3}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.074,results/ablation_ci.csv,"{""#"": 3}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 3}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.003,results/ablation_ci.csv,"{""#"": 4}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.011,results/ablation_ci.csv,"{""#"": 4}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,+.005,results/ablation_ci.csv,"{""#"": 4}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,.53,results/ablation_ci.csv,"{""#"": 4}",p,pval,scripts/slide_numbers.py
+fig:ablations,.434,results/ablation_ci.csv,"{""#"": 14}",reference,p3,scripts/slide_numbers.py
+fig:ablations,"1,536",results/ablation_ci.csv,"{""#"": 14}",questions,int,scripts/slide_numbers.py
+fig:ablations,−.333,results/ablation_ci.csv,"{""#"": 14}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.354,results/ablation_ci.csv,"{""#"": 14}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.312,results/ablation_ci.csv,"{""#"": 14}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 14}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.050,results/ablation_ci.csv,"{""#"": 8}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.066,results/ablation_ci.csv,"{""#"": 8}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.034,results/ablation_ci.csv,"{""#"": 8}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 8}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.027,results/ablation_ci.csv,"{""#"": 9}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.043,results/ablation_ci.csv,"{""#"": 9}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,−.012,results/ablation_ci.csv,"{""#"": 9}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 9}",p,pval,scripts/slide_numbers.py
+fig:ablations,+.004,results/ablation_ci.csv,"{""#"": 10}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.005,results/ablation_ci.csv,"{""#"": 10}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,+.012,results/ablation_ci.csv,"{""#"": 10}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,.41,results/ablation_ci.csv,"{""#"": 10}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.35,design,axis tick / design constant,,design,
+fig:ablations,−.30,design,axis tick / design constant,,design,
+fig:ablations,−.25,design,axis tick / design constant,,design,
+fig:ablations,−.20,design,axis tick / design constant,,design,
+fig:ablations,−.15,design,axis tick / design constant,,design,
+fig:ablations,−.10,design,axis tick / design constant,,design,
+fig:ablations,−.05,design,axis tick / design constant,,design,
+fig:ablations,0,design,axis tick / design constant,,design,
+fig:ablations,.514,results/ablation_ci.csv,"{""#"": 12}",reference,p3,scripts/slide_numbers.py
+fig:ablations,"1,536",results/ablation_ci.csv,"{""#"": 12}",questions,int,scripts/slide_numbers.py
+fig:ablations,+.028,results/ablation_ci.csv,"{""#"": 12}",change,d3,scripts/slide_numbers.py
+fig:ablations,+.023,results/ablation_ci.csv,"{""#"": 12}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,+.034,results/ablation_ci.csv,"{""#"": 12}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,< .001,results/ablation_ci.csv,"{""#"": 12}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.001,results/ablation_ci.csv,"{""#"": 6}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.002,results/ablation_ci.csv,"{""#"": 6}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,0,results/ablation_ci.csv,"{""#"": 6}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,.050,results/ablation_ci.csv,"{""#"": 6}",p,pval,scripts/slide_numbers.py
+fig:ablations,.384,results/ablation_ci.csv,"{""#"": 13}",reference,p3,scripts/slide_numbers.py
+fig:ablations,"1,536",results/ablation_ci.csv,"{""#"": 13}",questions,int,scripts/slide_numbers.py
+fig:ablations,+.005,results/ablation_ci.csv,"{""#"": 13}",change,d3,scripts/slide_numbers.py
+fig:ablations,−.003,results/ablation_ci.csv,"{""#"": 13}",ci_low,d3z,scripts/slide_numbers.py
+fig:ablations,+.012,results/ablation_ci.csv,"{""#"": 13}",ci_high,d3z,scripts/slide_numbers.py
+fig:ablations,.21,results/ablation_ci.csv,"{""#"": 13}",p,pval,scripts/slide_numbers.py
+fig:ablations,−.01,design,axis tick / design constant,,design,
+fig:ablations,+.01,design,axis tick / design constant,,design,
+fig:ablations,+.02,design,axis tick / design constant,,design,
+fig:ablations,+.03,design,axis tick / design constant,,design,
