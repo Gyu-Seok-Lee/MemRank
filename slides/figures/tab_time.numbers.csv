@@ -1,5 +1,0 @@
-location,shown,source,key,column,format,script
-fig:tab_time,0.29,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""BM25""}",ms / query,f2,scripts/run_efficiency.py
-fig:tab_time,2.09,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Dense (minilm)""}",ms / query,f2,scripts/run_efficiency.py
-fig:tab_time,2.40,results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Hybrid linear a=0.5 (BM25 + minilm)""}",ms / query,f2,scripts/run_efficiency.py
-fig:tab_time,"1,043",results/efficiency.csv,"{""dataset"": ""LoCoMo (turns)"", ""method"": ""Reader: Flan-T5-large, top-5 hybrid turns""}",ms / query,int,scripts/run_efficiency.py

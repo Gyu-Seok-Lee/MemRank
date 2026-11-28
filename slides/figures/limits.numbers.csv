@@ -1,7 +1,0 @@
-location,shown,source,key,column,format,script
-fig:limits,10,results/slide_numbers.csv,"{""key"": ""locomo_users""}",value,int,scripts/slide_numbers.py
-fig:limits,10,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo users"", ""metric"": ""R@10"", ""compared"": ""BM25"", ""role"": ""user level""}",users_improved,int,scripts/baseline_tests.py
-fig:limits,.002,results/tables/baseline_tests.csv,"{""dataset"": ""LoCoMo users"", ""metric"": ""R@10"", ""compared"": ""BM25"", ""role"": ""user level""}",p,p3,scripts/baseline_tests.py
-fig:limits,32,results/slide_numbers.csv,"{""key"": ""audit_self_agree""}",value,int,scripts/slide_numbers.py
-fig:limits,36,results/slide_numbers.csv,"{""key"": ""audit_self_n""}",value,int,scripts/slide_numbers.py
-fig:limits,5,design,top-5 context,,design,

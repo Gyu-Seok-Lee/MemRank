@@ -1,5 +1,0 @@
-location,shown,source,key,column,format,script
-fig:bg_ranking,1,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 0, ""rank""]",,text,scripts/slide_numbers.py
-fig:bg_ranking,2,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 1, ""rank""]",,text,scripts/slide_numbers.py
-fig:bg_ranking,3,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 2, ""rank""]",,text,scripts/slide_numbers.py
-fig:bg_ranking,4,results/slide_examples.json,"[""conv-41-q40"", ""hybrid_top5"", 3, ""rank""]",,text,scripts/slide_numbers.py

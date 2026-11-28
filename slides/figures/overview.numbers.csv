@@ -1,9 +1,0 @@
-location,shown,source,key,column,format,script
-fig:overview,1,design,method stage number,,design,
-fig:overview,27,results/slide_numbers.csv,"{""key"": ""unit_words_mean_turn""}",value,f0,scripts/slide_numbers.py
-fig:overview,15,results/slide_numbers.csv,"{""key"": ""unit_words_mean_fact""}",value,f0,scripts/slide_numbers.py
-fig:overview,105,results/slide_numbers.csv,"{""key"": ""unit_words_mean_summary""}",value,f0,scripts/slide_numbers.py
-fig:overview,2,design,method stage number,,design,
-fig:overview,1,design,formula constant,,design,
-fig:overview,0.5,design,axis tick / design constant,,design,
-fig:overview,3,design,method stage number,,design,
