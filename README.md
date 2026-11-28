@@ -3,7 +3,7 @@
 CS 410 Text Information Systems (UIUC, Fall 2026) final project · Gyuseok Lee
 
 **Links.** Proposal and progress report: [TextData post](https://textdata.org/submissions/6acae3b6a8567d79c2f71174) ·
-Code: [github.com/Gyu-Seok-Lee/MemRank](https://github.com/Gyu-Seok-Lee/MemRank) · Tutorial video: `<video URL>`
+Code: [github.com/Gyu-Seok-Lee/MemRank](https://github.com/Gyu-Seok-Lee/MemRank) · Tutorial video: [youtu.be/XacBVk6NX9Y](https://youtu.be/XacBVk6NX9Y)
 
 People who talk to an AI assistant for weeks keep repeating their preferences, plans and past decisions.
 **MemRank** finds the pieces of one user's past conversations that matter for the current question. It treats
@@ -85,7 +85,7 @@ Every item of the proposal and of the progress report posted on TextData, and wh
 | Metrics NDCG@K, MRR, Recall@K | Done, plus all-evidence recall@K and answer F1, EM and LLM-judge accuracy | every results table |
 | Datasets LoCoMo and MSC | LoCoMo done; MSC replaced by LongMemEval and PerLTQA (MSC has no evidence labels and was not downloadable here) | [Data](docs/data_and_methods.md#task-and-data), experiment 5, [Limitations](docs/limitations.md) |
 | Simple interface that shows the retrieved memories | Done: command-line and web demo with unit type, score, session and date | `scripts/demo.py`, [Usage](docs/usage.md) |
-| Demo, documentation and presentation video | Demo and documentation done; video not recorded yet (script ready) | `slides/tutorial_script.md` |
+| Demo, documentation and presentation video | Done: demo, documentation and [presentation video](https://youtu.be/XacBVk6NX9Y) | `slides/tutorial_script.md` |
 | Beyond the plan | Efficiency (experiment 6), hyperparameter sensitivity (experiment 7), case study, answer-quality test with five readers and an LLM judge (experiment 8), hardware and time per stage | [Results](docs/results.md#results) and [Reproducing](docs/reproduce.md) |
 
 ## References
