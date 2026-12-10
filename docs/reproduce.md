@@ -85,7 +85,8 @@ python3 scripts/slide_tables.py     # LaTeX (booktabs) tables and paired tests -
 python3 scripts/signal_ci.py        # 95% bootstrap intervals for the personal-signal tests (3 s)
 ```
 
-The slides and every figure are built from `results/` by the code in `slides/make_deck/` (about a minute;
+The slide sources in `slides/make_deck/` (and `slides/numbers.csv`) are not included in this repository, so the
+number checks below are skipped here. The slides and every figure are built from `results/` by the code in `slides/make_deck/` (about a minute;
 commands in `slides/make_deck/README.md`).
 
 ### Checking the numbers

@@ -3,7 +3,7 @@
 CS 410 Text Information Systems (UIUC, Fall 2026) final project · Gyuseok Lee
 
 **Links.** Proposal and progress report: [TextData post](https://textdata.org/submissions/6acae3b6a8567d79c2f71174) ·
-Code: [github.com/Gyu-Seok-Lee/MemRank](https://github.com/Gyu-Seok-Lee/MemRank) · Tutorial video: [youtu.be/XacBVk6NX9Y](https://youtu.be/XacBVk6NX9Y)
+Code: [github.com/Gyu-Seok-Lee/MemRank](https://github.com/Gyu-Seok-Lee/MemRank) · Tutorial video: [Illinois Media Space](https://mediaspace.illinois.edu/media/t/1_1tazhegc) (mirror: [YouTube](https://youtu.be/XacBVk6NX9Y))
 
 People who talk to an AI assistant for weeks keep repeating their preferences, plans and past decisions.
 **MemRank** finds the pieces of one user's past conversations that matter for the current question. It treats
@@ -31,9 +31,8 @@ The demo options, the other two datasets and the Python API (`MemorySearcher`) a
 **Test and reproduce.**
 
 ```bash
-python3 -m pytest -q tests                  # 28 unit tests, a few seconds, no download needed
+python3 -m pytest -q tests                  # 23 unit tests, a few seconds, no download needed
 bash run_all.sh                             # experiments 1 and 3, ablations, figures (9 to 11 min on 4 CPU cores)
-python3 scripts/check_numbers.py --readme   # every number in the slides, figures, scripts and docs against results/
 ```
 
 Answers from the reader LLMs are cached in `results/`, so `QA=t5 READERS=1 bash run_all.sh` rebuilds every answer
@@ -67,7 +66,7 @@ table as well, which adds only seconds to `run_all.sh` and needs no PyTorch. All
 | [Reproducing the experiments](docs/reproduce.md) | `run_all.sh`, every script, the number checks, hardware and time per stage |
 | [Implementation](docs/implementation.md) | repository layout and how a search works |
 | [Limitations](docs/limitations.md) | what the results do and do not show |
-| `slides/` | the talk (`MemRank_slides.pptx` and `.pdf`), speaker and tutorial scripts, every figure |
+| `slides/` | the talk (`MemRank_slides.pdf`) and the overview figure; the result figures are in `results/figures/` |
 
 
 ## Proposal and progress report checklist
@@ -85,7 +84,7 @@ Every item of the proposal and of the progress report posted on TextData, and wh
 | Metrics NDCG@K, MRR, Recall@K | Done, plus all-evidence recall@K and answer F1, EM and LLM-judge accuracy | every results table |
 | Datasets LoCoMo and MSC | LoCoMo done; MSC replaced by LongMemEval and PerLTQA (MSC has no evidence labels and was not downloadable here) | [Data](docs/data_and_methods.md#task-and-data), experiment 5, [Limitations](docs/limitations.md) |
 | Simple interface that shows the retrieved memories | Done: command-line and web demo with unit type, score, session and date | `scripts/demo.py`, [Usage](docs/usage.md) |
-| Demo, documentation and presentation video | Done: demo, documentation and [presentation video](https://youtu.be/XacBVk6NX9Y) | `slides/tutorial_script.md` |
+| Demo, documentation and presentation video | Done: demo, documentation and [presentation video](https://mediaspace.illinois.edu/media/t/1_1tazhegc) | `slides/MemRank_slides.pdf` |
 | Beyond the plan | Efficiency (experiment 6), hyperparameter sensitivity (experiment 7), case study, answer-quality test with five readers and an LLM judge (experiment 8), hardware and time per stage | [Results](docs/results.md#results) and [Reproducing](docs/reproduce.md) |
 
 ## References

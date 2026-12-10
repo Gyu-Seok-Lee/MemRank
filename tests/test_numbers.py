@@ -3,7 +3,11 @@ import csv
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parent.parent
+if not (ROOT / "slides" / "make_deck" / "nums.py").exists():
+    pytest.skip("slide sources (slides/make_deck/) are not in this repository", allow_module_level=True)
 sys.path.insert(0, str(ROOT / "scripts"))
 import check_numbers as cn  # noqa: E402
 

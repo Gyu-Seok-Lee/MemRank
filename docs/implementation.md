@@ -33,7 +33,7 @@ slides/            tutorial_script.md (video script), MemRank_slides.pptx and .p
                    outline.md, memrank_overview.* (method figure), memrank_intro.* (intro figure), figures/ (every
                    figure and table of the talk as SVG, PDF and PNG), numbers.csv (where each number comes from), make_deck/ (code that builds all of them from
                    results/)
-tests/             28 unit tests: metrics, the permutation test, BM25, RM3, QL, TF-IDF/LSA, RRF and linear
+tests/             23 unit tests (+5 slide-number checks that need slides/make_deck/): metrics, the permutation test, BM25, RM3, QL, TF-IDF/LSA, RRF and linear
                    fusion, evidence cleaning, memory units, signals, MemorySearcher, the LongMemEval /
                    PerLTQA loaders, the experiment 8 sample, Holm and McNemar code (tiny synthetic data,
                    no download needed), and test_numbers.py (the number checks of [Reproducing](reproduce.md), README included)

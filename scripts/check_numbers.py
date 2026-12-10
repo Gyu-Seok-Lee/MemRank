@@ -39,7 +39,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "slides" / "make_deck"))
 
-import nums  # noqa: E402
+try:
+    import nums  # noqa: E402
+except ModuleNotFoundError:
+    sys.exit("check_numbers.py needs the slide sources in slides/make_deck/, which are not in this repository.")
 
 SLIDES = ROOT / "slides"
 MANIFEST = SLIDES / "numbers.csv"
